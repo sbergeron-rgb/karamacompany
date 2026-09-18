@@ -1,0 +1,28 @@
+---
+import Img from './Img.astro';
+import { siloOf, urlOf, readingTime, type Article } from '../lib/site';
+
+interface Props {
+  article: Article;
+  /** position in its list, picks the photo shape */
+  index?: number;
+  showSilo?: boolean;
+  sizes?: string;
+}
+
+const { article, index = 0, showSilo = true, sizes } = Astro.props;
+const shapes = ['arch', 'slant', 'soft', 'slant-alt', 'arch-down', 'pebble'];
+const ratios = [4 / 5, 5 / 4, 1, 5 / 4, 4 / 5, 1];
+const shape = shapes[index % shapes.length];
+const ratio = ratios[index % ratios.length];
+const { data } = article;
+---
+
+<a class="card" href={urlOf(article)}>
+  <div class:list={['card-media', shape]} style={`aspect-ratio:${ratio}`}>
+    <Img id={data.hero.id} alt={data.hero.alt} ratio={ratio} widths={[320, 480, 720]} sizes={sizes ?? '(min-width: 1100px) 22vw, (min-width: 640px) 45vw, 92vw'} />
+  </div>
+  <h3>{data.title}</h3>
+  <p>{data.description}</p>
+  <span class="meta">{showSilo ? `${siloOf(data.silo).name}, ` : ''}{readingTime(article)} minute read</span>
+</a>

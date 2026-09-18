@@ -1,0 +1,42 @@
+---
+import { unsplash, unsplashSet } from '../lib/site';
+
+interface Props {
+  id: string;
+  alt: string;
+  /** width / height, for example 4 / 5 */
+  ratio?: number;
+  widths?: number[];
+  sizes?: string;
+  eager?: boolean;
+  /** the one image per page that is the likely LCP element */
+  priority?: boolean;
+  class?: string;
+}
+
+const {
+  id,
+  alt,
+  ratio = 3 / 2,
+  widths = [360, 560, 820, 1200],
+  sizes = '(min-width: 900px) 33vw, 100vw',
+  eager = false,
+  priority = false,
+  class: className,
+} = Astro.props;
+
+const base = widths[Math.min(2, widths.length - 1)];
+---
+
+<img
+  class={className}
+  src={unsplash(id, base, ratio)}
+  srcset={unsplashSet(id, widths, ratio)}
+  sizes={sizes}
+  alt={alt}
+  width={base}
+  height={Math.round(base / ratio)}
+  loading={eager || priority ? 'eager' : 'lazy'}
+  decoding={priority ? 'sync' : 'async'}
+  fetchpriority={priority ? 'high' : undefined}
+/>

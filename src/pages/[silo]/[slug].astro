@@ -1,0 +1,256 @@
+---
+import { render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Img from '../../components/Img.astro';
+import Card from '../../components/Card.astro';
+import Palette from '../../components/Palette.astro';
+import { SITE, pageTitle, allArticles, siloOf, slugOf, urlOf, abs, unsplash, unsplashSet, readingTime, longDate, type Article } from '../../lib/site';
+
+export async function getStaticPaths() {
+  const articles = await allArticles();
+  return articles.map((article) => ({
+    params: { silo: article.data.silo, slug: slugOf(article) },
+    props: { article, articles },
+  }));
+}
+
+interface Props { article: Article; articles: Article[] }
+const { article, articles } = Astro.props;
+const { data } = article;
+const silo = siloOf(data.silo);
+const { Content, headings } = await render(article);
+const toc = headings.filter((h) => h.depth === 2);
+const minutes = readingTime(article);
+const modified = data.updatedDate ?? data.pubDate;
+
+// Same silo first, then one neighbour from each of the other silos so link equity flows across the site.
+const sameSilo = articles.filter((a) => a.data.silo === data.silo && a.id !== article.id);
+const offset = sameSilo.length ? articles.indexOf(article) : 0;
+const related = [...sameSilo.slice(offset % Math.max(1, sameSilo.length)), ...sameSilo].filter((a, i, all) => all.indexOf(a) === i).slice(0, 3);
+const others = articles.filter((a) => a.data.silo !== data.silo);
+const seen = new Set<string>();
+const elsewhere = [...others.slice(offset % Math.max(1, others.length)), ...others]
+  .filter((a) => !seen.has(a.data.silo) && seen.add(a.data.silo))
+  .slice(0, 3);
+
+const heroRatio = 16 / 9;
+const heroWidths = [480, 760, 1100, 1600];
+const heroSizes = '(min-width: 1344px) 1230px, 94vw';
+const url = abs(urlOf(article));
+
+const schema: object[] = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Article',
+    headline: data.title,
+    description: data.description,
+    image: [unsplash(data.hero.id, 1200, 16 / 9, 75), unsplash(data.hero.id, 1200, 4 / 3, 75), unsplash(data.hero.id, 1200, 1, 75)],
+    datePublished: data.pubDate.toISOString(),
+    dateModified: modified.toISOString(),
+    inLanguage: SITE.locale,
+    articleSection: silo.name,
+    wordCount: (article.body ?? '').split(/\s+/).length,
+    mainEntityOfPage: { '@type': 'WebPage', '@id': url },
+    author: { '@type': 'Organization', name: SITE.name, url: abs('/about/') },
+    publisher: { '@type': 'Organization', '@id': abs('/#organization'), name: SITE.name, url: abs('/'), logo: { '@type': 'ImageObject', url: abs('/favicon.svg') } },
+    isPartOf: { '@id': abs('/#website') },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: 'Home', item: abs('/') },
+      { '@type': 'ListItem', position: 2, name: silo.name, item: abs(`/${silo.key}/`) },
+      { '@type': 'ListItem', position: 3, name: data.title, item: url },
+    ],
+  },
+];
+if (data.faq.length) {
+  schema.push({
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: data.faq.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })),
+  });
+}
+---
+
+<Base
+  title={pageTitle(data.seoTitle ?? data.title)}
+  description={data.description}
+  silo={data.silo}
+  type="article"
+  imageId={data.hero.id}
+  published={data.pubDate}
+  modified={modified}
+  schema={schema}
+  preloadImage={{ href: unsplash(data.hero.id, 1100, heroRatio), srcset: unsplashSet(data.hero.id, heroWidths, heroRatio), sizes: heroSizes }}
+>
+  <article>
+    <header class="wrap head">
+      <nav class="crumbs" aria-label="Breadcrumb">
+        <a href="/">Home</a><span aria-hidden="true">/</span><a href={`/${silo.key}/`}>{silo.name}</a>
+      </nav>
+      <h1>{data.title}</h1>
+      <p class="dek">{data.description}</p>
+      <p class="meta">
+        By the <a href="/about/">Karama Company editors</a>, updated <time datetime={modified.toISOString().slice(0, 10)}>{longDate(modified)}</time>, {minutes} minute read
+      </p>
+    </header>
+
+    <figure class="wrap hero-shot">
+      <div class="hero-frame slant">
+        <Img id={data.hero.id} alt={data.hero.alt} ratio={heroRatio} widths={heroWidths} sizes={heroSizes} priority />
+      </div>
+      <figcaption>Photo by {data.hero.credit} on Unsplash</figcaption>
+    </figure>
+
+    <div class="wrap body">
+      <div class="column">
+        <section class="quick">
+          <h2>The short answer</h2>
+          <p>{data.quick}</p>
+        </section>
+
+        {toc.length > 2 && (
+          <nav class="toc" aria-label="On this page">
+            <span>On this page</span>
+            {toc.map((h) => <a href={`#${h.slug}`}>{h.text}</a>)}
+          </nav>
+        )}
+
+        {data.palette && <Palette swatches={data.palette} label={`Color palette for ${data.title}`} />}
+
+        <div class="prose">
+          <Content />
+        </div>
+
+        {data.faq.length > 0 && (
+          <section class="faq">
+            <h2>Questions people ask</h2>
+            {data.faq.map((f) => (
+              <details>
+                <summary>{f.q}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14" /></svg></summary>
+                <p>{f.a}</p>
+              </details>
+            ))}
+          </section>
+        )}
+      </div>
+    </div>
+  </article>
+
+  <aside class="wrap next">
+    <h2>More on {silo.name.toLowerCase()}</h2>
+    <div class="cards">
+      {related.map((a, n) => <Card article={a} index={n} showSilo={false} />)}
+    </div>
+    <p class="all"><a class="btn" href={`/${silo.key}/`}>All {silo.name.toLowerCase()} guides</a></p>
+
+    <h2 class="second">From the rest of the house</h2>
+    <div class="cards">
+      {elsewhere.map((a, n) => <Card article={a} index={n + 3} />)}
+    </div>
+  </aside>
+</Base>
+
+<script>
+  // Native <details> snaps open. This animates the height both ways and keeps
+  // the element fully usable if the script never runs.
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll<HTMLDetailsElement>('.faq details').forEach((item) => {
+    const summary = item.querySelector('summary')!;
+    let running: Animation | undefined;
+    summary.addEventListener('click', (event) => {
+      if (calm) return;
+      event.preventDefault();
+      running?.cancel();
+      const closing = item.open && !item.classList.contains('closing');
+      const from = item.offsetHeight;
+      item.classList.toggle('closing', closing);
+      if (!closing) item.open = true;
+      const to = closing ? summary.offsetHeight : item.scrollHeight;
+      item.style.overflow = 'hidden';
+      running = item.animate({ height: [`${from}px`, `${to}px`] }, { duration: 380, easing: 'cubic-bezier(0.2, 0.8, 0.2, 1)' });
+      running.onfinish = () => {
+        if (closing) item.open = false;
+        item.classList.remove('closing');
+        item.style.overflow = '';
+      };
+    });
+  });
+</script>
+
+<style>
+  .head { padding-top: clamp(1.5rem, 4vw, 3rem); }
+  .crumbs { display: flex; gap: 0.5rem; font-size: 0.9rem; font-weight: 600; opacity: 0.75; margin-bottom: 1.2rem; }
+  .crumbs a { text-decoration: none; }
+  .crumbs a:hover { text-decoration: underline wavy var(--accent); }
+  h1 { font-size: clamp(2.7rem, 7.4vw, 7rem); font-weight: 380; line-height: 0.93; letter-spacing: -0.042em; max-width: 17ch; }
+  .dek { font-size: clamp(1.15rem, 1.7vw, 1.4rem); line-height: 1.45; max-width: 44rem; margin-top: 1.5rem; }
+  .meta { margin-top: 1.2rem; font-size: 0.92rem; font-weight: 550; opacity: 0.78; }
+
+  .hero-shot { margin-block: clamp(2rem, 4vw, 3.5rem) 0; }
+  .hero-frame { overflow: hidden; background: color-mix(in srgb, var(--ink) 12%, transparent); }
+  .hero-frame :global(img) { width: 100%; }
+  figcaption { font-size: 0.8rem; opacity: 0.65; margin-top: 0.6rem; text-align: right; }
+
+  .body { margin-top: clamp(2rem, 5vw, 4rem); }
+  .column { max-width: 46rem; margin-inline: auto; }
+
+  .quick { background: var(--cream); border-radius: 2rem 5rem 2rem 2rem; padding: clamp(1.4rem, 3vw, 2.2rem) clamp(1.4rem, 3vw, 2.4rem); border: 1.5px solid var(--ink); }
+  .quick h2 { font-size: clamp(1.6rem, 2.6vw, 2rem); margin-bottom: 0.7rem; }
+  .quick p { font-size: 1.14rem; line-height: 1.6; }
+
+  .toc { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; margin-top: 2.2rem; }
+  .toc span { font-weight: 700; font-size: 0.92rem; margin-right: 0.3rem; }
+  .toc a { font-size: 0.9rem; font-weight: 550; text-decoration: none; padding: 0.3rem 0.8rem; border-radius: 999px; border: 1.5px solid color-mix(in srgb, var(--ink) 55%, transparent); transition: background-color 0.2s ease, color 0.2s ease; }
+  .toc a:hover { background: var(--ink); color: var(--bg); }
+
+  .prose { margin-top: clamp(2rem, 4vw, 3rem); font-size: 1.125rem; line-height: 1.72; }
+  .prose :global(> * + *) { margin-top: 1.25em; }
+  .prose :global(h2) { font-size: clamp(1.95rem, 3.6vw, 2.9rem); margin-top: 2.2em; line-height: 1.04; }
+  .prose :global(h3) { font-size: clamp(1.4rem, 2.2vw, 1.75rem); margin-top: 1.8em; line-height: 1.12; }
+  .prose :global(a) { text-decoration-color: var(--accent); text-decoration-thickness: 0.1em; font-weight: 550; }
+  .prose :global(a:hover) { text-decoration-style: wavy; }
+  .prose :global(ul) { padding-left: 1.2em; }
+  .prose :global(li + li) { margin-top: 0.45em; }
+  .prose :global(li::marker) { color: var(--accent); }
+  .prose :global(strong) { font-weight: 700; }
+  .prose :global(blockquote) { margin-inline: 0; padding: 1.4rem 1.7rem; background: color-mix(in srgb, var(--cream) 70%, transparent); border-radius: 1.6rem 4rem 1.6rem 1.6rem; font-family: var(--display); font-variation-settings: 'SOFT' 100; font-size: 1.3rem; line-height: 1.35; }
+  .prose :global(code) { font-size: 0.92em; background: color-mix(in srgb, var(--cream) 80%, transparent); padding: 0.1em 0.4em; border-radius: 0.4em; }
+
+  .prose :global(table) { display: block; overflow-x: auto; width: 100%; border-collapse: separate; border-spacing: 0; font-size: 0.98rem; line-height: 1.45; background: color-mix(in srgb, var(--cream) 75%, transparent); border-radius: 1.4rem; margin-block: 2em; }
+  .prose :global(th) { text-align: left; font-family: var(--display); font-variation-settings: 'SOFT' 100; font-weight: 500; font-size: 1.08rem; background: var(--ink); color: var(--cream); white-space: nowrap; }
+  .prose :global(th), .prose :global(td) { padding: 0.8rem 1.1rem; vertical-align: top; min-width: 8rem; }
+  .prose :global(tr + tr td) { border-top: 1px solid color-mix(in srgb, var(--ink) 14%, transparent); }
+
+  .prose :global(.shot) { margin: 2.6em 0; }
+  .prose :global(.shot img) { width: 100%; background: color-mix(in srgb, var(--ink) 12%, transparent); }
+  .prose :global(.shot:nth-of-type(4n + 1) img) { border-radius: 1.4rem 6rem 1.4rem 6rem; }
+  .prose :global(.shot:nth-of-type(4n + 2) img) { border-radius: 14rem 14rem 1.4rem 1.4rem; }
+  .prose :global(.shot:nth-of-type(4n + 3) img) { border-radius: 6rem 1.4rem 6rem 1.4rem; }
+  .prose :global(.shot:nth-of-type(4n) img) { border-radius: 1.4rem 1.4rem 14rem 14rem; }
+  .prose :global(.shot:nth-of-type(odd)) { transform: rotate(-1deg); }
+  .prose :global(.shot:nth-of-type(even)) { transform: rotate(1deg); }
+  .prose :global(.shot figcaption) { font-size: 0.8rem; opacity: 0.65; margin-top: 0.7rem; text-align: center; }
+  @media (min-width: 1000px) {
+    .prose :global(.shot) { margin-inline: -4.5rem; }
+  }
+
+  .faq { margin-top: clamp(3rem, 6vw, 5rem); }
+  .faq h2 { font-size: clamp(1.95rem, 3.6vw, 2.9rem); margin-bottom: 1.3rem; }
+  details { background: color-mix(in srgb, var(--cream) 75%, transparent); border-radius: 1.5rem; padding: 0 1.4rem; }
+  details + details { margin-top: 0.7rem; }
+  summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding-block: 1.1rem; font-family: var(--display); font-variation-settings: 'SOFT' 100; font-size: 1.28rem; line-height: 1.2; }
+  summary::-webkit-details-marker { display: none; }
+  summary svg { flex: none; width: 1.3rem; height: 1.3rem; color: var(--accent); transition: transform 0.3s ease; }
+  details[open]:not(.closing) summary svg { transform: rotate(45deg); }
+  details p { transition: opacity 0.35s ease; }
+  details.closing p { opacity: 0; }
+  details p { padding-bottom: 1.3rem; max-width: 40rem; }
+
+  .next { margin-top: clamp(4rem, 9vw, 8rem); }
+  .next h2 { font-size: clamp(2.2rem, 5vw, 4.2rem); font-weight: 380; letter-spacing: -0.04em; margin-bottom: clamp(1.6rem, 3vw, 2.6rem); }
+  .next .second { margin-top: clamp(3.5rem, 7vw, 6rem); }
+  .all { margin-top: 2.5rem; }
+</style>

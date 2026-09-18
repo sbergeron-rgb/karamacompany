@@ -1,0 +1,31 @@
+---
+import Page from '../layouts/Page.astro';
+import { SILOS, SITE } from '../lib/site';
+---
+
+<Page
+  title="About Karama Company"
+  description="Karama Company is an independent home and interiors publication. Who we are, how we write, how we handle safety, sources and corrections."
+  photo={{ id: '1612633783539-e9926f45cc41', alt: 'Hands holding a loose bouquet of white and pink flowers' }}
+>
+  <p>Karama Company is an independent publication about making a home feel good to live in. The name comes from the Arabic word for dignity and generosity, which is a decent brief for a house: a place that looks after the people in it.</p>
+  <p>The site changed hands in 2026 and was rebuilt from scratch as a publication. We do not sell products, and nothing here is sponsored.</p>
+
+  <h2>What we cover</h2>
+  <ul>
+    {SILOS.map((s) => <li><a href={`/${s.key}/`}>{s.title}</a>: {s.blurb}</li>)}
+  </ul>
+
+  <h2>How we write</h2>
+  <p>Every guide starts from a question real people type into a search bar, and the answer comes first, before the background. We prefer numbers to adjectives: hex codes, inches and centimeters, Kelvin, watering intervals tied to soil rather than the calendar.</p>
+  <p>We use AI tools to help research and draft, and we hold every article to the same rules: no invented tests, no made up statistics, no fake quotes. When a claim touches safety, such as plants around pets or cleaning chemistry, we defer to primary sources like the ASPCA plant listings and manufacturer care labels, and we tell you to check them too.</p>
+
+  <h2>Safety notes</h2>
+  <p>Cleaning advice here is general. Always read the care label, test on a hidden spot first, and never mix bleach with vinegar or ammonia. If a pet eats a plant, call your vet or a poison control line straight away rather than searching the web.</p>
+
+  <h2>Photography</h2>
+  <p>Photographs come from <a href="https://unsplash.com" rel="noopener">Unsplash</a> and each one is credited to its photographer where it appears. They illustrate an idea and are not pictures of our own projects.</p>
+
+  <h2>Corrections and contact</h2>
+  <p>If something is wrong or out of date, we want to fix it. Write to <a href={`mailto:${SITE.email}`}>{SITE.email}</a> with the page address and what you spotted.</p>
+</Page>

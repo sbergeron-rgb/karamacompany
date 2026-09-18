@@ -1,0 +1,197 @@
+---
+import Base from '../layouts/Base.astro';
+import Img from '../components/Img.astro';
+import Card from '../components/Card.astro';
+import { SITE, SILOS, allArticles, urlOf, abs, unsplash, unsplashSet } from '../lib/site';
+
+const articles = await allArticles();
+const bySilo = SILOS.map((silo) => ({ silo, items: articles.filter((a) => a.data.silo === silo.key) }));
+const featured = new Set(bySilo.flatMap(({ items }) => items.slice(0, 3).map((a) => a.id)));
+const rest = articles.filter((a) => !featured.has(a.id));
+
+const collage = [
+  { id: '1673853233647-17ebc2d71b5f', alt: 'Woman watering plants lined up on a sunny window sill', shape: 'arch', ratio: 3 / 4 },
+  { id: '1737930218975-31708fdd43b5', alt: 'Woman lying on a couch reading a book', shape: 'pill', ratio: 4 / 3 },
+  { id: '1680210851280-77f3e542f2e0', alt: 'View through a doorway into a living room with a sofa, low table and potted plant', shape: 'slant', ratio: 4 / 5 },
+  { id: '1511822148790-e7b58ba14c72', alt: 'Two people painting a wall together with rollers', shape: 'pebble', ratio: 1 },
+  { id: '1616418928117-4e6d19be2df1', alt: 'Unmade bed with rumpled white linen beside a glowing lamp and a draped curtain', shape: 'arch-down', ratio: 3 / 4 },
+];
+const heroWidths = [280, 420, 640];
+const heroSizes = '(min-width: 900px) 20vw, 60vw';
+
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebSite',
+    '@id': abs('/#website'),
+    url: abs('/'),
+    name: SITE.name,
+    description: SITE.description,
+    inLanguage: SITE.locale,
+    publisher: { '@id': abs('/#organization') },
+  },
+  {
+    '@context': 'https://schema.org',
+    '@type': 'Organization',
+    '@id': abs('/#organization'),
+    name: SITE.name,
+    url: abs('/'),
+    logo: abs('/favicon.svg'),
+    description: SITE.description,
+  },
+];
+---
+
+<Base
+  title="Karama Company: Home Ideas, Color Palettes, Plant Care"
+  description={SITE.description}
+  schema={schema}
+  imageId={collage[2].id}
+  preloadImage={{
+    href: unsplash(collage[0].id, 640, collage[0].ratio),
+    srcset: unsplashSet(collage[0].id, heroWidths, collage[0].ratio),
+    sizes: heroSizes,
+  }}
+>
+  <section class="hero">
+    <h1>Homes that feel like someone lives there</h1>
+    <p class="lede">Color pairings with hex codes, layouts for small rooms, plants that survive, and how to look after the things you love. Straight answers, plenty of pictures.</p>
+    <div class="ribbon">
+      {collage.map((photo, i) => (
+        <div class:list={['ribbon-item', photo.shape, `r${i}`]} style={`aspect-ratio:${photo.ratio}`}>
+          <Img id={photo.id} alt={photo.alt} ratio={photo.ratio} widths={heroWidths} sizes={heroSizes} eager priority={i === 0} />
+        </div>
+      ))}
+    </div>
+  </section>
+
+  {bySilo.map(({ silo, items }, i) => (
+    <section class:list={['block', { flip: i % 2 === 1 }]} data-silo={silo.key}>
+      <div class="wrap block-grid">
+        <div class="block-intro">
+          <h2><a href={`/${silo.key}/`}>{silo.title}</a></h2>
+          <p>{silo.blurb}</p>
+          <a class="btn" href={`/${silo.key}/`}>
+            All {silo.name.toLowerCase()} guides
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+          </a>
+          <div class:list={['block-photo', i % 2 === 0 ? 'arch' : 'pebble']}>
+            <Img id={silo.photo.id} alt={silo.photo.alt} ratio={i % 2 === 0 ? 4 / 5 : 1} widths={[360, 560, 820]} sizes="(min-width: 900px) 28vw, 80vw" />
+          </div>
+        </div>
+        <div class="block-cards">
+          {items.slice(0, 3).map((a, n) => <Card article={a} index={n + i} showSilo={false} sizes="(min-width: 900px) 20vw, 92vw" />)}
+          {items.length > 3 && (
+            <ul class="also">
+              {items.slice(3).map((a) => (
+                <li>
+                  <a href={urlOf(a)}>
+                    {a.data.title}
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M8 7h9v9" /></svg>
+                  </a>
+                </li>
+              ))}
+            </ul>
+          )}
+        </div>
+      </div>
+    </section>
+  ))}
+
+  {rest.length > 0 && (
+    <section class="more">
+      <div class="wrap">
+        <h2>More to read</h2>
+        <div class="cards">
+          {rest.map((a, n) => <Card article={a} index={n + 2} />)}
+        </div>
+      </div>
+    </section>
+  )}
+</Base>
+
+<style>
+  .hero { padding-top: clamp(1.5rem, 4vw, 3.5rem); max-width: var(--wide); margin-inline: auto; }
+  .hero h1 {
+    font-size: clamp(3.1rem, 9.3vw, 9.6rem);
+    line-height: 0.9;
+    letter-spacing: -0.045em;
+    font-weight: 380;
+    padding-inline: var(--gutter);
+    position: relative;
+    z-index: 2;
+  }
+  .lede { max-width: 34rem; font-size: clamp(1.1rem, 1.5vw, 1.3rem); line-height: 1.5; margin-top: 1.6rem; padding-inline: var(--gutter); }
+
+  .ribbon {
+    display: flex; align-items: flex-start; gap: clamp(0.8rem, 2vw, 1.8rem);
+    padding: 2.5rem var(--gutter) 1rem;
+    overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+  }
+  .ribbon::-webkit-scrollbar { display: none; }
+  .ribbon-item { flex: none; width: 58vw; overflow: hidden; scroll-snap-align: center; background: color-mix(in srgb, var(--ink) 12%, transparent); transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .ribbon-item :global(img) { width: 100%; height: 100%; object-fit: cover; }
+  .ribbon-item:hover { transform: rotate(0deg) scale(1.03); }
+  .r0 { transform: rotate(-3deg); }
+  .r1 { transform: rotate(2deg); margin-top: 3rem; }
+  .r2 { transform: rotate(-1.5deg); }
+  .r3 { transform: rotate(3deg); margin-top: 2rem; }
+  .r4 { transform: rotate(-2deg); }
+
+  @media (min-width: 900px) {
+    .hero {
+      display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: clamp(0.8rem, 1.6vw, 1.6rem);
+      padding-inline: var(--gutter);
+    }
+    .hero h1 { grid-column: 1 / 13; grid-row: 1; padding-inline: 0; max-width: 14ch; }
+    .lede { grid-column: 1 / 6; grid-row: 2; padding-inline: 0; align-self: start; }
+    .ribbon { display: contents; }
+    .ribbon-item { width: auto; margin-top: 0; }
+    .r3 { grid-column: 10 / 13; grid-row: 1; align-self: end; margin-bottom: -2vw; }
+    .r2 { grid-column: 7 / 10; grid-row: 2 / 4; margin-top: 1.5vw; z-index: 1; }
+    .r4 { grid-column: 10 / 13; grid-row: 2 / 4; align-self: end; margin-top: 6vw; }
+    .r0 { grid-column: 1 / 4; grid-row: 3; margin-top: 3vw; }
+    .r1 { grid-column: 4 / 7; grid-row: 3; margin-top: 7vw; align-self: start; }
+  }
+
+  .block {
+    background-color: var(--bg); background-image: var(--grain);
+    border-radius: clamp(2rem, 6vw, 5rem) clamp(2rem, 6vw, 5rem) 0 0;
+    padding-block: clamp(3rem, 7vw, 6.5rem) clamp(5rem, 10vw, 9rem);
+    margin-top: clamp(-5rem, -6vw, -2.5rem);
+    position: relative;
+  }
+  .hero + .block { margin-top: clamp(3rem, 7vw, 6rem); }
+  .block-grid { display: grid; gap: clamp(2rem, 5vw, 5rem); }
+  .block-intro h2 { font-size: clamp(2.6rem, 5.2vw, 4.9rem); font-weight: 380; letter-spacing: -0.04em; }
+  .block-intro h2 a { text-decoration: none; }
+  .block-intro h2 a:hover { text-decoration: underline wavy var(--accent); text-decoration-thickness: 0.05em; }
+  .block-intro p { margin-block: 1.2rem 1.6rem; font-size: 1.15rem; max-width: 28rem; }
+  .block-photo { overflow: hidden; margin-top: 2.5rem; max-width: 19rem; transform: rotate(-2.5deg); transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .block-photo:hover { transform: rotate(0.5deg) scale(1.02); }
+  .flip .block-photo { transform: rotate(2.5deg); }
+  .block-cards { display: grid; gap: clamp(1.6rem, 3vw, 2.5rem); grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); align-items: start; }
+  .block-cards > :global(:nth-child(2)) { margin-top: clamp(0rem, 4vw, 4rem); }
+  .also { grid-column: 1 / -1; list-style: none; margin: clamp(1rem, 3vw, 2.5rem) 0 0; padding: 0; }
+  .also li { border-top: 1.5px solid color-mix(in srgb, var(--ink) 30%, transparent); }
+  .also li:last-child { border-bottom: 1.5px solid color-mix(in srgb, var(--ink) 30%, transparent); }
+  .also a { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.05rem 0.2rem; text-decoration: none; font-family: var(--display); font-variation-settings: 'SOFT' 100; font-size: clamp(1.3rem, 2.2vw, 1.85rem); line-height: 1.1; transition: padding 0.3s ease; }
+  .also a:hover { padding-left: 1rem; color: var(--accent); }
+  .also svg { flex: none; width: 1.4rem; height: 1.4rem; transition: transform 0.3s ease; }
+  .also a:hover svg { transform: rotate(45deg); }
+
+  @media (min-width: 900px) {
+    .block-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); align-items: start; }
+    .flip .block-grid { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
+    .flip .block-intro { order: 2; }
+    .block-intro { position: sticky; top: 2rem; }
+  }
+
+  .more {
+    background-color: var(--paper); background-image: var(--grain);
+    border-radius: clamp(2rem, 6vw, 5rem) clamp(2rem, 6vw, 5rem) 0 0;
+    margin-top: clamp(-5rem, -6vw, -2.5rem); position: relative;
+    padding-block: clamp(3rem, 7vw, 6.5rem) 1rem;
+  }
+  .more h2 { font-size: clamp(2.4rem, 5.5vw, 4.8rem); font-weight: 380; letter-spacing: -0.04em; margin-bottom: clamp(2rem, 4vw, 3.5rem); }
+</style>

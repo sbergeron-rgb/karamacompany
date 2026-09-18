@@ -1,0 +1,55 @@
+---
+import Base from './Base.astro';
+import Img from '../components/Img.astro';
+import { SITE, pageTitle, abs } from '../lib/site';
+
+interface Props {
+  title: string;
+  description: string;
+  photo?: { id: string; alt: string };
+  noindex?: boolean;
+}
+
+const { title, description, photo, noindex } = Astro.props;
+const schema = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    name: title,
+    description,
+    url: abs(Astro.url.pathname),
+    isPartOf: { '@id': abs('/#website') },
+  },
+];
+---
+
+<Base title={pageTitle(title)} description={description} imageId={photo?.id} noindex={noindex} schema={schema}>
+  <div class="wrap page">
+    <h1>{title}</h1>
+    {photo && (
+      <div class="page-photo arch">
+        <Img id={photo.id} alt={photo.alt} ratio={4 / 5} widths={[360, 560, 820]} sizes="(min-width: 900px) 24rem, 80vw" priority />
+      </div>
+    )}
+    <div class="page-body">
+      <slot />
+    </div>
+  </div>
+</Base>
+
+<style>
+  .page { padding-top: clamp(1.5rem, 4vw, 3rem); display: grid; gap: clamp(2rem, 5vw, 4rem); }
+  h1 { font-size: clamp(3rem, 9vw, 8rem); font-weight: 380; line-height: 0.92; letter-spacing: -0.045em; max-width: 14ch; }
+  .page-photo { overflow: hidden; max-width: 24rem; transform: rotate(2.5deg); }
+  .page-body { max-width: 44rem; font-size: 1.125rem; line-height: 1.72; }
+  .page-body :global(> * + *) { margin-top: 1.2em; }
+  .page-body :global(h2) { font-size: clamp(1.9rem, 3.4vw, 2.7rem); margin-top: 2em; }
+  .page-body :global(a) { text-decoration-color: var(--accent); font-weight: 550; }
+  .page-body :global(ul) { padding-left: 1.2em; }
+  @media (min-width: 900px) {
+    .page { grid-template-columns: 1.6fr 1fr; align-items: start; }
+    h1 { grid-column: 1 / -1; }
+    .page-body { grid-column: 1; grid-row: 2; }
+    .page-photo { grid-column: 2; grid-row: 2; justify-self: end; position: sticky; top: 2rem; }
+  }
+</style>

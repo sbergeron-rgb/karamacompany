@@ -1,0 +1,131 @@
+---
+import '@fontsource-variable/fraunces/soft.css';
+import '@fontsource-variable/hanken-grotesk';
+import '../styles/global.css';
+import displayFont from '@fontsource-variable/fraunces/files/fraunces-latin-soft-normal.woff2?url';
+import bodyFont from '@fontsource-variable/hanken-grotesk/files/hanken-grotesk-latin-wght-normal.woff2?url';
+import { SITE, SILOS, abs, unsplash, type SiloKey } from '../lib/site';
+
+interface Props {
+  title: string;
+  description: string;
+  silo?: SiloKey;
+  /** Unsplash id used for the social card and preloaded when `preloadImage` is set */
+  imageId?: string;
+  preloadImage?: { href: string; srcset: string; sizes: string };
+  type?: 'website' | 'article';
+  published?: Date;
+  modified?: Date;
+  noindex?: boolean;
+  schema?: object[];
+}
+
+const {
+  title,
+  description,
+  silo,
+  imageId = '1680210851280-77f3e542f2e0',
+  preloadImage,
+  type = 'website',
+  published,
+  modified,
+  noindex = false,
+  schema = [],
+} = Astro.props;
+
+const canonical = abs(Astro.url.pathname);
+const social = unsplash(imageId, 1200, 1200 / 630, 75);
+const year = new Date().getFullYear();
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {noindex ? <meta name="robots" content="noindex, follow" /> : <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />}
+
+    <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
+    <link rel="preload" href={displayFont} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={bodyFont} as="font" type="font/woff2" crossorigin />
+    {preloadImage && <link rel="preload" as="image" href={preloadImage.href} imagesrcset={preloadImage.srcset} imagesizes={preloadImage.sizes} fetchpriority="high" />}
+
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:type" content={type} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:image" content={social} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    {published && <meta property="article:published_time" content={published.toISOString()} />}
+    {modified && <meta property="article:modified_time" content={modified.toISOString()} />}
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={social} />
+
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="sitemap" href="/sitemap.xml" />
+    <link rel="alternate" type="application/rss+xml" title={SITE.name} href="/rss.xml" />
+    <meta name="theme-color" content="#eee3cf" />
+
+    {schema.map((item) => <script type="application/ld+json" set:html={JSON.stringify(item)} />)}
+  </head>
+  <body data-silo={silo}>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="site-head">
+      <div class="wrap">
+        <a class="wordmark" href="/" aria-label="Karama Company, home">
+          <svg viewBox="0 0 24 30" aria-hidden="true"><path fill="currentColor" d="M12 0C5.4 0 0 5.4 0 12v18h24V12C24 5.4 18.6 0 12 0Zm0 7a5 5 0 0 1 5 5v11H7V12a5 5 0 0 1 5-5Z" /></svg>
+          Karama Company
+        </a>
+        <nav class="nav" aria-label="Sections">
+          {SILOS.map((s) => (
+            <a href={`/${s.key}/`} aria-current={silo === s.key ? 'page' : undefined}>{s.name}</a>
+          ))}
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <slot />
+    </main>
+
+    <footer class="site-foot">
+      <div class="wrap">
+        <div class="foot-grid">
+          <div>
+            <h2>Karama Company</h2>
+            <p class="foot-about">An independent publication about making a home feel good to live in. Clear answers, real measurements, and photographs of rooms with people in them.</p>
+          </div>
+          <div>
+            <h2>Sections</h2>
+            <ul>
+              {SILOS.map((s) => <li><a href={`/${s.key}/`}>{s.title}</a></li>)}
+            </ul>
+          </div>
+          <div>
+            <h2>The publication</h2>
+            <ul>
+              <li><a href="/about/">About and editorial standards</a></li>
+              <li><a href="/privacy/">Privacy</a></li>
+              <li><a href="/rss.xml">RSS feed</a></li>
+              <li><a href="/sitemap.xml">Sitemap</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="foot-mark" aria-hidden="true">Karama Company</div>
+        <div class="foot-legal">
+          <span>© {year} Karama Company</span>
+          <span>Photography from Unsplash, credited on every article</span>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

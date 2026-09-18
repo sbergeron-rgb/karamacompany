@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+import Card from '../components/Card.astro';
+import { SITE, SILOS, allArticles } from '../lib/site';
+
+const picks = (await allArticles()).slice(0, 4);
+---
+
+<Base title={`Page not found | ${SITE.name}`} description="This page has moved or never existed. Here is where to go next." noindex>
+  <section class="wrap lost">
+    <h1>This room is empty</h1>
+    <p>The page you were after has moved or never existed. The rest of the house is still here.</p>
+    <nav class="rooms" aria-label="Sections">
+      {SILOS.map((s) => <a class="btn" href={`/${s.key}/`}>{s.name}</a>)}
+    </nav>
+    <div class="cards">
+      {picks.map((a, n) => <Card article={a} index={n} />)}
+    </div>
+  </section>
+</Base>
+
+<style>
+  .lost { padding-top: clamp(2rem, 6vw, 5rem); }
+  h1 { font-size: clamp(3rem, 10vw, 9rem); font-weight: 380; line-height: 0.9; letter-spacing: -0.045em; }
+  p { font-size: 1.25rem; max-width: 34rem; margin-top: 1.5rem; }
+  .rooms { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-block: 2rem clamp(3rem, 6vw, 5rem); }
+</style>
