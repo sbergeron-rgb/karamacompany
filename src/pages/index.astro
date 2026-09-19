@@ -79,8 +79,10 @@ const schema = [
             <Img id={silo.photo.id} alt={silo.photo.alt} ratio={i % 2 === 0 ? 4 / 5 : 1} widths={[360, 560, 820]} sizes="(min-width: 900px) 28vw, 80vw" />
           </div>
         </div>
+        <div class="block-main">
         <div class="block-cards">
-          {items.slice(0, 3).map((a, n) => <Card article={a} index={n + i} showSilo={false} sizes="(min-width: 900px) 20vw, 92vw" />)}
+          {items.slice(0, 3).map((a, n) => <Card article={a} index={n + i} showSilo={false} sizes="(min-width: 900px) 20vw, 70vw" />)}
+        </div>
           {items.length > 3 && (
             <ul class="also">
               {items.slice(3).map((a) => (
@@ -102,7 +104,7 @@ const schema = [
     <section class="more">
       <div class="wrap">
         <h2>More to read</h2>
-        <div class="cards">
+        <div class="cards cards-compact">
           {rest.map((a, n) => <Card article={a} index={n + 2} />)}
         </div>
       </div>
@@ -113,7 +115,7 @@ const schema = [
 <style>
   .hero { padding-top: clamp(1.5rem, 4vw, 3.5rem); max-width: var(--wide); margin-inline: auto; }
   .hero h1 {
-    font-size: clamp(3.1rem, 9.3vw, 9.6rem);
+    font-size: clamp(3.1rem, 9.2vw, 8rem);
     line-height: 0.9;
     letter-spacing: -0.045em;
     font-weight: 380;
@@ -129,7 +131,7 @@ const schema = [
     overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
   }
   .ribbon::-webkit-scrollbar { display: none; }
-  .ribbon-item { flex: none; width: 58vw; overflow: hidden; scroll-snap-align: center; background: color-mix(in srgb, var(--ink) 12%, transparent); transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .ribbon-item { flex: none; width: min(58vw, 17rem); overflow: hidden; scroll-snap-align: center; background: color-mix(in srgb, var(--ink) 12%, transparent); transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1); }
   .ribbon-item :global(img) { width: 100%; height: 100%; object-fit: cover; }
   .ribbon-item:hover { transform: rotate(0deg) scale(1.03); }
   .r0 { transform: rotate(-3deg); }
@@ -143,7 +145,8 @@ const schema = [
       display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: clamp(0.8rem, 1.6vw, 1.6rem);
       padding-inline: var(--gutter);
     }
-    .hero h1 { grid-column: 1 / 13; grid-row: 1; padding-inline: 0; max-width: 14ch; }
+    /* the title owns columns 1 to 9 and the round photo owns 10 to 12, so they can never cross */
+    .hero h1 { grid-column: 1 / 10; grid-row: 1; padding-inline: 0; }
     .lede { grid-column: 1 / 6; grid-row: 2; padding-inline: 0; align-self: start; }
     .ribbon { display: contents; }
     .ribbon-item { width: auto; margin-top: 0; }
@@ -163,28 +166,51 @@ const schema = [
   }
   .hero + .block { margin-top: clamp(3rem, 7vw, 6rem); }
   .block-grid { display: grid; gap: clamp(2rem, 5vw, 5rem); }
+  .block-grid > * { min-width: 0; }
   .block-intro h2 { font-size: clamp(2.6rem, 5.2vw, 4.9rem); font-weight: 380; letter-spacing: -0.04em; }
   .block-intro h2 a { text-decoration: none; }
   .block-intro h2 a:hover { text-decoration: underline wavy var(--accent); text-decoration-thickness: 0.05em; }
   .block-intro p { margin-block: 1.2rem 1.6rem; font-size: 1.15rem; max-width: 28rem; }
-  .block-photo { overflow: hidden; margin-top: 2.5rem; max-width: 19rem; transform: rotate(-2.5deg); transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .block-photo { display: none; overflow: hidden; max-width: 19rem; transform: rotate(-2.5deg); transition: transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1); }
   .block-photo:hover { transform: rotate(0.5deg) scale(1.02); }
   .flip .block-photo { transform: rotate(2.5deg); }
-  .block-cards { display: grid; gap: clamp(1.6rem, 3vw, 2.5rem); grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); align-items: start; }
-  .block-cards > :global(:nth-child(2)) { margin-top: clamp(0rem, 4vw, 4rem); }
-  .also { grid-column: 1 / -1; list-style: none; margin: clamp(1rem, 3vw, 2.5rem) 0 0; padding: 0; }
+
+  /* Small screens: the three cards sit in a sideways scroller that bleeds to the screen edges */
+  .block-cards {
+    display: flex; gap: 1.1rem; align-items: flex-start;
+    overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none;
+    margin-inline: calc(var(--gutter) * -1); padding-inline: var(--gutter); scroll-padding-inline: var(--gutter);
+    padding-block: 0.6rem;
+  }
+  .block-cards::-webkit-scrollbar { display: none; }
+  .block-cards > :global(*) { flex: 0 0 min(70vw, 18rem); scroll-snap-align: start; }
+
+  .also { list-style: none; margin: clamp(1.2rem, 3vw, 2.5rem) 0 0; padding: 0; }
   .also li { border-top: 1.5px solid color-mix(in srgb, var(--ink) 30%, transparent); }
   .also li:last-child { border-bottom: 1.5px solid color-mix(in srgb, var(--ink) 30%, transparent); }
-  .also a { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.05rem 0.2rem; text-decoration: none; font-family: var(--display); font-variation-settings: 'SOFT' 100; font-size: clamp(1.3rem, 2.2vw, 1.85rem); line-height: 1.1; transition: padding 0.3s ease; }
+  .also a { display: flex; justify-content: space-between; align-items: center; gap: 1rem; padding: 1.05rem 0.2rem; text-decoration: none; font-family: var(--display); font-variation-settings: 'SOFT' 100; font-size: clamp(1.25rem, 2.2vw, 1.85rem); line-height: 1.1; transition: padding 0.3s ease; }
   .also a:hover { padding-left: 1rem; color: var(--accent); }
   .also svg { flex: none; width: 1.4rem; height: 1.4rem; transition: transform 0.3s ease; }
   .also a:hover svg { transform: rotate(45deg); }
+
+  /* Tablets: words on one side, the silo photo on the other */
+  @media (min-width: 600px) {
+    .block-intro { display: grid; grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); grid-template-rows: auto auto auto 1fr; column-gap: 2rem; align-items: start; }
+    .block-intro > :not(.block-photo) { grid-column: 1; justify-self: start; }
+    .block-photo { display: block; grid-column: 2; grid-row: 1 / 5; justify-self: end; max-width: 15rem; }
+  }
 
   @media (min-width: 900px) {
     .block-grid { grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr); align-items: start; }
     .flip .block-grid { grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); }
     .flip .block-intro { order: 2; }
-    .block-intro { position: sticky; top: 2rem; }
+    .block-intro { display: block; position: sticky; top: 2rem; }
+    .block-photo { margin-top: 2.5rem; max-width: 19rem; }
+    .block-cards {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr)); gap: clamp(1.6rem, 3vw, 2.5rem);
+      overflow: visible; margin-inline: 0; padding: 0;
+    }
+    .block-cards > :global(:nth-child(2)) { margin-top: clamp(0rem, 4vw, 4rem); }
   }
 
   .more {

@@ -141,13 +141,13 @@ if (data.faq.length) {
 
   <aside class="wrap next">
     <h2>More on {silo.name.toLowerCase()}</h2>
-    <div class="cards">
+    <div class="cards cards-compact">
       {related.map((a, n) => <Card article={a} index={n} showSilo={false} />)}
     </div>
     <p class="all"><a class="btn" href={`/${silo.key}/`}>All {silo.name.toLowerCase()} guides</a></p>
 
     <h2 class="second">From the rest of the house</h2>
-    <div class="cards">
+    <div class="cards cards-compact">
       {elsewhere.map((a, n) => <Card article={a} index={n + 3} />)}
     </div>
   </aside>

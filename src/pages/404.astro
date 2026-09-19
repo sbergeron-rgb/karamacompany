@@ -1,27 +1,62 @@
 ---
 import Base from '../layouts/Base.astro';
+import Img from '../components/Img.astro';
 import Card from '../components/Card.astro';
 import { SITE, SILOS, allArticles } from '../lib/site';
 
-const picks = (await allArticles()).slice(0, 4);
+// One way back in per silo, so the row is always full and never four of the same thing.
+const articles = await allArticles();
+const picks = ['colors', 'plants', 'rooms']
+  .map((key) => articles.find((a) => a.data.silo === key))
+  .filter((a) => a !== undefined);
 ---
 
 <Base title={`Page not found | ${SITE.name}`} description="This page has moved or never existed. Here is where to go next." noindex>
   <section class="wrap lost">
-    <h1>This room is empty</h1>
-    <p>The page you were after has moved or never existed. The rest of the house is still here.</p>
-    <nav class="rooms" aria-label="Sections">
-      {SILOS.map((s) => <a class="btn" href={`/${s.key}/`}>{s.name}</a>)}
-    </nav>
-    <div class="cards">
-      {picks.map((a, n) => <Card article={a} index={n} />)}
+    <div class="lost-text">
+      <h1>Wrong door</h1>
+      <p>The page you were after has moved or never existed. The rest of the house is open.</p>
+      <a class="btn" href="/">
+        Back to the front page
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+      </a>
+      <nav class="rooms" aria-label="Sections">
+        {SILOS.map((s) => <a href={`/${s.key}/`} data-silo={s.key}>{s.title}</a>)}
+      </nav>
+    </div>
+    <div class="lost-photo arch">
+      <Img id="1559871753-75a00941f6b2" alt="Dark green front door under an arched fanlight, framed by climbing vines" ratio={4 / 5} widths={[360, 560, 820]} sizes="(min-width: 900px) 26rem, 80vw" priority />
+    </div>
+  </section>
+
+  <section class="wrap start">
+    <h2>Or start with one of these</h2>
+    <div class="trio cards-compact">
+      {picks.map((a, n) => <Card article={a} index={n + 1} sizes="(min-width: 900px) 26vw, 92vw" />)}
     </div>
   </section>
 </Base>
 
 <style>
-  .lost { padding-top: clamp(2rem, 6vw, 5rem); }
-  h1 { font-size: clamp(3rem, 10vw, 9rem); font-weight: 380; line-height: 0.9; letter-spacing: -0.045em; }
-  p { font-size: 1.25rem; max-width: 34rem; margin-top: 1.5rem; }
-  .rooms { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-block: 2rem clamp(3rem, 6vw, 5rem); }
+  .lost { display: grid; gap: clamp(2rem, 5vw, 4rem); align-items: center; padding-top: clamp(1.5rem, 4vw, 3rem); }
+  h1 { font-size: clamp(3.4rem, 10vw, 9.5rem); font-weight: 380; line-height: 0.9; letter-spacing: -0.045em; }
+  .lost-text p { font-size: clamp(1.15rem, 1.6vw, 1.35rem); line-height: 1.5; max-width: 30rem; margin-block: 1.6rem 1.8rem; }
+  .rooms { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 2.2rem; max-width: 38rem; }
+  .rooms a {
+    padding: 0.5rem 1rem; border-radius: 999px; text-decoration: none; font-weight: 550; font-size: 0.95rem;
+    background-color: var(--bg); border: 1.5px solid color-mix(in srgb, var(--ink) 30%, transparent);
+    transition: transform 0.25s ease;
+  }
+  .rooms a:nth-child(odd):hover { transform: translateY(-3px) rotate(-2deg); }
+  .rooms a:nth-child(even):hover { transform: translateY(-3px) rotate(2deg); }
+  .lost-photo { overflow: hidden; width: 100%; max-width: 26rem; justify-self: center; transform: rotate(2.5deg); }
+
+  .start { margin-top: clamp(4rem, 8vw, 7rem); }
+  .start h2 { font-size: clamp(2.2rem, 5vw, 4.2rem); font-weight: 380; letter-spacing: -0.04em; margin-bottom: clamp(1.6rem, 3vw, 2.6rem); }
+  .trio { display: grid; gap: clamp(1.6rem, 3vw, 2.8rem); align-items: start; }
+
+  @media (min-width: 900px) {
+    .lost { grid-template-columns: 1.4fr 1fr; }
+    .trio { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
 </style>
