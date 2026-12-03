@@ -5,7 +5,7 @@ export const SITE = {
   url: 'https://karamacompany.com',
   tagline: 'Homes that feel like someone lives there',
   description:
-    'Color pairings with hex codes, small room layouts, houseplant care, cleaning methods that work and design styles explained, from an independent home publication.',
+    'Color pairings with hex codes, small room layouts, houseplant care, cleaning methods and design styles explained, from an independent home publication.',
   email: 'hello@karamacompany.com',
   locale: 'en-US',
 };
@@ -21,6 +21,8 @@ export interface Photo {
 export interface Silo {
   key: SiloKey;
   name: string;
+  /** label of the button that opens the section */
+  all: string;
   title: string;
   seoTitle: string;
   blurb: string;
@@ -32,16 +34,18 @@ export const SILOS: Silo[] = [
   {
     key: 'colors',
     name: 'Colors',
+    all: 'All color guides',
     title: 'Color pairings that work',
     seoTitle: 'Color Pairings and Palettes With Hex Codes',
     blurb: 'What goes with what, and why, with hex codes you can take to the paint counter.',
     description:
-      'Color pairings for every room: what goes with sage green, navy, terracotta, grey, beige and more, with ready to use palettes and hex codes.',
+      'Color pairings for every room: what goes with sage green, navy, terracotta, gray, beige and more, with ready to use palettes and hex codes.',
     photo: { id: '1525909002-1b05e0c869d8', alt: 'Four paint rollers loaded with orange, green, blue and red paint', credit: 'David Pisnoy' },
   },
   {
     key: 'rooms',
     name: 'Rooms',
+    all: 'All small room guides',
     title: 'Small rooms, solved',
     seoTitle: 'Small Room Layouts and Ideas With Real Measurements',
     blurb: 'Layouts, clearances and furniture sizes for the rooms most of us actually have.',
@@ -52,6 +56,7 @@ export const SILOS: Silo[] = [
   {
     key: 'plants',
     name: 'Plants',
+    all: 'All plant guides',
     title: 'Houseplants that stay alive',
     seoTitle: 'Houseplant Care Guides That Keep Plants Alive',
     blurb: 'Light, water and soil in plain terms, plus honest notes on what is safe around pets.',
@@ -62,6 +67,7 @@ export const SILOS: Silo[] = [
   {
     key: 'care',
     name: 'Care',
+    all: 'All care guides',
     title: 'Looking after your things',
     seoTitle: 'How to Clean and Care for Furniture, Fabrics and Finishes',
     blurb: 'Cleaning methods that work without wrecking the velvet, the linen or the brass.',
@@ -72,6 +78,7 @@ export const SILOS: Silo[] = [
   {
     key: 'calm',
     name: 'Calm',
+    all: 'All calm home guides',
     title: 'How a home feels',
     seoTitle: 'Lighting, Scent and Layouts for a Calmer Home',
     blurb: 'Light temperature, scent, bedroom layout and the small rituals that change a room.',
@@ -82,6 +89,7 @@ export const SILOS: Silo[] = [
   {
     key: 'styles',
     name: 'Styles',
+    all: 'All design style guides',
     title: 'Design styles, explained',
     seoTitle: 'Interior Design Styles Explained and How to Get the Look',
     blurb: 'Japandi, wabi sabi, mid century and more: where they come from and how to get the look.',
@@ -98,7 +106,7 @@ export type Article = CollectionEntry<'articles'>;
 export const slugOf = (a: Article) => a.id.split('/').pop()!;
 export const urlOf = (a: Article) => `/${a.data.silo}/${slugOf(a)}/`;
 // The brand suffix is only added when the whole title still fits in a search result.
-export const pageTitle = (t: string) => (t.length + SITE.name.length + 3 <= 62 ? `${t} | ${SITE.name}` : t);
+export const pageTitle = (t: string) => (t.length + SITE.name.length + 3 <= 60 ? `${t} | ${SITE.name}` : t);
 export const abs = (path: string) => new URL(path, SITE.url).href;
 
 export async function allArticles(): Promise<Article[]> {

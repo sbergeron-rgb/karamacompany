@@ -8,7 +8,7 @@ hero:
   id: "1762755647813-017e128a4ba0"
   alt: "Monstera plant in a clay pot standing against a burnt orange wall"
   credit: "Febri Adiawarja"
-quick: "Terracotta goes with cream, sand beige, sage green, olive, dusty pink, navy blue and dark brown. It is a warm, muted orange, so it looks best with other earthy colors and with cool greens and blues that balance its heat. Avoid bright white, cool grey and saturated red beside it."
+quick: "Terracotta goes with cream, sand beige, sage green, olive, dusty pink, navy blue and dark brown. It is a warm, muted orange, so it looks best with other earthy colors and with cool greens and blues that balance its heat. Avoid bright white, cool gray and saturated red beside it."
 palette:
   - { name: "Terracotta", hex: "#C8694A", note: "the anchor" }
   - { name: "Cream", hex: "#F3EBDD", note: "walls, ceilings, trim" }
@@ -18,8 +18,8 @@ palette:
   - { name: "Dusty pink", hex: "#DDB0A0", note: "a tonal layer" }
   - { name: "Navy blue", hex: "#1F2A44", note: "the dark contrast" }
 faq:
-  - q: "Does terracotta go with grey?"
-    a: "Only with warm grey. A greige or a stone grey with a beige base works as a quiet background for terracotta. Cool blue greys make terracotta look harsh and orange, and the terracotta makes the grey look cold and flat in return. Charcoal is fine in small amounts for frames and lighting."
+  - q: "Does terracotta go with gray?"
+    a: "Only with warm gray. A greige or a stone gray with a beige base works as a quiet background for terracotta. Cool blue grays make terracotta look harsh and orange, and the terracotta makes the gray look cold and flat in return. Charcoal is fine in small amounts for frames and lighting."
   - q: "Is terracotta the same as burnt orange?"
     a: "They are close relatives. Terracotta is browner and more muted, named after fired clay, and it often carries a little pink. Burnt orange is more saturated and sits closer to true orange. Terracotta is easier to use on large surfaces, while burnt orange usually works better as an accent."
   - q: "What white paint goes with terracotta walls?"
@@ -44,11 +44,11 @@ Terracotta is unmistakably warm. You can lean into that with a tonal, all warm s
 
 ### Contrast
 
-Terracotta is a mid tone with a lot of visual weight. Against cream (#F3EBDD) it looks crisp and sunny. Against navy or dark brown (#3E3230) it looks rich. Against another mid tone of similar depth, such as a medium grey or a mid blue, it turns muddy, because neither color leads.
+Terracotta is a mid tone with a lot of visual weight. Against cream (#F3EBDD) it looks crisp and sunny. Against navy or dark brown (#3E3230) it looks rich. Against another mid tone of similar depth, such as a medium gray or a mid blue, it turns muddy, because neither color leads.
 
 ### The 60/30/10 proportion
 
-A little terracotta goes a long way. In most homes it is happiest as the 30 or the 10: a sofa, a rug, tile or a run of cushions against 60 percent cream or sand. If you want it on the walls as the full 60, keep the 30 very calm, in cream, natural linen and pale wood, and hold the 10 for one cool accent in sage, olive or navy. Two strong accent colors on top of terracotta walls is usually one too many.
+A little terracotta goes a long way. In most homes it is happiest as the 30 or the 10: a sofa, a rug, tile or a run of pillows against 60 percent cream or sand. If you want it on the walls as the full 60, keep the 30 very calm, in cream, natural linen and pale wood, and hold the 10 for one cool accent in sage, olive or navy. Two strong accent colors on top of terracotta walls is usually one too many.
 
 ![Leafy green houseplant growing in a weathered brown clay pot](https://images.unsplash.com/photo-1615227724110-3b19fb852842 "Photo by Amy Humphries on Unsplash")
 
@@ -58,7 +58,7 @@ A little terracotta goes a long way. In most homes it is happiest as the 30 or t
 | --- | --- | --- | --- |
 | Cream | #F3EBDD | Sunny, clean | Walls, ceilings, trim, bedding |
 | Sand beige | #D9C9B0 | Relaxed, desert like | Sofa, jute rug, limewash walls |
-| Sage green | #9CAF88 | Fresh, balanced | Cabinets, cushions, painted furniture |
+| Sage green | #9CAF88 | Fresh, balanced | Cabinets, pillows, painted furniture |
 | Deep olive | #5F6642 | Moody, Mediterranean | Velvet chair, lower cabinets, plants |
 | Dusty pink | #DDB0A0 | Soft, tonal | Bedding, plaster finish walls, lampshades |
 | Navy blue | #1F2A44 | Bold, grounded | Rug pattern, a painted door, ceramics |
@@ -70,30 +70,30 @@ For the other side of each pairing, read [what colors go with sage green](/color
 
 ### Living room
 
-Keep the walls cream (#F3EBDD) and let terracotta arrive through the big soft pieces: a terracotta (#C8694A) linen or leather sofa, or a rust toned rug under a sand (#D9C9B0) sofa. Add deep olive (#5F6642) in a velvet cushion or an armchair, plenty of real plants, and dark brown (#3E3230) wood for the coffee table. Woven textures such as jute, rattan and cane suit this palette, which is why terracotta turns up in so many [boho living room ideas](/styles/boho-living-room-ideas/). If you prefer a painted wall, put terracotta on the wall behind the sofa or around the fireplace rather than on every surface.
+Keep the walls cream (#F3EBDD) and let terracotta arrive through the big soft pieces: a terracotta (#C8694A) linen or leather sofa, or a rust toned rug under a sand (#D9C9B0) sofa. Add deep olive (#5F6642) in a velvet pillow or an armchair, plenty of real plants, and dark brown (#3E3230) wood for the coffee table. Woven textures such as jute, rattan and cane suit this palette, which is why terracotta turns up in so many [boho living room ideas](/styles/boho-living-room-ideas/). If you prefer a painted wall, put terracotta on the wall behind the sofa or around the fireplace rather than on every surface.
 
 ![Orange brown leather sofa in a bright living room with pale walls](https://images.unsplash.com/photo-1565374395542-0ce18882c857 "Photo by Francesca Tosolini on Unsplash")
 
 ### Bedroom
 
-Terracotta in a bedroom should be the soft, pink leaning kind. Try pale clay or dusty pink (#DDB0A0) walls, cream bedding, a terracotta (#C8694A) quilt or pair of pillowcases and one sage (#9CAF88) cushion to cool things down. Washed linen is the right fabric here, because its slightly rumpled texture matches the chalky look of the color. Flat or limewash finishes on the wall add to the effect. Imperfect, earthy surfaces like these are central to [wabi-sabi interior design](/styles/wabi-sabi-interior-design/), and the [cozy bedroom ideas](/calm/cozy-bedroom-ideas/) guide covers lamps and layers.
+Terracotta in a bedroom should be the soft, pink leaning kind. Try pale clay or dusty pink (#DDB0A0) walls, cream bedding, a terracotta (#C8694A) quilt or pair of pillowcases and one sage (#9CAF88) pillow to cool things down. Washed linen is the right fabric here, because its slightly rumpled texture matches the chalky look of the color. Flat or limewash finishes on the wall add to the effect. Imperfect, earthy surfaces like these are central to [wabi-sabi interior design](/styles/wabi-sabi-interior-design/), and the [cozy bedroom ideas](/calm/cozy-bedroom-ideas/) guide covers lamps and layers.
 
 ### Kitchen
 
-The floor is the classic place for terracotta in a kitchen. Real terracotta tiles, or porcelain versions in the same color, pair beautifully with cream walls and cabinets in sage (#9CAF88) or deep olive (#5F6642). Keep worktops pale, in butcher block or a warm white stone, and hardware in aged brass or black iron. If your floor is staying as it is, bring the color in with a zellige style backsplash, clay pots of herbs on the sill, or the wall of a breakfast nook painted in a clay shade.
+The floor is the classic place for terracotta in a kitchen. Real terracotta tiles, or porcelain versions in the same color, pair beautifully with cream walls and cabinets in sage (#9CAF88) or deep olive (#5F6642). Keep countertops pale, in butcher block or a warm white stone, and hardware in aged brass or black iron. If your floor is staying as it is, bring the color in with a zellige style backsplash, clay pots of herbs on the sill, or the wall of a breakfast nook painted in a clay shade.
 
 ### Bathroom
 
-Terracotta makes a bathroom feel warm even when the tiles are cold underfoot. Use terracotta or clay pink tile in the shower or across the floor, paint the walls cream (#F3EBDD) and add sand (#D9C9B0) towels. Brass taps work better than chrome here. A navy (#1F2A44) or deep green towel, a wooden stool and a trailing plant finish it. For a windowless bathroom, keep terracotta to the floor and accessories so the walls stay bright.
+Terracotta makes a bathroom feel warm even when the tiles are cold underfoot. Use terracotta or clay pink tile in the shower or across the floor, paint the walls cream (#F3EBDD) and add sand (#D9C9B0) towels. Brass faucets work better than chrome here. A navy (#1F2A44) or deep green towel, a wooden stool and a trailing plant finish it. For a windowless bathroom, keep terracotta to the floor and accessories so the walls stay bright.
 
 ![Room corner with potted plants in woven planters beside a patterned area rug](https://images.unsplash.com/photo-1505576391880-b3f9d713dc4f "Photo by Maria Orlova on Unsplash")
 
 ## What not to pair with terracotta
 
 - **Brilliant white.** The jump from pure white to warm clay is harsh, and it makes terracotta look more orange than it is. Use cream.
-- **Cool greys.** Blue based grey and terracotta make each other look worse. If the room has a grey sofa you cannot change, see [which colors work with grey](/colors/what-colors-go-with-grey/) and choose a bridge color such as sand or warm white.
+- **Cool grays.** Blue based gray and terracotta make each other look worse. If the room has a gray sofa you cannot change, see [which colors work with gray](/colors/what-colors-go-with-gray/) and choose a bridge color such as sand or warm white.
 - **Saturated red, purple or hot pink.** These sit too close to terracotta on the wheel and compete with it.
-- **Bright primary blue.** Navy and dusty blue flatter terracotta, but a vivid cobalt in equal amounts starts to look like a sports kit.
+- **Bright primary blue.** Navy and dusty blue flatter terracotta, but a vivid cobalt in equal amounts starts to look like a sports uniform.
 - **Too many warm tones at full strength.** Terracotta with mustard and red brown wood and orange toned lighting tips into a 1970s den. Pick one strong warm color and let the others be pale. If mustard is the one you love, there is a separate guide to [what goes with mustard yellow](/colors/what-colors-go-with-mustard-yellow/).
 
 ## How to test terracotta paint

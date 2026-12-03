@@ -1,7 +1,7 @@
 ---
-title: "Pothos care: light, water, propagation and yellow leaves"
-seoTitle: "Pothos Care: Light, Watering, Propagation and Fixes"
-description: "Pothos care is simple: bright indirect light, water when the top 2 inches of soil are dry, and prune leggy vines. Learn to fix yellow leaves and root cuttings."
+title: "Pothos plant care: light, water, propagation and yellow leaves"
+seoTitle: "Pothos Plant Care: Light, Watering, Propagation, Fixes"
+description: "Pothos plant care is simple: bright indirect light, water when the top 2 inches of soil are dry, prune leggy vines. How to fix yellow leaves and root cuttings."
 silo: plants
 pubDate: 2026-09-18
 hero:
@@ -15,7 +15,7 @@ faq:
   - q: "How long does it take pothos cuttings to root in water?"
     a: "Roots usually appear from the node within 7 to 14 days in a warm, bright room and reach 2 to 3 inches long in about four to six weeks, which is the right time to pot them up. Cuttings taken in winter or kept in a dim spot can take twice as long."
   - q: "Is pothos toxic to cats and dogs?"
-    a: "Yes. The ASPCA lists golden pothos as toxic to cats, dogs and horses. All parts contain insoluble calcium oxalate crystals that cause mouth pain, drooling, vomiting and difficulty swallowing when chewed. Hang the plant well out of reach, and call your vet or the ASPCA Animal Poison Control Center if your pet eats any."
+    a: "Yes. The ASPCA lists golden pothos as toxic to cats and dogs. All parts contain insoluble calcium oxalate crystals that cause mouth pain, drooling, vomiting and difficulty swallowing when chewed. Hang the plant well out of reach, and call your vet or the ASPCA Animal Poison Control Center if your pet eats any."
   - q: "Can pothos grow in low light?"
     a: "It survives in low light, such as 8 feet from a window or beside a north facing one, but growth slows, vines stretch and variegated types turn greener. For a full plant, move it to bright indirect light. It cannot live in a room with no window unless you add a grow light."
   - q: "How do I make my pothos fuller?"
@@ -24,7 +24,7 @@ faq:
 
 Pothos has a reputation as the plant you cannot kill, which is mostly true and slightly unhelpful. It will survive almost anything. Getting it to look full, glossy and evenly leafed from the soil to the tip of the vine takes a little more intention: the right window, a watering habit based on touch, and a willingness to cut it back. Here is the whole routine.
 
-## Pothos care at a glance
+## Pothos plant care at a glance
 
 | Need | What pothos wants |
 | --- | --- |
@@ -99,9 +99,9 @@ Once the roots are 2 to 3 inches long, usually after four to six weeks, pot the 
 
 ## Is pothos safe for cats and dogs?
 
-No. The ASPCA lists golden pothos as toxic to cats, dogs and horses. Every part of the plant contains insoluble calcium oxalate crystals. When a pet chews a leaf, the crystals cause immediate burning of the mouth and lips, heavy drooling, pawing at the face, vomiting and trouble swallowing. It is rarely fatal, but it is painful and a vet should be consulted.
+No. The [ASPCA lists golden pothos](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/golden-pothos) as toxic to cats and dogs. Every part of the plant contains insoluble calcium oxalate crystals. When a pet chews a leaf, the crystals cause immediate burning of the mouth and lips, heavy drooling, pawing at the face, vomiting and trouble swallowing. It is rarely fatal, but it is painful and a vet should be consulted.
 
-Trailing vines are tempting toys, so hang pothos from the ceiling or keep it on a shelf with no launch pad nearby, and sweep up pruned pieces straight away. If your pet does chew the plant, call your vet or the ASPCA Animal Poison Control Center at (888) 426-4435. If your cat is a committed leaf eater, the simpler answer is to choose from our list of [houseplants safe for cats](/plants/houseplants-safe-for-cats/).
+Trailing vines are tempting toys, so hang pothos from the ceiling or keep it on a shelf with no launch pad nearby, and sweep up pruned pieces right away. If your pet does chew the plant, call your vet or the ASPCA Animal Poison Control Center at (888) 426-4435. If your cat is a committed leaf eater, the simpler answer is to choose from our list of [houseplants safe for cats](/plants/houseplants-safe-for-cats/).
 
 ## Where pothos looks best
 

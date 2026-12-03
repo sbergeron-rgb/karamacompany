@@ -23,7 +23,7 @@ const toc = headings.filter((h) => h.depth === 2);
 const minutes = readingTime(article);
 const modified = data.updatedDate ?? data.pubDate;
 
-// Same silo first, then one neighbour from each of the other silos so link equity flows across the site.
+// Same silo first, then one neighbor from each of the other silos so link equity flows across the site.
 const sameSilo = articles.filter((a) => a.data.silo === data.silo && a.id !== article.id);
 const offset = sameSilo.length ? articles.indexOf(article) : 0;
 const related = [...sameSilo.slice(offset % Math.max(1, sameSilo.length)), ...sameSilo].filter((a, i, all) => all.indexOf(a) === i).slice(0, 3);
@@ -52,7 +52,7 @@ const schema: object[] = [
     wordCount: (article.body ?? '').split(/\s+/).length,
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     author: { '@type': 'Organization', name: SITE.name, url: abs('/about/') },
-    publisher: { '@type': 'Organization', '@id': abs('/#organization'), name: SITE.name, url: abs('/'), logo: { '@type': 'ImageObject', url: abs('/favicon.svg') } },
+    publisher: { '@type': 'Organization', '@id': abs('/#organization'), name: SITE.name, url: abs('/'), logo: { '@type': 'ImageObject', url: abs('/logo.png'), width: 512, height: 512 } },
     isPartOf: { '@id': abs('/#website') },
   },
   {
@@ -142,13 +142,13 @@ if (data.faq.length) {
   <aside class="wrap next">
     <h2>More on {silo.name.toLowerCase()}</h2>
     <div class="cards cards-compact">
-      {related.map((a, n) => <Card article={a} index={n} showSilo={false} />)}
+      {related.map((a, n) => <Card article={a} index={n} showSilo={false} compact />)}
     </div>
-    <p class="all"><a class="btn" href={`/${silo.key}/`}>All {silo.name.toLowerCase()} guides</a></p>
+    <p class="all"><a class="btn" href={`/${silo.key}/`}>{silo.all}</a></p>
 
     <h2 class="second">From the rest of the house</h2>
     <div class="cards cards-compact">
-      {elsewhere.map((a, n) => <Card article={a} index={n + 3} />)}
+      {elsewhere.map((a, n) => <Card article={a} index={n + 3} compact />)}
     </div>
   </aside>
 </Base>
@@ -222,6 +222,10 @@ if (data.faq.length) {
   .prose :global(table) { display: block; overflow-x: auto; width: 100%; border-collapse: separate; border-spacing: 0; font-size: 0.98rem; line-height: 1.45; background: color-mix(in srgb, var(--cream) 75%, transparent); border-radius: 1.4rem; margin-block: 2em; }
   .prose :global(th) { text-align: left; font-family: var(--display); font-variation-settings: 'SOFT' 100; font-weight: 500; font-size: 1.08rem; background: var(--ink); color: var(--cream); white-space: nowrap; }
   .prose :global(th), .prose :global(td) { padding: 0.8rem 1.1rem; vertical-align: top; min-width: 8rem; }
+  /* the last column holds the long notes: give it room so rows stay short when the table scrolls */
+  @media (max-width: 699px) {
+    .prose :global(td:last-child) { min-width: 13rem; }
+  }
   .prose :global(tr + tr td) { border-top: 1px solid color-mix(in srgb, var(--ink) 14%, transparent); }
 
   .prose :global(.shot) { margin: 2.6em 0; }

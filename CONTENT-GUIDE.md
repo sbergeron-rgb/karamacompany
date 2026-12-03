@@ -17,6 +17,7 @@ seoTitle: "What Colors Go With Sage Green? Palettes That Work"   # the <title>, 
 description: "Sage green pairs best with warm whites, terracotta, blush and deep charcoal. Here are palettes with hex codes for every room."  # 140 to 160 characters, states the answer
 silo: colors
 pubDate: 2026-09-18
+updatedDate: 2026-12-03                   # only after a real change to the content, never to look fresh
 hero:
   id: "1615800002234-05c4d488696c"      # Unsplash photo id, without the "photo-" prefix
   alt: "Sage green pillow on a white linen sofa in daylight"   # describe what is in the photo, written fresh
@@ -26,7 +27,7 @@ palette:                                  # colors silo only, 5 to 7 entries, re
   - { name: "Sage green", hex: "#9CAF88", note: "the anchor" }
   - { name: "Warm white", hex: "#F4EFE6", note: "walls and trim" }
 faq:                                      # 3 to 5 real questions people search, answers of 30 to 70 words
-  - q: "Does sage green go with grey?"
+  - q: "Does sage green go with gray?"
     a: "Yes. ..."
 ---
 ```
@@ -35,6 +36,7 @@ faq:                                      # 3 to 5 real questions people search,
 
 - 1100 to 1500 words. No H1 in the body. Use `##` and `###` headings phrased the way people search.
 - Open with the substance. No "In this article we will", no throat clearing, no restating the title.
+- US words as well as US spelling: gray, throw pillow, faucet, countertop, baseboard, trash can, right away. A cushion is only the part of a couch you sit on. Inches and feet first, metric in parentheses.
 - Specifics over adjectives: measurements, hex codes, product types, temperatures, timings, plant names with botanical names, light levels in plain terms.
 - Inline images: 3 to 5 per article, each alone on its own line, in this exact form:
   `![Fresh alt text describing the photo](https://images.unsplash.com/photo-<id> "Photo by <credit> on Unsplash")`
@@ -49,20 +51,21 @@ faq:                                      # 3 to 5 real questions people search,
 - No ordered (numbered) lists, no numbered headings, no "Step 1", no "01". Sequence is carried by headings and prose ("Start by", "Then", "Once that is dry").
 - No headline or heading that starts with a number or is built around a count ("12 plants that").
 - No invented first-hand experience, no "we tested", no fake statistics, no fake expert quotes, no invented brand claims. If something is general knowledge in the trade, state it plainly. Paint color names from real brands may be mentioned only if you are confident they exist (for example Farrow and Ball "Setting Plaster", Benjamin Moore "Hale Navy", Sherwin-Williams "Evergreen Fog").
-- Safety matters: never suggest mixing bleach with ammonia or vinegar, flag pet toxicity accurately (ASPCA listings), tell readers to spot test cleaning methods on hidden areas.
+- Safety matters: never suggest mixing bleach with ammonia or vinegar, flag pet toxicity accurately, tell readers to spot test cleaning methods on hidden areas.
+- Link the primary source for any safety claim, after opening the page and reading it: the ASPCA plant page for pet toxicity (a plant that is missing from the ASPCA database is not a safe plant, find a university extension page), the FDA for lilies and cats, ENERGY STAR for bulbs.
 - Tone: a friend who knows interiors. Warm, direct, a little opinionated, never salesy. Second person.
 
 ## All article slugs (for internal links)
 
-colors: what-colors-go-with-sage-green, what-colors-go-with-navy-blue, what-colors-go-with-terracotta, what-colors-go-with-grey, what-colors-go-with-beige, what-colors-go-with-mustard-yellow
+colors: what-colors-go-with-sage-green, what-colors-go-with-navy-blue, what-colors-go-with-terracotta, what-colors-go-with-gray, what-colors-go-with-beige, what-colors-go-with-mustard-yellow
 
 rooms: small-living-room-layout, small-bedroom-ideas, narrow-hallway-ideas, studio-apartment-layout, small-entryway-ideas, reading-nook-ideas
 
 plants: low-light-houseplants, pothos-care, snake-plant-care, monstera-care, how-often-to-water-houseplants, houseplants-safe-for-cats
 
-care: how-to-clean-a-velvet-sofa, how-to-wash-linen-sheets, how-to-remove-water-stains-from-wood, how-to-clean-a-jute-rug, how-to-clean-brass, how-often-to-wash-bedding
+care: how-to-clean-a-velvet-couch, how-to-wash-linen-sheets, how-to-remove-water-stains-from-wood, how-to-clean-a-jute-rug, how-to-clean-brass, how-often-to-wash-bedding
 
-calm: feng-shui-bedroom-layout, 2700k-vs-3000k-light-bulbs, how-to-make-your-home-smell-good, cozy-bedroom-ideas, spa-bathroom-ideas
+calm: feng-shui-bedroom-layout, 2700k-vs-3000k-light-bulbs, how-to-make-your-house-smell-good, cozy-bedroom-ideas, spa-bathroom-ideas
 
 styles: japandi-style, wabi-sabi-interior-design, mid-century-modern-style, scandinavian-interior-design, modern-cottage-style, boho-living-room-ideas
 
@@ -90,7 +93,7 @@ Format: `id | what Unsplash says is in the photo | photographer credit`
 1590310213828-8dc6d0037c71 | gray sofa chair near window | Anne Nygård
 1764010533326-c6916f3d6252 | three abstract art pieces hang above a gray sofa | Dmitry Kropachev
 1759722665623-c4c1075c0a6b | modern gray loveseat with plants and art | Costa Live
-1789353527986-8ed7c7e75dc8 | empty room with grey walls, white trim and light wood flooring | Josh Lemmon
+1789353527986-8ed7c7e75dc8 | empty room with gray walls, white trim and light wood flooring | Josh Lemmon
 1560448204-e02f11c3d0e2 | beige couch and armchair | Francesca Tosolini
 1768144092684-c1a5dd6c7aad | modern living room with a cream sofa and coffee tables | POOJAN THANEKAR
 1775029676739-86443af4010d | beige sofa with decorative pillows and a side table | Aleksandra Dementeva
@@ -198,7 +201,7 @@ Format: `id | what Unsplash says is in the photo | photographer credit`
 1542728929-2b5d9a0c8d48 | white bedspread | Sincerely Media
 1600414428640-f78a67c2aa3b | white pillow on bed | the blowup
 1606855637183-ea2a00b6f15f | white and gray bed linen | Susan Wilkinson
-1518019671582-55004f1bc9ab | grey linen fabric | Luca Laurence
+1518019671582-55004f1bc9ab | gray linen fabric | Luca Laurence
 1614226114676-8e02ac5f4763 | white textile close up | Jacinta Christos
 1543936177-12e24c26776a | wooden end table beside white wall | Suhyeon Choi
 1639690381680-4f2f4ba2a2ec | shadows from window blinds across a smooth light brown wooden surface | Bree Anne
@@ -297,7 +300,7 @@ Format: `id | what Unsplash says is in the photo | photographer credit`
 1593194632872-3d19dab6e278 | wooden two drawer nightstand | Megan Bucknall
 1616046229478-9901c5536a45 | wooden table with chairs, boho dining | Spacejoy
 1632119580908-ae947d4c7691 | living room with a green couch and a coffee table, boho | Spacejoy
-1615529182904-14819c35db37 | grey sofa with patterned pillows in a living room with woven pendant lights | Spacejoy
+1615529182904-14819c35db37 | gray sofa with patterned pillows in a living room with woven pendant lights | Spacejoy
 1631510083755-11ecb5172d81 | green and white throw pillows on green sofa | Spacejoy
 1617103996702-96ff29b1c467 | white and brown living room set, boho | Spacejoy
 1632120377007-c2adc3017b1e | living room filled with furniture and a fireplace, boho | Spacejoy

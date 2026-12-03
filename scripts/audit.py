@@ -25,7 +25,7 @@ for p in pages:
     html = open(p, encoding='utf-8').read()
     me = '/' + p[len('dist/'):].replace('index.html', '')
     for link in set(re.findall(r'href="(/[^"#?]*)', html)):
-        if link.startswith('/_astro') or link.endswith(('.xml', '.svg', '.txt')):
+        if link.startswith('/_astro') or link.endswith(('.xml', '.svg', '.txt', '.ico', '.png')):
             continue
         if link not in urls:
             broken.append((me, link))

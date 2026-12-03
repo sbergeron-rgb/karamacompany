@@ -106,7 +106,7 @@ Waterproof protectors have a thin membrane that high heat will crack or melt. Wa
 
 ## When to use a professional cleaner
 
-Send out silk filled and wool filled duvets, anything marked dry clean only, antique or hand stitched quilts, and oversized comforters if you have no access to a large machine. Ask for wet cleaning or a process suited to down where relevant, and air the item for a day afterwards before it goes back on the bed.
+Send out silk filled and wool filled duvets, anything marked dry clean only, antique or hand stitched quilts, and oversized comforters if you have no access to a large machine. Ask for wet cleaning or a process suited to down where relevant, and air the item for a day afterward before it goes back on the bed.
 
 ## Make the schedule easy to keep
 
@@ -114,4 +114,4 @@ Send out silk filled and wool filled duvets, anything marked dry clean only, ant
 
 Pick a fixed day for sheets and tie the slower jobs to the calendar: protectors at the start of each month, pillows and duvets at the change of season. Two sets of sheets per bed is the practical minimum, and three if closet space allows. If it does not, the under bed storage suggestions in these [small bedroom ideas](/rooms/small-bedroom-ideas/) are worth borrowing.
 
-Clean bedding does more for a bedroom than most decorating decisions. It is the base layer under every one of these [cozy bedroom ideas](/calm/cozy-bedroom-ideas/), it supports the restful, uncluttered feeling behind a good [feng shui bedroom layout](/calm/feng-shui-bedroom-layout/), and fresh sheets are one of the most reliable ways to [make your home smell good](/calm/how-to-make-your-home-smell-good/) without adding fragrance. If your headboard is upholstered, vacuum it on sheet day too, and deal with marks using the fabric code approach in [how to clean a velvet sofa](/care/how-to-clean-a-velvet-sofa/).
+Clean bedding does more for a bedroom than most decorating decisions. It is the base layer under every one of these [cozy bedroom ideas](/calm/cozy-bedroom-ideas/), it supports the restful, uncluttered feeling behind a good [feng shui bedroom layout](/calm/feng-shui-bedroom-layout/), and fresh sheets are one of the most reliable ways to [make your house smell good](/calm/how-to-make-your-house-smell-good/) without adding fragrance. If your headboard is upholstered, vacuum it on sheet day too, and deal with marks using the fabric code approach in [how to clean a velvet couch](/care/how-to-clean-a-velvet-couch/).

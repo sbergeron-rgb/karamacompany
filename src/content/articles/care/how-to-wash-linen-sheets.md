@@ -54,7 +54,7 @@ Skip detergents with optical brighteners for colored linen. They deposit a bluis
 
 Leave out fabric softener and dryer sheets entirely. They coat the fibers, cut absorbency and trap oils, which is the opposite of what you want from a fabric chosen for being cool and dry against skin. Leave out chlorine bleach too. It weakens flax, yellows white linen over time, and it must never be mixed with vinegar, ammonia or any other cleaner because the combination releases toxic gas. For whitening, an oxygen based bleach is the safe choice.
 
-![Close view of grey linen fabric showing the slubby woven texture](https://images.unsplash.com/photo-1518019671582-55004f1bc9ab "Photo by Luca Laurence on Unsplash")
+![Close view of gray linen fabric showing the slubby woven texture](https://images.unsplash.com/photo-1518019671582-55004f1bc9ab "Photo by Luca Laurence on Unsplash")
 
 ## Treat stains before the wash, not after the dryer
 
@@ -108,4 +108,4 @@ Everyday linen bedding never needs dry cleaning. Send it out only for heirloom o
 
 ## How often to wash them
 
-Weekly for most sleepers, every two weeks at the outside, and pillowcases more often if you have oily skin or wear hair products to bed. The full rhythm for everything on the bed, including pillows, duvets and mattress protectors, is laid out in [how often to wash bedding](/care/how-often-to-wash-bedding/). Two sets in rotation will keep both lasting longer, and if closet space is tight, the storage suggestions in these [small bedroom ideas](/rooms/small-bedroom-ideas/) help. While you are in a cleaning frame of mind, a velvet headboard follows the same rules as upholstery in [how to clean a velvet sofa](/care/how-to-clean-a-velvet-sofa/), and freshly washed linen is one of the quietest ways to [make your home smell good](/calm/how-to-make-your-home-smell-good/).
+Weekly for most sleepers, every two weeks at most, and pillowcases more often if you have oily skin or wear hair products to bed. The full rhythm for everything on the bed, including pillows, duvets and mattress protectors, is laid out in [how often to wash bedding](/care/how-often-to-wash-bedding/). Two sets in rotation will keep both lasting longer, and if closet space is tight, the storage suggestions in these [small bedroom ideas](/rooms/small-bedroom-ideas/) help. While you are in a cleaning frame of mind, a velvet headboard follows the same rules as upholstery in [how to clean a velvet couch](/care/how-to-clean-a-velvet-couch/), and freshly washed linen is one of the quietest ways to [make your house smell good](/calm/how-to-make-your-house-smell-good/).

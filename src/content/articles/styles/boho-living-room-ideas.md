@@ -8,10 +8,10 @@ hero:
   id: "1632119580908-ae947d4c7691"
   alt: "Boho living room with a green couch, a coffee table and relaxed layered decor"
   credit: "Spacejoy"
-quick: "A boho living room layers pattern, texture and plants over a warm neutral base. Start with off white walls and a comfortable low sofa, add a vintage or kilim style rug, mix cushions in terracotta, mustard and olive, bring in rattan or cane, hang a woven pendant, and group plants at different heights. Keep one color thread running through everything."
+quick: "A boho living room layers pattern, texture and plants over a warm neutral base. Start with off white walls and a comfortable low sofa, add a vintage or kilim style rug, mix pillows in terracotta, mustard and olive, bring in rattan or cane, hang a woven pendant, and group plants at different heights. Keep one color thread running through everything."
 palette:
   - { name: "Warm white", hex: "#F5EFE4", note: "walls, the calm backdrop" }
-  - { name: "Terracotta", hex: "#C4673F", note: "cushions, pots and rugs" }
+  - { name: "Terracotta", hex: "#C4673F", note: "pillows, pots and rugs" }
   - { name: "Mustard", hex: "#D6A43A", note: "a throw or an armchair" }
   - { name: "Olive", hex: "#6E7345", note: "sofa or large textiles" }
   - { name: "Deep teal", hex: "#2F5D62", note: "one cool, rich accent" }
@@ -24,7 +24,7 @@ faq:
   - q: "What is the difference between boho and eclectic style?"
     a: "Eclectic style mixes periods and styles of any kind, often quite formally, with a planned balance. Boho is a specific mix: relaxed, low, textile heavy, plant filled and inspired by travel, craft and the counterculture of the 1960s and 1970s. All boho rooms are eclectic, but not all eclectic rooms are boho."
   - q: "Can I do boho style in a small living room?"
-    a: "Yes. Keep walls and the largest piece of furniture light, use one large rug instead of several small ones, hang plants and lighting to free the floor, and swap a second sofa for floor cushions or a pouf that can be moved. Pattern works best concentrated in cushions and one rug."
+    a: "Yes. Keep walls and the largest piece of furniture light, use one large rug instead of several small ones, hang plants and lighting to free the floor, and swap a second sofa for floor cushions or a pouf that can be moved. Pattern works best concentrated in pillows and one rug."
 ---
 
 Boho style is a relaxed, layered way of decorating that mixes pattern, handmade textiles, natural materials, plants and objects gathered over time, with comfort ranked above formality. In a living room that means low, loungey seating, rugs on rugs, a warm earthy palette and the sense that the person who lives there has been somewhere and made something.
@@ -33,11 +33,11 @@ Boho style is a relaxed, layered way of decorating that mixes pattern, handmade 
 
 Boho is short for bohemian. In nineteenth century France, "bohémien" was the word used for Romani people, who were wrongly believed to have come from Bohemia. It was then applied to the poor artists, writers and musicians of Paris who lived unconventionally and cared more about art than respectability. Henri Murger's stories about that world, published as a book in 1851, later became the basis for Puccini's 1896 opera La Bohème.
 
-The look we recognise today owes more to the 1960s and 1970s. Young Western travellers brought home rugs, embroideries and block printed cottons from Morocco, India and Central Asia. At the same time, a craft revival filled homes with macrame, pottery, rattan and houseplants. Floor cushions and low seating replaced the formal three piece suite. Today's boho rooms keep that spirit but usually sit on a lighter, calmer base.
+The look we recognize today owes more to the 1960s and 1970s. Young Western travelers brought home rugs, embroideries and block printed cottons from Morocco, India and Central Asia. At the same time, a craft revival filled homes with macrame, pottery, rattan and houseplants. Floor cushions and low seating replaced the formal matching living room set. Today's boho rooms keep that spirit but usually sit on a lighter, calmer base.
 
 One point of respect: many signature boho textiles come from living craft traditions. Buy from makers or fair trade sellers when you can, and learn what a piece is and where it comes from.
 
-![Grey sofa with patterned pillows beneath woven pendant lights](https://images.unsplash.com/photo-1615529182904-14819c35db37 "Photo by Spacejoy on Unsplash")
+![Gray sofa with patterned pillows beneath woven pendant lights](https://images.unsplash.com/photo-1615529182904-14819c35db37 "Photo by Spacejoy on Unsplash")
 
 ## The elements of a boho living room
 
@@ -46,7 +46,7 @@ One point of respect: many signature boho textiles come from living craft tradit
 The trick is a quiet envelope and loud contents. Keep walls light so the textiles can be busy.
 
 - Warm white, #F5EFE4, for walls
-- Terracotta, #C4673F, for cushions, pots and rugs
+- Terracotta, #C4673F, for pillows, pots and rugs
 - Mustard, #D6A43A, for a throw or an armchair
 - Olive, #6E7345, for the sofa or large textiles
 - Deep teal, #2F5D62, as one cool, rich accent
@@ -72,13 +72,13 @@ Overhead, a woven rattan, bamboo or seagrass pendant throws patterned shadows an
 
 Textiles are the heart of the style. Useful names to know when you shop:
 
-- **Kilim:** a flat woven wool rug with geometric motifs, made across Turkey, Iran and neighbouring regions
+- **Kilim:** a flat woven wool rug with geometric motifs, made across Turkey, Iran and neighboring regions
 - **Beni Ourain:** a thick Moroccan wool rug, cream with dark diamond lines
 - **Suzani:** an embroidered cloth from Central Asia, good as a wall hanging or throw
-- **Block print:** hand stamped Indian cotton, ideal for cushions and curtains
+- **Block print:** hand stamped Indian cotton, ideal for pillow covers and curtains
 - **Mud cloth:** hand dyed cotton from Mali with bold graphic marks
 
-Layer a smaller patterned rug at an angle over a large jute one to get the rug on rug look for less money. Jute is tough but dislikes water, so read [how to clean a jute rug](/care/how-to-clean-a-jute-rug/) first. If you go for a jewel toned velvet sofa, our guide to [cleaning a velvet sofa](/care/how-to-clean-a-velvet-sofa/) will keep the pile looking fresh.
+Layer a smaller patterned rug at an angle over a large jute one to get the rug on rug look for less money. Jute is tough but dislikes water, so read [how to clean a jute rug](/care/how-to-clean-a-jute-rug/) first. If you go for a jewel toned velvet couch, our guide to [cleaning a velvet couch](/care/how-to-clean-a-velvet-couch/) will keep the pile looking fresh.
 
 ### Plants
 
@@ -86,14 +86,14 @@ No style uses plants more generously. Combine a tall floor plant, a trailing pla
 
 ## Boho vs the styles people confuse it with
 
-| | Boho | Scandi boho | Eclectic | Maximalism |
+| Feature | Boho | Scandi boho | Eclectic | Maximalism |
 |---|---|---|---|---|
 | Base | Warm white or earthy walls | White walls, pale wood | Any | Often dark or patterned walls |
 | Color | Earth tones plus a jewel tone | Neutrals with a little terracotta | Varies widely | Saturated, many colors |
 | Pattern | Global, handmade, layered | One or two patterns | Mixed periods | Pattern on pattern everywhere |
 | Furniture | Low, relaxed, rattan and vintage | Simple Nordic shapes | Mixed periods, often formal | Bold, ornate, plentiful |
 | Plants | Many | Several | Optional | Optional |
-| Mood | Free, warm, well travelled | Calm with texture | Curated | Exuberant |
+| Mood | Free, warm, well traveled | Calm with texture | Curated | Exuberant |
 
 If you want the texture without the color, the Scandi boho column is your lane, and our guide to [Scandinavian interior design](/styles/scandinavian-interior-design/) gives you the base. If you love imperfect handmade objects but want far fewer of them, read about [wabi sabi interior design](/styles/wabi-sabi-interior-design/).
 
@@ -107,7 +107,7 @@ Start by painting the walls warm white. It is the cheapest way to make busy text
 
 ### The seating area
 
-Keep the sofa you have if it is comfortable, and change its character with a large cotton throw, a block printed bedspread tucked over the seat, or new cushion covers. Buy covers instead of whole cushions and reuse the inserts. Mix sizes, such as two 22 inch squares, two 18 inch squares and a lumbar, in three patterns that share a color. Add one pouf. For placement in a tight room, use our [small living room layout](/rooms/small-living-room-layout/) guide.
+Keep the sofa you have if it is comfortable, and change its character with a large cotton throw, a block printed bedspread tucked over the seat, or new pillow covers. Buy covers instead of whole pillows and reuse the inserts. Mix sizes, such as two 22 inch squares, two 18 inch squares and a lumbar, in three patterns that share a color. Add one pouf. For placement in a tight room, use our [small living room layout](/rooms/small-living-room-layout/) guide.
 
 ### The focal wall
 
@@ -125,7 +125,7 @@ A rattan chair, a sheepskin, a floor lamp and a small side table make a reading 
 
 ### Scent and atmosphere
 
-Boho rooms engage more than the eyes. Incense, candles and dried herbs are traditional, though go gently if you have pets or asthma, and ventilate. See [how to make your home smell good](/calm/how-to-make-your-home-smell-good/) for low smoke options.
+Boho rooms engage more than the eyes. Incense, candles and dried herbs are traditional, though go gently if you have pets or asthma, and ventilate. See [how to make your house smell good](/calm/how-to-make-your-house-smell-good/) for low smoke options.
 
 ## Mistakes that make boho look like a showroom, or a mess
 

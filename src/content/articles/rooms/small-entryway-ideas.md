@@ -104,5 +104,5 @@ One plant is enough. Entries tend to be dim and drafty, so pick something tough:
 - A console so deep the door cannot open past 90 degrees.
 - Too many hooks. Eight hooks means eight coats on display. Give each person one or two and move the rest to a closet.
 - A thick, plush rug that the door drags across or that curls at the corners.
-- No closed storage at all. One basket, drawer or lidded box for the ugly things, such as dog leads, sunscreen and spare keys, keeps the surface clear.
+- No closed storage at all. One basket, drawer or lidded box for the ugly things, such as dog leashes, sunscreen and spare keys, keeps the surface clear.
 - Shoes in a loose pile. Set a limit of two pairs per person by the door and provide exactly that much space.

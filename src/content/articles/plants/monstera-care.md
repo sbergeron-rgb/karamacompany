@@ -1,7 +1,7 @@
 ---
-title: "Monstera care: light, water, moss poles and split leaves"
-seoTitle: "Monstera Care: Light, Water, Moss Pole and Split Leaves"
-description: "Monstera care means bright indirect light, water when the top 2 to 3 inches of soil are dry, a chunky aroid mix and a moss pole. See how to get split leaves."
+title: "Monstera plant care: light, water, poles and split leaves"
+seoTitle: "Monstera Plant Care: Light, Water and Split Leaves"
+description: "Monstera plant care means bright indirect light, water when the top 2 to 3 inches of soil are dry, a chunky mix and a moss pole. See how to get split leaves."
 silo: plants
 pubDate: 2026-09-18
 hero:
@@ -24,7 +24,7 @@ faq:
 
 Monstera deliciosa is a climber from the rainforests of southern Mexico and Central America, where it starts life on the forest floor and scrambles up tree trunks toward the canopy. That one fact explains nearly all of its care. It wants dappled brightness rather than hard sun, roots that dry a little between drinks, a chunky mix like forest litter, and something to climb. Give it those four things and you get the big split leaves that made it famous.
 
-## Monstera care at a glance
+## Monstera plant care at a glance
 
 | Need | What a monstera wants |
 | --- | --- |
@@ -56,7 +56,7 @@ You cannot force fenestrations, but you can stop holding them back:
 - Feed during the growing season and keep watering consistent.
 - Be patient. Each new leaf should be a little bigger and more divided than the last.
 
-A leaf that unfurls solid will stay solid. Splits never develop afterwards, so judge your progress by the newest growth.
+A leaf that unfurls solid will stay solid. Splits never develop afterward, so judge your progress by the newest growth.
 
 ![Close up of a monstera leaf showing deep splits and oval holes](https://images.unsplash.com/photo-1585598117791-876ce25c1884 "Photo by Thimo van Leeuwen on Unsplash")
 
@@ -107,7 +107,7 @@ Those brown cords growing from the stem are aerial roots. In the wild they grip 
 
 ## Is monstera safe for cats and dogs?
 
-No. The ASPCA lists Monstera deliciosa, under the names cutleaf philodendron and Swiss cheese plant, as toxic to cats and dogs. All green parts contain insoluble calcium oxalate crystals. Chewing releases them into the mouth and causes intense burning, drooling, pawing at the face, vomiting and difficulty swallowing.
+No. The [ASPCA lists Monstera deliciosa](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/swiss-cheese-plant), under the names cutleaf philodendron and Swiss cheese plant, as toxic to cats and dogs. All green parts contain insoluble calcium oxalate crystals. Chewing releases them into the mouth and causes intense burning, drooling, pawing at the face, vomiting and difficulty swallowing.
 
 A large monstera cannot go on a high shelf, so in a home with a plant chewing pet, keep it in a room they cannot enter. If your pet bites a leaf, call your vet or the ASPCA Animal Poison Control Center at (888) 426-4435. For a big, leafy, worry free alternative such as an areca palm or a money tree, see our list of [houseplants safe for cats](/plants/houseplants-safe-for-cats/).
 

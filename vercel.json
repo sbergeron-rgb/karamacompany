@@ -1,7 +1,23 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "trailingSlash": true,
+  "redirects": [
+    { "source": "/shop/:path*/", "destination": "/about/", "permanent": true },
+    { "source": "/blog/:path*/", "destination": "/", "permanent": true },
+    { "source": "/colors/what-colors-go-with-grey/", "destination": "/colors/what-colors-go-with-gray/", "permanent": true },
+    { "source": "/care/how-to-clean-a-velvet-sofa/", "destination": "/care/how-to-clean-a-velvet-couch/", "permanent": true },
+    { "source": "/calm/how-to-make-your-home-smell-good/", "destination": "/calm/how-to-make-your-house-smell-good/", "permanent": true }
+  ],
   "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        { "key": "X-Content-Type-Options", "value": "nosniff" },
+        { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+        { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" },
+        { "key": "Permissions-Policy", "value": "camera=(), geolocation=(), microphone=()" }
+      ]
+    },
     {
       "source": "/_astro/(.*)",
       "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]

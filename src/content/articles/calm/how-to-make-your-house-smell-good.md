@@ -1,19 +1,19 @@
 ---
 title: "How to make your house smell good all the time"
 seoTitle: "How to Make Your House Smell Good (and Keep It Fresh)"
-description: "To make your house smell good, remove odor sources first: drains, bins, textiles and stale air. Then layer scent with simmer pots, candles and diffusers."
+description: "To make your house smell good, remove odor sources first: drains, trash cans, textiles and stale air. Then layer scent with simmer pots, candles and diffusers."
 silo: calm
 pubDate: 2026-09-18
 hero:
   id: "1668112037360-900ff60ef6f7"
   alt: "Lit candle in a glass jar glowing on a dark table"
   credit: "Kate Laine"
-quick: "To make your house smell good, remove odors before adding scent. Clean drains and bins, wash throws, cushion covers and pet bedding, and open windows on opposite sides for 10 to 15 minutes a day. Then layer a light scent: a simmer pot, one candle or a reed diffuser per room, never all at once."
+quick: "To make your house smell good, remove odors before adding scent. Clean drains and trash cans, wash throws, pillow covers and pet bedding, and open windows on opposite sides for 10 to 15 minutes a day. Then layer a light scent: a simmer pot, one candle or a reed diffuser per room, never all at once."
 faq:
   - q: "Why does my house smell bad even though it is clean?"
-    a: "The usual culprits are things a normal clean skips: a dry or dirty drain, the inside of the trash can, the dishwasher filter, damp towels, sofa cushions, curtains, rugs and pet bedding. Soft furnishings hold odor for months. High humidity makes all of it worse, so check that bathroom and kitchen fans are actually being used."
+    a: "The usual culprits are things a normal clean skips: a dry or dirty drain, the inside of the trash can, the dishwasher filter, damp towels, sofa cushions, curtains, rugs and pet bedding. Fabrics hold odor for months. High humidity makes all of it worse, so check that bathroom and kitchen fans are actually being used."
   - q: "How can I make my house smell good naturally?"
-    a: "Open the windows daily, wash soft furnishings regularly and use baking soda on rugs and mattresses. For scent, simmer citrus peel, a cinnamon stick and a few cloves in water on the stove while you are in the kitchen, or bring in fresh herbs such as rosemary and mint. Natural does not always mean safe for pets, so check before using oils."
+    a: "Open the windows daily, wash throws and pillow covers regularly and use baking soda on rugs and mattresses. For scent, simmer citrus peel, a cinnamon stick and a few cloves in water on the stove while you are in the kitchen, or bring in fresh herbs such as rosemary and mint. Natural does not always mean safe for pets, so check before using oils."
   - q: "Are essential oil diffusers safe around cats and dogs?"
     a: "Use caution. Many essential oils, including tea tree, eucalyptus, peppermint, citrus, pine, cinnamon, clove, wintergreen and ylang ylang, are flagged by veterinary poison control sources as harmful to pets, and cats and birds are especially sensitive. If you diffuse at all, use a well ventilated room your pet can leave, and ask your vet first."
   - q: "What do hotels use to smell so good?"
@@ -32,13 +32,13 @@ Your nose stops registering constant smells within minutes, which is why you not
 
 A sour or sewage like smell in a kitchen or bathroom is nearly always a drain. Food film and soap scum build up inside the pipe just below the opening. Pour half a cup of baking soda into the drain, follow with a cup of white vinegar, let it fizz for 10 to 15 minutes and flush with a kettle of hot water. For persistent smells, an enzyme drain cleaner used overnight digests the buildup. Never combine drain products, and never mix bleach with vinegar or ammonia, because the fumes are dangerous.
 
-If the smell comes from a guest bathroom or a basement floor drain that rarely gets used, the water in the U shaped trap under it has probably evaporated, which lets sewer gas through. Run the tap for 30 seconds once every couple of weeks to refill it.
+If the smell comes from a guest bathroom or a basement floor drain that rarely gets used, the water in the U shaped trap under it has probably evaporated, which lets sewer gas through. Run the water for 30 seconds once every couple of weeks to refill it.
 
 For a garbage disposal, grind a tray of ice cubes with a handful of coarse salt, then a few strips of lemon peel, with cold water running. Pull out and scrub the rubber splash guard, which is usually the dirtiest part of the sink.
 
-### Bins, the fridge and the dishwasher
+### Trash cans, the fridge and the dishwasher
 
-Changing the bag does not clean the bin. Once a month, take the trash can outside or into the shower, wash it with hot water and dish soap, dry it fully and sprinkle a tablespoon of baking soda in the bottom before the new bag goes in. Compost caddies need the same weekly.
+Changing the bag does not clean the can. Once a month, take it outside or into the shower, wash it with hot water and dish soap, dry it fully and sprinkle a tablespoon of baking soda in the bottom before the new bag goes in. Compost pails need the same weekly.
 
 In the fridge, wipe spills from the shelves and door seals, and keep an open dish of baking soda inside, replaced every three months. In the dishwasher, twist out the filter at the bottom and rinse it, since trapped food there is a common source of a swampy kitchen smell.
 
@@ -49,14 +49,14 @@ Fabric is a sponge for cooking smells, smoke, pets and sweat. A home can be spot
 | Item | How often | Method |
 |---|---|---|
 | Sheets and pillowcases | Weekly | Warm wash, dry fully before remaking the bed |
-| Throw blankets and cushion covers | Monthly | Check the care label, wash cool, air dry |
+| Throw blankets and pillow covers | Monthly | Check the care label, wash cool, air dry |
 | Pet bedding | Every one to two weeks | Hottest wash the label allows, unscented detergent |
 | Curtains | Two to four times a year | Wash or steam, vacuum with a brush attachment between washes |
 | Rugs and carpet | Vacuum weekly, deodorize monthly | Sprinkle baking soda, leave 30 minutes, vacuum slowly |
 | Mattress | Twice a year | Baking soda for an hour, vacuum, air with the windows open |
 | Bath towels and mats | Every three to four uses | Hot wash, dry completely, never leave damp in a heap |
 
-Spot test any cleaning method on a hidden area first, especially on natural fibers. Jute hates water, so follow the dry methods in [how to clean a jute rug](/care/how-to-clean-a-jute-rug/). Velvet upholstery needs its own approach, covered in [how to clean a velvet sofa](/care/how-to-clean-a-velvet-sofa/). For the bed, see [how often to wash bedding](/care/how-often-to-wash-bedding/).
+Spot test any cleaning method on a hidden area first, especially on natural fibers. Jute hates water, so follow the dry methods in [how to clean a jute rug](/care/how-to-clean-a-jute-rug/). Velvet upholstery needs its own approach, covered in [how to clean a velvet couch](/care/how-to-clean-a-velvet-couch/). For the bed, see [how often to wash bedding](/care/how-often-to-wash-bedding/).
 
 ![Orange tabby cat lying on a bed](https://images.unsplash.com/photo-1609660791404-afdd1da51718 "Photo by Jose Hernandez-Uribe on Unsplash")
 
@@ -113,4 +113,4 @@ Many essential oils are unsafe around cats and dogs. Tea tree, eucalyptus, peppe
 
 ## A simple routine that keeps it fresh
 
-Daily, open the windows for 10 minutes, take out food waste and run the fans when you cook and shower. Weekly, wash the sheets and towels, vacuum rugs and upholstery, and flush the kitchen drain with hot water. Monthly, wash the bins, the throws and the dishwasher filter. With that rhythm going, the scented layer becomes a pleasure, not a cover up. The same approach on a smaller scale is what makes a bathroom feel like a retreat, which we cover in [spa bathroom ideas](/calm/spa-bathroom-ideas/).
+Daily, open the windows for 10 minutes, take out food waste and run the fans when you cook and shower. Weekly, wash the sheets and towels, vacuum rugs and upholstery, and flush the kitchen drain with hot water. Monthly, wash the trash cans, the throws and the dishwasher filter. With that rhythm going, the scented layer becomes a pleasure, not a cover up. The same approach on a smaller scale is what makes a bathroom feel like a retreat, which we cover in [spa bathroom ideas](/calm/spa-bathroom-ideas/).

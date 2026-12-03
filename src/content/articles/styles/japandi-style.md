@@ -31,7 +31,7 @@ Japandi style is a hybrid of Japanese and Scandinavian interior design: calm, lo
 
 ## Where japandi style comes from
 
-The word blends "Japan" and "Scandi", and as a label it is recent. It spread through design media and social platforms in the late 2010s. The exchange behind it is much older. After Japan reopened to foreign trade in the 1850s, Japanese woodwork, ceramics and prints travelled to Europe and left a lasting mark on designers there, including in the Nordic countries. Through the twentieth century, Nordic furniture makers and Japanese craftspeople kept recognising the same values in each other's work: honest joinery, unpainted timber, objects made for daily use rather than display.
+The word blends "Japan" and "Scandi", and as a label it is recent. It spread through design media and social platforms in the late 2010s. The exchange behind it is much older. After Japan reopened to foreign trade in the 1850s, Japanese woodwork, ceramics and prints traveled to Europe and left a lasting mark on designers there, including in the Nordic countries. Through the twentieth century, Nordic furniture makers and Japanese craftspeople kept recognizing the same values in each other's work: honest joinery, unpainted wood, objects made for daily use rather than display.
 
 Two ideas sit underneath the look. From Japan comes wabi sabi, the acceptance of imperfection and age, which we cover in our guide to [wabi sabi interior design](/styles/wabi-sabi-interior-design/). From the Nordic side comes hygge, the Danish habit of making a room feel sheltering and sociable, explained in our guide to [Scandinavian interior design](/styles/scandinavian-interior-design/).
 
@@ -66,7 +66,7 @@ Everything sits low. Look for a sofa with a seat height of around 15 to 16 inche
 
 ### Lighting
 
-Paper is the signature. The reference point is Isamu Noguchi's Akari series, which he began designing in 1951 using washi paper over bamboo ribbing, made by lantern craftsmen in Gifu, Japan. A plain paper globe pendant gives a similar diffuse glow for very little money. Use several low sources, such as a floor lantern and a table lamp, rather than one bright ceiling fitting, and choose warm bulbs. Our comparison of [2700K and 3000K light bulbs](/calm/2700k-vs-3000k-light-bulbs/) explains why 2700K suits this palette.
+Paper is the signature. The reference point is Isamu Noguchi's Akari series, which he began designing in 1951 using washi paper over bamboo ribbing, made by lantern craftsmen in Gifu, Japan. A plain paper globe pendant gives a similar diffuse glow for very little money. Use several low sources, such as a floor lantern and a table lamp, rather than one bright ceiling fixture, and choose warm bulbs. Our comparison of [2700K and 3000K light bulbs](/calm/2700k-vs-3000k-light-bulbs/) explains why 2700K suits this palette.
 
 ### Textiles
 
@@ -80,9 +80,9 @@ Use fewer plants than you think, and make each one sculptural. One tall plant in
 
 ## Japandi vs Scandinavian vs wabi sabi vs minimalism
 
-| | Japandi | Scandinavian | Wabi sabi | Minimalism |
+| Feature | Japandi | Scandinavian | Wabi sabi | Minimalism |
 |---|---|---|---|---|
-| Palette | Warm off whites, earth tones, one dark accent | White, pale grey, soft pastels | Earthy, greyed, unbleached | White, black, grey |
+| Palette | Warm off whites, earth tones, one dark accent | White, pale gray, soft pastels | Earthy, grayed, unbleached | White, black, gray |
 | Woods | Pale and dark together | Pale only: birch, ash, pine, light oak | Weathered, reclaimed, knotted | Often none, or a single tone |
 | Furniture height | Low | Standard | Low and irregular | Standard, very sleek |
 | Attitude to wear | Accepted | Kept fresh | Celebrated | Avoided |

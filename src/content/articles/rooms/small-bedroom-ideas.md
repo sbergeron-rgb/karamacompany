@@ -6,7 +6,7 @@ silo: rooms
 pubDate: 2026-09-18
 hero:
   id: "1765464184843-105e144bd54b"
-  alt: "Compact bedroom with a single bed placed beside a window with a view outside"
+  alt: "Compact bedroom with a twin bed placed beside a window with a view outside"
   credit: "SR LEE"
 quick: "Pick the bed by room width so at least 24 inches (61 cm), ideally 30, stays clear on each walking side. Center the headboard on the wall facing the door if you can, swap table lamps for wall sconces, use the space under the bed for storage, and keep walls, bedding and curtains in one light palette."
 faq:

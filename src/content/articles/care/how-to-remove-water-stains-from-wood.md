@@ -48,7 +48,7 @@ Whatever method you choose, try it first somewhere nobody will see: the undersid
 
 ## What you need and how long it takes
 
-For white rings: a hairdryer, an iron with the water emptied out, clean white cotton cloths (a plain T-shirt or a flour sack towel), petroleum jelly or full fat mayonnaise, plain white non-gel toothpaste, baking soda, and furniture paste wax for afterwards. Extra fine 0000 steel wool and mineral oil are the last resort.
+For white rings: a hairdryer, an iron with the water emptied out, clean white cotton cloths (a plain T-shirt or a flour sack towel), petroleum jelly or full fat mayonnaise, plain white non-gel toothpaste, baking soda, and furniture paste wax for afterward. Extra fine 0000 steel wool and mineral oil are the last resort.
 
 Heat takes 10 to 20 minutes. The oil method is five minutes of effort and a night of waiting. Dark stain removal is a weekend project with drying time between stages.
 
@@ -78,7 +78,7 @@ This is the safest method for shellac and older lacquer finishes, which can be s
 
 If a ghost of the ring remains, the top surface of the finish itself is etched, and you need to polish it back very slightly. Mix equal parts plain white toothpaste (not gel, not whitening formulas with harsh grit) and baking soda. Rub it on with a soft cloth, moving with the grain and using light pressure, for no more than a minute. Wipe off with a barely damp cloth and dry at once.
 
-The last resort before refinishing is 0000 steel wool dipped in mineral oil, stroked gently with the grain. It removes a whisper of finish and will leave a gloss surface looking duller in that spot, so plan to blend the whole top afterwards with paste wax, applied thin and buffed after it hazes.
+The last resort before refinishing is 0000 steel wool dipped in mineral oil, stroked gently with the grain. It removes a whisper of finish and will leave a gloss surface looking duller in that spot, so plan to blend the whole top afterward with paste wax, applied thin and buffed after it hazes.
 
 ![Person in yellow rubber gloves wiping down a wooden surface with a cloth](https://images.unsplash.com/photo-1758272421751-963195322eaa "Photo by Vitaly Gariev on Unsplash")
 
@@ -111,4 +111,4 @@ Hand the job to a furniture restorer if the piece is antique or valuable, if it 
 
 Houseplants are the biggest cause of dark stains, because a pot can leak slowly for weeks before anyone lifts it. Use a glazed saucer with a cork or felt mat under it, never an unglazed terracotta saucer directly on wood, and water on a schedule that suits the plant, which is covered in [how often to water houseplants](/plants/how-often-to-water-houseplants/). Keep coasters where drinks actually land, put trivets under hot dishes, and wipe spills within minutes. A coat of paste wax once or twice a year gives a film finish a little extra time before moisture gets in.
 
-Some marks are worth keeping. A faint ring on a farmhouse table is the kind of honest wear that [wabi-sabi interior design](/styles/wabi-sabi-interior-design/) celebrates, so fix the ones that bother you and let the rest be. If the table has brass pulls or a brass inlay, mask them off before any of this and see [how to clean brass](/care/how-to-clean-brass/) for the right approach. For the soft furnishings nearby, [how to clean a velvet sofa](/care/how-to-clean-a-velvet-sofa/) and [how to clean a jute rug](/care/how-to-clean-a-jute-rug/) follow the same philosophy: gentlest method first, and as little water as possible.
+Some marks are worth keeping. A faint ring on a farmhouse table is the kind of honest wear that [wabi-sabi interior design](/styles/wabi-sabi-interior-design/) celebrates, so fix the ones that bother you and let the rest be. If the table has brass pulls or a brass inlay, mask them off before any of this and see [how to clean brass](/care/how-to-clean-brass/) for the right approach. For the upholstery and rugs nearby, [how to clean a velvet couch](/care/how-to-clean-a-velvet-couch/) and [how to clean a jute rug](/care/how-to-clean-a-jute-rug/) follow the same philosophy: gentlest method first, and as little water as possible.

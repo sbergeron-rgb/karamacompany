@@ -97,4 +97,4 @@ A few plants do a lot in a one room home, particularly tall ones that act as sof
 - A full-size sectional. It dictates the entire layout and rarely leaves a proper path.
 - Blocking the window with a tall bookcase, a wardrobe or the back of a headboard.
 - Bar stools at a counter with no knee room. You need 10 to 12 inches (25 to 30 cm) between the seat and the underside of the counter, so a 36 inch counter takes a 24 to 26 inch stool.
-- Forgetting smell and sound. Cooking and sleeping share the same air, so a lidded trash can and the tips in [how to make your home smell good](/calm/how-to-make-your-home-smell-good/) matter more here than anywhere.
+- Forgetting smell and sound. Cooking and sleeping share the same air, so a lidded trash can and the tips in [how to make your house smell good](/calm/how-to-make-your-house-smell-good/) matter more here than anywhere.

@@ -12,22 +12,22 @@ quick: "Scandinavian interior design is a Nordic approach to the home based on l
 palette:
   - { name: "Soft white", hex: "#F5F3EE", note: "walls, ceilings and trim" }
   - { name: "Pale birch", hex: "#E3D3B8", note: "floors and furniture" }
-  - { name: "Light grey", hex: "#C9CCCB", note: "sofas and rugs" }
+  - { name: "Light gray", hex: "#C9CCCB", note: "sofas and rugs" }
   - { name: "Dusty blue", hex: "#8FA3B0", note: "a cool accent" }
   - { name: "Muted blush", hex: "#DDBFB3", note: "a warm accent" }
   - { name: "Graphite", hex: "#3B3D40", note: "thin lines and frames" }
 faq:
   - q: "What is the difference between hygge and lagom?"
-    a: "Hygge is a Danish and Norwegian word for a feeling of cosy, relaxed togetherness, the mood of candles, blankets and unhurried company. Lagom is Swedish and means just the right amount, neither too much nor too little. In a home, hygge shapes the atmosphere while lagom guides how much you own."
+    a: "Hygge is a Danish and Norwegian word for a feeling of cozy, relaxed togetherness, the mood of candles, blankets and unhurried company. Lagom is Swedish and means just the right amount, neither too much nor too little. In a home, hygge shapes the atmosphere while lagom guides how much you own."
   - q: "Why are Scandinavian interiors so white?"
     a: "Nordic winters bring very short days, so interiors are designed to bounce as much daylight around as possible. White and pale walls, light floors, bare or sheer dressed windows and reflective surfaces all stretch the available light. The pale base also lets wood grain and textiles provide the warmth."
   - q: "Is Scandinavian design the same as minimalism?"
     a: "No. Both avoid clutter, but Scandinavian rooms are meant to be comfortable and lived in. You will find sheepskins, stacks of books, candles, children's drawings and plants. Minimalism removes those layers. Scandinavian design edits them so the room stays calm without feeling empty."
   - q: "What wood is used in Scandinavian design?"
-    a: "Pale native timbers: birch, ash, pine, beech and light oak. Finishes are usually soap, white oil or matte lacquer, which keep the wood blond and stop it yellowing. Dark stains are rare. If your floors are orange toned, a large pale rug is the simplest correction."
+    a: "Pale native timbers: birch, ash, pine, beech and light oak. Finishes are usually soap, white oil or matte lacquer, which keep the wood blond and slow the yellowing. Dark stains are rare. If your floors are orange toned, a large pale rug is the simplest correction."
 ---
 
-Scandinavian interior design is the home style of Denmark, Sweden, Norway and their Nordic neighbours: bright, pared back rooms where every object has a job and is pleasant to use. It balances two instincts, keeping things simple and keeping people comfortable, which is why it has outlasted almost every trend since the 1950s.
+Scandinavian interior design is the home style of Denmark, Sweden, Norway and their Nordic neighbors: bright, pared back rooms where every object has a job and is pleasant to use. It balances two instincts, keeping things simple and keeping people comfortable, which is why it has outlasted almost every trend since the 1950s.
 
 ## Where Scandinavian interior design comes from
 
@@ -41,11 +41,11 @@ The rest of the world caught on in the 1950s. The Design in Scandinavia exhibiti
 
 **Hygge** is a Danish and Norwegian word for a feeling: relaxed, sheltered, usually shared. It is not a product category. A room supports hygge when it has soft pools of light, somewhere to sit close together, and nothing demanding your attention.
 
-**Lagom** is Swedish and means just the right amount. Applied to the home, it is a brake on excess: enough chairs, enough cushions, enough storage, and no more.
+**Lagom** is Swedish and means just the right amount. Applied to the home, it is a brake on excess: enough chairs, enough pillows, enough storage, and no more.
 
 ![Scandinavian living room with simple furniture arranged around a fireplace](https://images.unsplash.com/photo-1723748972084-4124765e0a55 "Photo by Clay Banks on Unsplash")
 
-## The recognisable elements
+## The recognizable elements
 
 ### The Scandinavian color palette
 
@@ -53,12 +53,12 @@ The base is pale to stretch the daylight, and color arrives in small, soft amoun
 
 - Soft white, #F5F3EE, for walls, ceilings and trim
 - Pale birch, #E3D3B8, for floors and furniture
-- Light grey, #C9CCCB, for sofas and rugs
+- Light gray, #C9CCCB, for sofas and rugs
 - Dusty blue, #8FA3B0, as a cool accent
 - Muted blush, #DDBFB3, as a warm accent
 - Graphite, #3B3D40, for thin lines and frames
 
-Choose a white with a drop of warmth, since a stark blue white feels clinical in north light. Grey is the workhorse neutral here, and our guide to [colors that go with grey](/colors/what-colors-go-with-grey/) shows how to stop it turning cold.
+Choose a white with a drop of warmth, since a stark blue white feels clinical in north light. Gray is the workhorse neutral here, and our guide to [colors that go with gray](/colors/what-colors-go-with-gray/) shows how to keep it from turning cold.
 
 ### Materials
 
@@ -76,7 +76,7 @@ This is where Nordic homes differ most from others. Instead of one bright ceilin
 
 ### Textiles
 
-Textiles deliver the comfort: wool throws, sheepskins over hard chairs, linen cushion covers, flat woven cotton rugs. Pattern is welcome in small doses, usually simple stripes, checks or graphic botanical prints in two colors. Swap heavier layers in for winter and lighter ones for summer.
+Textiles deliver the comfort: wool throws, sheepskins over hard chairs, linen pillow covers, flat woven cotton rugs. Pattern is welcome in small doses, usually simple stripes, checks or graphic botanical prints in two colors. Swap heavier layers in for winter and lighter ones for summer.
 
 ### Plants
 
@@ -86,13 +86,13 @@ Greenery stands out well against white. Trailing plants on shelves and one large
 
 ## Scandinavian vs japandi vs minimalism vs mid century modern
 
-| | Scandinavian | Japandi | Minimalism | Mid century modern |
+| Feature | Scandinavian | Japandi | Minimalism | Mid century modern |
 |---|---|---|---|---|
-| Walls | White and pale grey | Warm off white and greige | White | Warm white, some wood panelling |
+| Walls | White and pale gray | Warm off white and greige | White | Warm white, some wood paneling |
 | Woods | Blond only | Pale and dark together | Little or none | Teak, walnut, rosewood |
 | Color | Soft pastels, small amounts | Muted earth tones | Monochrome | Mustard, olive, orange, teal |
 | Furniture height | Standard | Low | Standard | Low |
-| Textiles | Layered and cosy | Plain and sparse | Very few | Textured, geometric |
+| Textiles | Layered and cozy | Plain and sparse | Very few | Textured, geometric |
 | Mood | Bright and friendly | Calm and grounded | Crisp and spare | Optimistic and graphic |
 
 If you like this look but want it darker and quieter, read our guide to [japandi style](/styles/japandi-style/). If you want more pattern, painted furniture and flowers, [modern cottage style](/styles/modern-cottage-style/) shares the same love of comfort.
@@ -103,11 +103,11 @@ Scandinavian style is one of the cheapest to achieve, because affordable flat pa
 
 ### Living room
 
-Start with paint. A warm soft white on walls, ceiling and trim brightens the room more than any purchase. Then choose a simple sofa in light grey or oatmeal with a washable cover. Add a pale wood coffee table, one sheepskin, two wool or linen cushions and a flat woven rug large enough for the front legs of every seat. Finish with lamps at three different heights. Our [small living room layout](/rooms/small-living-room-layout/) guide covers furniture placement when space is short.
+Start with paint. A warm soft white on walls, ceiling and trim brightens the room more than any purchase. Then choose a simple sofa in light gray or oatmeal with a washable cover. Add a pale wood coffee table, one sheepskin, two wool or linen pillows and a flat woven rug large enough for the front legs of every seat. Finish with lamps at three different heights. Our [small living room layout](/rooms/small-living-room-layout/) guide covers furniture placement when space is short.
 
 ### Bedroom
 
-White or pale grey linen bedding, a simple wood or white painted bed frame, a stool or wall shelf instead of a bulky nightstand, and a clip on or wall mounted reading light. Keep the window dressing sheer, and add a blackout roller blind behind it if summer light wakes you. There are more space savers in our [small bedroom ideas](/rooms/small-bedroom-ideas/), and texture tips in [cozy bedroom ideas](/calm/cozy-bedroom-ideas/).
+White or pale gray linen bedding, a simple wood or white painted bed frame, a stool or wall shelf instead of a bulky nightstand, and a clip on or wall mounted reading light. Keep the curtains sheer, and add a blackout roller shade behind them if summer light wakes you. There are more space savers in our [small bedroom ideas](/rooms/small-bedroom-ideas/), and texture tips in [cozy bedroom ideas](/calm/cozy-bedroom-ideas/).
 
 ![Scandinavian bedroom with a simply made bed and a small table beside it](https://images.unsplash.com/photo-1724582586413-6b69e1c94a17 "Photo by Prydumano Design on Unsplash")
 
@@ -125,14 +125,14 @@ Use rugs and pendant lights to mark zones instead of bulky dividers, and keep on
 
 ## Mistakes that make it look like a showroom
 
-**One shop, one trip.** A room bought entirely from a single flat pack catalogue looks like the display bay. Mix in secondhand wood pieces, an inherited chair, handmade ceramics.
+**One store, one trip.** A room bought entirely from a single flat pack catalog looks like the store display. Mix in secondhand wood pieces, an inherited chair, handmade ceramics.
 
-**Cold white everything.** Blue toned white paint, cool bulbs and grey floors feel like a clinic. Warm the white, use 2700K bulbs and let real wood show.
+**Cold white everything.** Blue toned white paint, cool bulbs and gray floors feel like a clinic. Warm the white, use 2700K bulbs and let real wood show.
 
 **No texture.** Pale rooms need contrast you can feel: chunky wool against smooth linen, sheepskin against painted wood, a rough ceramic on a sleek shelf.
 
-**Treating hygge as a shopping list.** Slogan cushions and piles of faux fur miss the point. Hygge comes from light levels and how seating is arranged for conversation.
+**Treating hygge as a shopping list.** Slogan pillows and piles of faux fur miss the point. Hygge comes from light levels and how seating is arranged for conversation.
 
-**Forgetting lagom.** Twelve cushions and forty candles is not the right amount. Edit until each thing has room around it.
+**Forgetting lagom.** Twelve pillows and forty candles is not the right amount. Edit until each thing has room around it.
 
 **Erasing personality.** Nordic homes are full of books, art and children's drawings. Hang what you love. Just hang it with breathing space.

@@ -98,7 +98,7 @@ Leaf cuttings also work but test your patience. Cut a healthy leaf into 3 to 4 i
 
 ## Is a snake plant safe for cats and dogs?
 
-No. The ASPCA lists snake plant as toxic to cats and dogs. The leaves contain saponins, bitter compounds that cause drooling, nausea, vomiting and diarrhea when a pet chews or swallows them. Most cases are mild to moderate, but a small animal that eats a lot can become dehydrated. If your pet chews the plant, call your vet or the ASPCA Animal Poison Control Center at (888) 426-4435.
+No. The [ASPCA lists snake plant](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/snake-plant) as toxic to cats and dogs. The leaves contain saponins, bitter compounds that cause drooling, nausea, vomiting and diarrhea when a pet chews or swallows them. Most cases are mild to moderate, but a small animal that eats a lot can become dehydrated. If your pet chews the plant, call your vet or the ASPCA Animal Poison Control Center at (888) 426-4435.
 
 The tough leaves do not tempt most pets the way a trailing vine does, but cats that chew grass may try them. Put the plant in a room the animal does not use, or pick from our list of [houseplants safe for cats](/plants/houseplants-safe-for-cats/). The cast iron plant gives a similar upright, low light silhouette with no risk.
 

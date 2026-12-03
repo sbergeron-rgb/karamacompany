@@ -13,7 +13,7 @@ faq:
   - q: "How can I make my bathroom feel like a spa cheaply?"
     a: "Declutter first, which is free. Then spend on the things you touch and see most: two good white bath towels, a cotton or teak bath mat, warm light bulbs and matching pump bottles for soap and lotion. A plant and a candle finish it. The whole list can come in under a hundred and fifty dollars."
   - q: "What colors make a bathroom look like a spa?"
-    a: "A restrained, natural palette: white, warm white, sand, stone grey, soft sage and pale wood, with black or brass in small amounts. The spa effect comes from limiting the number of colors to two or three and repeating them, so towels, mat, shower curtain and accessories all belong together."
+    a: "A restrained, natural palette: white, warm white, sand, stone gray, soft sage and pale wood, with black or brass in small amounts. The spa effect comes from limiting the number of colors to two or three and repeating them, so towels, mat, shower curtain and accessories all belong together."
   - q: "What plants do well in a bathroom?"
     a: "Plants that like humidity and tolerate lower light: Boston fern, bird's nest fern, spider plant, pothos, heartleaf philodendron, prayer plant and air plants. All of them still need a window. In a bathroom with no natural light, rotate a plant in for a week at a time or use a good faux one."
   - q: "Is it safe to hang eucalyptus in the shower?"
@@ -53,7 +53,7 @@ Towel weight is measured in GSM, grams per square meter, and it tells you more t
 
 For most homes, 500 to 700 GSM in 100 percent cotton is the sweet spot. Turkish cotton is known for drying quickly, Egyptian and other long staple cottons for plushness. Waffle weave towels are lighter, dry fast and look very spa like in a small or damp bathroom. Skip fabric softener, which coats the fibers and makes towels less absorbent over time.
 
-Two bath towels and two hand towels per person is enough. Display them the way a spa does: rolled in a basket or on an open shelf, or folded in thirds lengthwise and hung over a bar. Hooks hold more towels in a small room, but bars dry them faster. Wash bath towels every three to four uses and let them dry fully between showers. For the rest of the linen cupboard, see [how often to wash bedding](/care/how-often-to-wash-bedding/).
+Two bath towels and two hand towels per person is enough. Display them the way a spa does: rolled in a basket or on an open shelf, or folded in thirds lengthwise and hung over a bar. Hooks hold more towels in a small room, but bars dry them faster. Wash bath towels every three to four uses and let them dry fully between showers. For the rest of the linen closet, see [how often to wash bedding](/care/how-often-to-wash-bedding/).
 
 ## Fix the lighting without rewiring
 
@@ -72,14 +72,14 @@ A bathroom with a window is one of the best rooms in the house for tropical plan
 | Plant | Light needed | Pet safety (ASPCA) |
 |---|---|---|
 | Boston fern (Nephrolepis exaltata) | Bright, indirect | Non toxic to cats and dogs |
-| Bird's nest fern (Asplenium nidus) | Low to medium, indirect | Non toxic to cats and dogs |
+| Parlor palm (Chamaedorea elegans) | Low to medium, indirect | Non toxic to cats and dogs |
 | Spider plant (Chlorophytum comosum) | Medium, indirect | Non toxic to cats and dogs |
 | Prayer plant (Maranta leuconeura) | Medium, indirect | Non toxic to cats and dogs |
 | Pothos (Epipremnum aureum) | Low to bright, indirect | Toxic to cats and dogs |
 | Heartleaf philodendron (Philodendron hederaceum) | Low to medium, indirect | Toxic to cats and dogs |
 | Peace lily (Spathiphyllum) | Low to medium, indirect | Toxic to cats and dogs |
 
-A trailing pothos on a high shelf is the classic choice, and our [pothos care](/plants/pothos-care/) guide covers watering and light in detail. With pets that chew, stick to the ferns, spider plant and prayer plant, or browse the full list of [houseplants safe for cats](/plants/houseplants-safe-for-cats/).
+A trailing pothos on a high shelf is the classic choice, and our [pothos care](/plants/pothos-care/) guide covers watering and light in detail. With pets that chew, stick to the Boston fern, parlor palm, spider plant and prayer plant, or browse the full list of [houseplants safe for cats](/plants/houseplants-safe-for-cats/).
 
 Be honest about light. Humidity does not replace it, and no plant survives long term in a windowless bathroom. There, either rotate a plant in for a week and back out to a bright room for two, or buy one convincing faux fern and dust it regularly. More options for dim rooms are in [low light houseplants](/plants/low-light-houseplants/).
 
@@ -102,11 +102,11 @@ Natural materials do a lot of the spa work here. A teak or bamboo stool beside t
 
 The shower curtain is the largest surface you control. Swap a plastic one for a white or natural fabric curtain in waffle cotton or linen blend with a separate washable liner, and hang it higher than standard. An 84 inch curtain on a tension rod set close to the ceiling makes the room look taller.
 
-A new showerhead is the other upgrade worth making. Most unscrew by hand or with an adjustable wrench and a cloth to protect the finish. Wrap the pipe threads with plumber's tape, fit the new head and keep the original in a labeled bag to reinstall when you leave. Check your lease first. Cabinet knobs can be swapped the same way with nothing but a screwdriver. Brass ages well in a bathroom, and [how to clean brass](/care/how-to-clean-brass/) explains how to keep it looking good.
+A new showerhead is the other upgrade worth making. Most unscrew by hand or with an adjustable wrench and a cloth to protect the finish. Wrap the pipe threads with plumber's tape, screw on the new head and keep the original in a labeled bag to reinstall when you leave. Check your lease first. Cabinet knobs can be swapped the same way with nothing but a screwdriver. Brass ages well in a bathroom, and [how to clean brass](/care/how-to-clean-brass/) explains how to keep it looking good.
 
 ## Scent, the last layer
 
-A spa smells clean first and fragrant second. Run the exhaust fan during every shower and for 20 minutes afterward, wash the bath mat weekly and flush the drains with hot water, as described in [how to make your house smell good](/calm/how-to-make-your-home-smell-good/). Then add one quiet scent. A reed diffuser on a high shelf is the low effort choice because it needs no flame and no attention.
+A spa smells clean first and fragrant second. Run the exhaust fan during every shower and for 20 minutes afterward, wash the bath mat weekly and flush the drains with hot water, as described in [how to make your house smell good](/calm/how-to-make-your-house-smell-good/). Then add one quiet scent. A reed diffuser on a high shelf is the low effort choice because it needs no flame and no attention.
 
 Candles are lovely for a bath, with rules: a stable, heat safe surface, at least 12 inches from towels, curtains and toilet paper, a wick trimmed to a quarter inch, and never left burning in an empty room. Flameless candles give most of the effect with none of the risk.
 

@@ -1,6 +1,6 @@
 ---
 title: "How often to water houseplants (and how to tell)"
-seoTitle: "How Often to Water Houseplants: Check the Soil First"
+seoTitle: "How Often to Water House Plants: A Chart by Plant"
 description: "Most houseplants need water every 1 to 2 weeks, but the right answer is to check the soil. Water when the top 1 to 2 inches are dry. See the chart by plant."
 silo: plants
 pubDate: 2026-09-18
@@ -36,7 +36,7 @@ A finger only reads the top layer. In pots more than 8 inches deep, or for plant
 
 ### The weight test
 
-Lift the pot straight after a thorough watering and notice how heavy it feels. Lift it again when you know it is dry. After a few rounds your hands will tell you the state of a small or medium pot in one second, with no mess.
+Lift the pot right after a thorough watering and notice how heavy it feels. Lift it again when you know it is dry. After a few rounds your hands will tell you the state of a small or medium pot in one second, with no mess.
 
 Cheap two prong moisture meters are hit and miss. They measure electrical conductivity rather than water, so fertilizer salts and chunky bark mixes throw them off.
 
@@ -69,7 +69,7 @@ Light is the biggest factor. A plant in bright light is growing and pulling wate
 
 Pot material matters next. Unglazed terracotta is porous and wicks moisture out through its walls, so soil dries days faster than in plastic or glazed ceramic. That makes terracotta ideal for succulents and snake plants, and a poor match for ferns unless you enjoy watering. Pot size counts too. A small pot packed with roots can dry in three days, while an oversized pot holds a mass of wet soil that the roots cannot reach, which is the classic setup for root rot.
 
-Potting mix is the third lever. Dense, peat heavy soil holds water for a long time. A mix opened up with perlite, pumice or orchid bark drains faster and lets air reach the roots. A good all round recipe for foliage plants is two parts potting mix to one part perlite. For succulents, go half potting mix and half grit.
+Potting mix is the third lever. Dense, peat heavy soil holds water for a long time. A mix opened up with perlite, pumice or orchid bark drains faster and lets air reach the roots. A good all purpose recipe for foliage plants is two parts potting mix to one part perlite. For succulents, go half potting mix and half grit.
 
 Season, temperature and humidity finish the picture. Most houseplants slow down from November to February as days shorten, so they need water about half as often even though the heating is on. Warm rooms above 75°F and dry air below 30 percent humidity speed drying.
 
@@ -79,7 +79,7 @@ Season, temperature and humidity finish the picture. Most houseplants slow down 
 
 ### Water deeply, then drain
 
-Frequent little sips are the most common mistake after overwatering. They wet only the top inch, so lower roots stay dry and salts build up. Instead, pour room temperature water slowly over the whole soil surface until it runs freely out of the drainage holes. Wait 15 to 30 minutes, then tip away anything left in the saucer or cachepot. Roots that sit in standing water suffocate. If you keep plants in decorative pots with no holes, grow them in a plastic nursery pot slipped inside, and carry them to the sink to water.
+Frequent little sips are the most common mistake after overwatering. They wet only the top inch, so lower roots stay dry and salts build up. Instead, pour room temperature water slowly over the whole soil surface until it runs freely out of the drainage holes. Wait 15 to 30 minutes, then pour off anything left in the saucer or cachepot. Roots that sit in standing water suffocate. If you keep plants in decorative pots with no holes, grow them in a plastic nursery pot slipped inside, and carry them to the sink to water.
 
 ### When to bottom water
 
@@ -108,7 +108,7 @@ Both cause drooping, so always feel the soil before you react. Adding water to a
 
 ## A simple watering routine that works
 
-Pick one or two days a week as checking days, not watering days. Walk round with a watering can, test each pot with a finger or by lifting it, and water only the ones that are ready. It takes ten minutes, and it is easier if you group plants by thirst. Keep ferns and calatheas together in the brighter, more humid spots, such as near the window in a [spa style bathroom](/calm/spa-bathroom-ideas/), and keep succulents and snake plants together where you can happily forget them.
+Pick one or two days a week as checking days, not watering days. Walk around with a watering can, test each pot with a finger or by lifting it, and water only the ones that are ready. It takes ten minutes, and it is easier if you group plants by thirst. Keep ferns and calatheas together in the brighter, more humid spots, such as near the window in a [spa style bathroom](/calm/spa-bathroom-ideas/), and keep succulents and snake plants together where you can happily forget them.
 
 ![Shelves filled with potted plants and a watering can kept within reach](https://images.unsplash.com/photo-1612366206518-535bea7db163 "Photo by Véronique Trudel on Unsplash")
 

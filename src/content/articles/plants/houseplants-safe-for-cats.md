@@ -1,14 +1,15 @@
 ---
-title: "Houseplants safe for cats, and the toxic ones to avoid"
-seoTitle: "Houseplants Safe for Cats (and Toxic Plants to Avoid)"
-description: "Houseplants safe for cats include spider plant, Boston fern, parlor palm, calathea, peperomia and money tree, all ASPCA listed as non toxic. Never keep lilies."
+title: "Plants safe for cats, and the toxic ones to avoid"
+seoTitle: "Plants Safe for Cats, and Toxic House Plants to Avoid"
+description: "Plants safe for cats include spider plant, Boston fern, parlor palm, calathea, peperomia and money tree, all listed non toxic by the ASPCA. Never keep lilies."
 silo: plants
 pubDate: 2026-09-18
+updatedDate: 2026-12-03
 hero:
   id: "1680827265948-e76939286b22"
   alt: "Cat sitting calmly on a table beside a leafy potted houseplant"
   credit: "Vlad D"
-quick: "Houseplants the ASPCA lists as non toxic to cats include spider plant, Boston fern, parlor palm, areca palm, calathea, prayer plant, peperomia, African violet, ponytail palm, haworthia, Christmas cactus, money tree, cast iron plant, bromeliads and Phalaenopsis orchids. Never keep true lilies, which can cause fatal kidney failure in cats. If your cat eats any plant, call your vet."
+quick: "Plants safe for cats, according to the ASPCA, include spider plant, Boston fern, parlor palm, areca palm, calathea, prayer plant, peperomia, African violet, ponytail palm, haworthia, Christmas cactus, money tree, cast iron plant, bromeliads and Phalaenopsis orchids. Never keep true lilies, which can cause fatal kidney failure in cats. If your cat eats any plant, call your vet."
 faq:
   - q: "Are spider plants safe for cats?"
     a: "Yes. The ASPCA lists spider plant (Chlorophytum comosum) as non toxic to cats and dogs. Cats are strongly attracted to the dangling grassy leaves, and eating a lot can still cause vomiting simply because cats do not digest plant fiber well. Hang it up if yours treats it as a salad bar."
@@ -17,12 +18,12 @@ faq:
   - q: "Is pothos safe for cats?"
     a: "No. Pothos, along with monstera, philodendron, dieffenbachia and peace lily, contains insoluble calcium oxalate crystals. Chewing causes mouth pain, drooling and vomiting. These plants are rarely fatal but are listed as toxic by the ASPCA and should be kept completely out of reach or out of the house."
   - q: "What should I do if my cat eats a toxic plant?"
-    a: "Remove any plant material from the mouth, identify the plant, and call your vet or the ASPCA Animal Poison Control Center at (888) 426-4435 straight away. A consultation fee may apply. Do not induce vomiting unless a professional tells you to. With lilies, treat any contact as an emergency even if your cat seems fine."
+    a: "Remove any plant material from the mouth, identify the plant, and call your vet or the ASPCA Animal Poison Control Center at (888) 426-4435 right away. A consultation fee may apply. Do not induce vomiting unless a professional tells you to. With lilies, treat any contact as an emergency even if your cat seems fine."
   - q: "Are succulents safe for cats?"
     a: "Some are. Haworthia, echeveria, Christmas cactus and ponytail palm are listed as non toxic by the ASPCA. Aloe vera, jade plant, kalanchoe and pencil cactus are toxic. Because many succulents look alike, check the botanical name on the label against the ASPCA database before buying."
 ---
 
-You do not have to choose between a cat and a green home. You do have to choose plants from the right list. The ASPCA maintains a searchable database of plants that are toxic and non toxic to cats, dogs and horses, and every recommendation below appears on its non toxic to cats list. One caveat: non toxic does not mean edible. Any plant eaten in quantity can make a cat vomit, because cats handle leaf fiber poorly.
+You do not have to choose between a cat and a green home. You do have to choose plants from the right list. The ASPCA maintains a searchable [database of toxic and non toxic plants](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants) for cats, dogs and horses, and every recommendation below appears on its [non toxic to cats list](https://www.aspca.org/pet-care/animal-poison-control/cats-plant-list). One caveat: non toxic does not mean edible. Any plant eaten in quantity can make a cat vomit, because cats handle leaf fiber poorly.
 
 ## Cat safe houseplants at a glance
 
@@ -80,7 +81,7 @@ Ponytail palm stores water in its swollen base and wants the brightest window yo
 
 ## Popular houseplants that are toxic to cats
 
-Lilies come first because they are in a category of their own. True lilies (Lilium) and daylilies (Hemerocallis) can kill a cat. The rest of this list ranges from painful to life threatening.
+Lilies come first because they are in a category of their own. True lilies (Lilium) and daylilies (Hemerocallis) can kill a cat: the [FDA warns](https://www.fda.gov/animal-veterinary/animal-health-literacy/lovely-lilies-and-curious-cats-dangerous-combination) that a small piece of leaf, a few grains of pollen or the water from the vase can cause fatal kidney failure in less than three days. The rest of this list ranges from painful to life threatening.
 
 | Plant | Botanical name | Toxic principle | What it does to cats |
 | --- | --- | --- | --- |
@@ -111,7 +112,7 @@ Even safe plants deserve protection from shredding. A few habits help.
 - Grow a pot of cat grass (wheat, oat or barley grass) and keep it somewhere easy to reach. A cat with a legal salad chews less of yours.
 - Hang trailing plants from ceiling hooks and keep them away from furniture that works as a launch pad.
 - Cover bare soil with large river stones to discourage digging. Skip cocoa mulch, which is toxic to pets.
-- Avoid essential oil deterrent sprays. Many essential oils are themselves harmful to cats, so check every scented product for pet safety when you try the ideas in our guide to [making your home smell good](/calm/how-to-make-your-home-smell-good/).
+- Avoid essential oil deterrent sprays. Many essential oils are themselves harmful to cats, so check every scented product for pet safety when you try the ideas in our guide to [making your house smell good](/calm/how-to-make-your-house-smell-good/).
 - Choose pet safe pest control. Wiping leaves with a damp cloth and using sticky traps beats systemic insecticide granules in a home with a plant chewer.
 
 ![Black cat lounging on a green sofa in a patch of sunlight](https://images.unsplash.com/photo-1514505743617-980a45b2d358 "Photo by Kari Shea on Unsplash")

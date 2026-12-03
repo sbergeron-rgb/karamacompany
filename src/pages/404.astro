@@ -20,7 +20,7 @@ const picks = ['colors', 'plants', 'rooms']
         Back to the front page
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
       </a>
-      <nav class="rooms" aria-label="Sections">
+      <nav class="rooms" aria-label="Browse by section">
         {SILOS.map((s) => <a href={`/${s.key}/`} data-silo={s.key}>{s.title}</a>)}
       </nav>
     </div>
@@ -32,7 +32,7 @@ const picks = ['colors', 'plants', 'rooms']
   <section class="wrap start">
     <h2>Or start with one of these</h2>
     <div class="trio cards-compact">
-      {picks.map((a, n) => <Card article={a} index={n + 1} sizes="(min-width: 900px) 26vw, 92vw" />)}
+      {picks.map((a, n) => <Card article={a} index={n + 1} sizes="(min-width: 1344px) 24rem, (min-width: 900px) 28vw, (min-width: 600px) 92vw, 6.2rem" />)}
     </div>
   </section>
 </Base>

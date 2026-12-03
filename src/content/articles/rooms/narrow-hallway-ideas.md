@@ -49,15 +49,15 @@ A mirror on one of the long walls visually doubles the width, which is the dimen
 
 Light walls bounce what little light reaches a hallway. Painting the walls, baseboards, door frames and doors in one color removes all the stripes of contrast that make a corridor look busy. Use eggshell or satin on the walls, since hallways take more scuffs from bags and shoulders than any other room, and those finishes wipe clean.
 
-For a long tunnel of a hall, paint the far end wall two or three shades deeper than the side walls. The darker wall appears closer and the hall feels less like a bowling lane. If your side walls are a soft neutral, the combinations in [what colors go with grey](/colors/what-colors-go-with-grey/) and [what colors go with beige](/colors/what-colors-go-with-beige/) give you safe accent choices for that end wall.
+For a long tunnel of a hall, paint the far end wall two or three shades deeper than the side walls. The darker wall appears closer and the hall feels less like a bowling lane. If your side walls are a soft neutral, the combinations in [what colors go with gray](/colors/what-colors-go-with-gray/) and [what colors go with beige](/colors/what-colors-go-with-beige/) give you safe accent choices for that end wall.
 
-Paneling or a painted dado on the lower third of the wall, around 32 to 36 inches (81 to 91 cm) high, adds character and takes the knocks. Renters can get a similar effect with peel-and-stick wallpaper above a painted lower section, or simply on the end wall.
+Paneling or a painted wainscot on the lower third of the wall, around 32 to 36 inches (81 to 91 cm) high, adds character and takes the scuffs. Renters can get a similar effect with peel-and-stick wallpaper above a painted lower section, or simply on the end wall.
 
 ### Run the floor lengthwise, the pattern crosswise
 
 Floorboards usually run the length of a hall already. A runner with stripes or a pattern that reads across the width counteracts the tunnel effect. Leave 4 to 5 inches (10 to 13 cm) of floor showing on each side, and stop the runner 6 to 12 inches (15 to 30 cm) before each end. Standard widths are about 27, 30 and 36 inches.
 
-Always use a non-slip pad cut an inch smaller than the runner all round. A sliding runner in a hallway is a real fall hazard. Flatweaves and low pile handle foot traffic best. Natural fibers look great here too, and if you choose one, keep the guide on [how to clean a jute rug](/care/how-to-clean-a-jute-rug/) handy because jute dislikes water.
+Always use a non-slip pad cut an inch smaller than the runner on every side. A sliding runner in a hallway is a real fall hazard. Flatweaves and low pile handle foot traffic best. Natural fibers look great here too, and if you choose one, keep the guide on [how to clean a jute rug](/care/how-to-clean-a-jute-rug/) handy because jute dislikes water.
 
 ## Hallway lighting: heights and spacing
 

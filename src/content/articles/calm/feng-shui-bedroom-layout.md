@@ -15,7 +15,7 @@ faq:
   - q: "Is it bad feng shui to have a bed under a window?"
     a: "It is considered less than ideal because tradition wants a solid wall behind your head for a sense of support. If the window wall is your only option, use a tall, solid headboard, hang lined curtains that close fully at night, and keep the bed centered on the window so the arrangement looks deliberate."
   - q: "Where should a mirror go in a feng shui bedroom?"
-    a: "Anywhere it does not reflect the bed. Inside a wardrobe door, on the wall beside the bed rather than opposite it, or above a dresser that faces away from the mattress all work. A mirror can also be useful in one case: angled so you can see the door from a bed that cannot face it."
+    a: "Anywhere it does not reflect the bed. Inside a closet door, on the wall beside the bed rather than opposite it, or above a dresser that faces away from the mattress all work. A mirror can also be useful in one case: angled so you can see the door from a bed that cannot face it."
   - q: "Can you put a bed against a wall on one side in feng shui?"
     a: "The tradition prefers open space on both sides of the bed, partly for balance and partly so two people can get in and out. In a very small room, even pulling the bed 6 to 8 inches off the wall helps. Add a slim shelf or wall light on the tight side so both sides feel finished."
   - q: "Does feng shui actually work?"
@@ -65,12 +65,12 @@ The rule is simple: a mirror should not reflect the bed. Different schools expla
 
 Good places for a bedroom mirror:
 
-- Inside a wardrobe or closet door
+- Inside a closet or armoire door
 - On the wall beside the bed, where it cannot see the mattress
 - Above a dresser on the same wall as the headboard
 - In the hallway just outside the room
 
-Mirrored wardrobe doors facing the bed are common in rentals. You can hang a curtain on a ceiling track in front of them, or apply removable frosted window film to the panels that face the bed.
+Mirrored closet doors facing the bed are common in rentals. You can hang a curtain on a ceiling track in front of them, or apply removable frosted window film to the panels that face the bed.
 
 ## What to do when the ideal layout is impossible
 

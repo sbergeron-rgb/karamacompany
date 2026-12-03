@@ -25,4 +25,10 @@ Add a Markdown file in the right silo folder following `CONTENT-GUIDE.md`, run t
 
 ## Deploying
 
-Import the GitHub repo in Vercel. Astro is detected automatically, no adapter is needed for a static site. `vercel.json` forces trailing slashes and long cache headers on hashed assets. Point `karamacompany.com` at the project, then submit `https://karamacompany.com/sitemap.xml` in Google Search Console.
+Every push to `main` goes live on https://karamacompany.com through Vercel. Astro is detected automatically, no adapter is needed for a static site.
+
+`vercel.json` holds the trailing slash rule, the cache and security headers, and the redirects. Vercel adds the trailing slash before it looks at the redirects, so every `source` must end with a slash.
+
+When an article changes slug, rename the file, update the links that point to it (the audit lists any that break), update the slug list in `CONTENT-GUIDE.md` and add a permanent redirect from the old URL.
+
+The DNS records live at GoDaddy. The apex is the canonical host and `www` redirects to it. The sitemap for Google Search Console is `https://karamacompany.com/sitemap.xml`.

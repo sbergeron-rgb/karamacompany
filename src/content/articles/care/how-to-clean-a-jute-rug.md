@@ -54,7 +54,7 @@ Do not rub. Rubbing frays the fibers and drives liquid sideways. For anything so
 
 ## Treat what is left with a barely damp cloth
 
-If a mark remains after blotting, mix a few drops of clear dish soap into a cup of water, dip a white cloth, and wring it until it is only just damp. Dab the mark, then blot with a dry cloth straight away. Alternate the two. Spot test on a corner or the underside first, since some dyed and bleached jutes lighten where they are cleaned.
+If a mark remains after blotting, mix a few drops of clear dish soap into a cup of water, dip a white cloth, and wring it until it is only just damp. Dab the mark, then blot with a dry cloth right away. Alternate the two. Spot test on a corner or the underside first, since some dyed and bleached jutes lighten where they are cleaned.
 
 | Spill | What to do |
 | --- | --- |
@@ -106,4 +106,4 @@ Call a rug cleaner who specifically offers low moisture or dry cleaning for natu
 
 ![Cozy living room with a rocking chair and a small side table set on a flat woven rug](https://images.unsplash.com/photo-1759722666813-5b972f5c4625 "Photo by Costa Live on Unsplash")
 
-Jute earns the extra care. Its warm, slightly uneven texture is the base layer of [Japandi style](/styles/japandi-style/), it grounds the pattern in these [boho living room ideas](/styles/boho-living-room-ideas/), and a generously sized one can pull together a tight seating plan, as covered in [small living room layout](/rooms/small-living-room-layout/). If a spill went through to the boards underneath, [how to remove water stains from wood](/care/how-to-remove-water-stains-from-wood/) explains what the mark means, and for the sofa sitting on top of the rug there is [how to clean a velvet sofa](/care/how-to-clean-a-velvet-sofa/).
+Jute earns the extra care. Its warm, slightly uneven texture is the base layer of [Japandi style](/styles/japandi-style/), it grounds the pattern in these [boho living room ideas](/styles/boho-living-room-ideas/), and a generously sized one can pull together a tight seating plan, as covered in [small living room layout](/rooms/small-living-room-layout/). If a spill went through to the boards underneath, [how to remove water stains from wood](/care/how-to-remove-water-stains-from-wood/) explains what the mark means, and for the couch sitting on top of the rug there is [how to clean a velvet couch](/care/how-to-clean-a-velvet-couch/).

@@ -26,7 +26,7 @@ Brass is an alloy of copper and zinc, and tarnish is simply the copper in it rea
 
 ## What you need and how long it takes
 
-A fridge magnet, mild dish soap, warm water, several soft cloths (microfiber or old cotton T-shirts), a soft toothbrush for crevices, a lemon, baking soda, and optionally table salt, plain flour and white vinegar. For protection afterwards, mineral oil or a clear paste wax. Wear rubber gloves if you have sensitive skin, and if you are working on door hardware or cabinet pulls, remove them first so nothing acidic touches the surrounding paint or wood.
+A fridge magnet, mild dish soap, warm water, several soft cloths (microfiber or old cotton T-shirts), a soft toothbrush for crevices, a lemon, baking soda, and optionally table salt, plain flour and white vinegar. For protection afterward, mineral oil or a clear paste wax. Wear rubber gloves if you have sensitive skin, and if you are working on door hardware or cabinet pulls, remove them first so nothing acidic touches the surrounding paint or wood.
 
 A handful of small objects takes 20 to 30 minutes. A heavily tarnished lamp or a full set of cabinet hardware is more like an hour or two.
 
@@ -40,11 +40,11 @@ This matters because plating can be only a few thousandths of a millimeter thick
 
 ## Check whether the brass is lacquered
 
-Many modern brass items, including light fittings, bed frames and most decorative hardware, are sealed at the factory with clear lacquer so they never tarnish. Lacquered brass has an even, glossy, slightly glassy look, and it stays the same color year after year. Unlacquered brass darkens gradually and unevenly, more so where it is touched.
+Many modern brass items, including light fixtures, bed frames and most decorative hardware, are sealed at the factory with clear lacquer so they never tarnish. Lacquered brass has an even, glossy, slightly glassy look, and it stays the same color year after year. Unlacquered brass darkens gradually and unevenly, more so where it is touched.
 
 If you see bright metal with dark spots or patches that look like they are under a clear skin, the lacquer has failed in places and tarnish is creeping beneath it. Polish cannot reach through lacquer, so nothing short of stripping the coating will even it out.
 
-If the item is recent, check the manufacturer's care guidance. Makers of taps and door hardware are usually specific about what their finish tolerates, and using an abrasive can void a finish warranty.
+If the item is recent, check the manufacturer's care guidance. Makers of faucets and door hardware are usually specific about what their finish tolerates, and using an abrasive can void a finish warranty.
 
 ## Match the method to the brass you have
 
@@ -54,7 +54,7 @@ If the item is recent, check the manufacturer's care guidance. Makers of taps an
 | Solid, lacquered | No magnet pull, glossy and unchanging | Damp cloth with a drop of dish soap, dry at once | All polishes, acids, hot water, abrasives |
 | Brass plated | Magnet sticks, or gray metal at worn edges | Soapy damp cloth, dry, buff gently | Polish, pastes, hard rubbing |
 | Antique with patina | Even mellow brown tone, often hand made | Dust, gentle soapy wipe, wax | Polishing, dipping, power buffing |
-| Living finish taps and hardware | Sold as unlacquered, meant to age | Soapy water, dry after use, optional wax | Bathroom sprays, limescale removers, bleach |
+| Living finish faucets and hardware | Sold as unlacquered, meant to age | Soapy water, dry after use, optional wax | Bathroom sprays, limescale removers, bleach |
 
 ## Wash every piece first
 
@@ -92,11 +92,11 @@ Patchy lacquer leaves you two choices. You can live with it, or the old lacquer 
 
 Bright yellow is not the only correct color for brass. The soft brown tone that develops over decades protects the metal underneath and is exactly what people pay for in antique hardware, candlesticks and instruments. Polishing an antique to a shine can reduce its value and removes crisp detail a little at a time.
 
-The same goes for unlacquered taps and handles sold as a living finish. They are designed to darken and mottle with use, and that aged warmth is the point in a [spa bathroom](/calm/spa-bathroom-ideas/) or a kitchen in [modern cottage style](/styles/modern-cottage-style/). [Wabi-sabi interior design](/styles/wabi-sabi-interior-design/) makes the case for leaving well alone. The one thing to remove promptly is verdigris, the crusty blue green deposit, because that is active corrosion. Lift it with the lemon paste on a cotton swab, rinse and dry.
+The same goes for unlacquered faucets and handles sold as a living finish. They are designed to darken and mottle with use, and that aged warmth is the point in a [spa bathroom](/calm/spa-bathroom-ideas/) or a kitchen in [modern cottage style](/styles/modern-cottage-style/). [Wabi-sabi interior design](/styles/wabi-sabi-interior-design/) makes the case for leaving well alone. The one thing to remove promptly is verdigris, the crusty blue green deposit, because that is active corrosion. Lift it with the lemon paste on a cotton swab, rinse and dry.
 
-## Protect the finish afterwards
+## Protect the finish afterward
 
-On freshly polished brass, rub in a very thin film of mineral oil or clear paste wax with a soft cloth and buff it until it no longer feels greasy. This buys you a few months before tarnish returns. Do not oil or wax anything that touches food, and skip it on living finish taps if the maker advises against it.
+On freshly polished brass, rub in a very thin film of mineral oil or clear paste wax with a soft cloth and buff it until it no longer feels greasy. This buys you a few months before tarnish returns. Do not oil or wax anything that touches food, and skip it on living finish faucets if the maker advises against it.
 
 ![Three pale pink tulips standing in a small polished brass vase](https://images.unsplash.com/photo-1778409499427-5cfa5d2588e9 "Photo by Maria Lupan on Unsplash")
 
@@ -115,4 +115,4 @@ Take it to a metal restorer or conservator when the piece is antique or valuable
 
 ## Where brass works best at home
 
-Brass reads as warm against cool and deep colors, which is why it turns up so often in the schemes in [what colors go with navy blue](/colors/what-colors-go-with-navy-blue/), and it is a signature accent of [mid-century modern style](/styles/mid-century-modern-style/). While hardware is off a piece of furniture, it is a good moment to deal with any rings on the top using [how to remove water stains from wood](/care/how-to-remove-water-stains-from-wood/). The same gentle first principle applies to fabrics, from [how to clean a velvet sofa](/care/how-to-clean-a-velvet-sofa/) to [how to clean a jute rug](/care/how-to-clean-a-jute-rug/).
+Brass reads as warm against cool and deep colors, which is why it turns up so often in the schemes in [what colors go with navy blue](/colors/what-colors-go-with-navy-blue/), and it is a signature accent of [mid-century modern style](/styles/mid-century-modern-style/). While hardware is off a piece of furniture, it is a good moment to deal with any rings on the top using [how to remove water stains from wood](/care/how-to-remove-water-stains-from-wood/). The same gentle first principle applies to fabrics, from [how to clean a velvet couch](/care/how-to-clean-a-velvet-couch/) to [how to clean a jute rug](/care/how-to-clean-a-jute-rug/).

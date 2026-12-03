@@ -1,18 +1,18 @@
 ---
-title: "Mid century modern style: a clear guide to the look"
-seoTitle: "Mid Century Modern Style: Colors, Designers and Rooms"
-description: "Mid century modern style covers design from about 1945 to 1969: clean lines, warm wood, tapered legs and bold accents. Here is how to avoid a themed look."
+title: "Mid century modern interior design: a guide to the look"
+seoTitle: "Mid Century Modern Interior Design: Style Guide by Room"
+description: "Mid century modern interior design means clean lines, warm wood, tapered legs and bold accents from 1945 to 1969. How to get the look without a themed set."
 silo: styles
 pubDate: 2026-09-18
 hero:
   id: "1678895223308-da40c609e39b"
   alt: "Mid century living room with low furniture arranged in front of a large window"
   credit: "Evan Wise"
-quick: "Mid century modern style is the design language of roughly 1945 to 1969: low, clean lined furniture on tapered legs, warm woods such as teak and walnut, organic curves, large windows and confident accents of mustard, olive, burnt orange and teal. Function comes first, ornament is minimal, and indoor and outdoor spaces connect."
+quick: "Mid century modern interior design draws on the years from about 1945 to 1969: low, clean lined furniture on tapered legs, warm woods such as teak and walnut, organic curves, large windows and confident accents of mustard, olive, burnt orange and teal. Function comes first, ornament is minimal, and indoor and outdoor spaces connect."
 palette:
   - { name: "Warm white", hex: "#F3EEE3", note: "walls, to let wood glow" }
   - { name: "Teak", hex: "#A5673F", note: "the furniture tone" }
-  - { name: "Mustard", hex: "#D4A129", note: "cushions and one chair" }
+  - { name: "Mustard", hex: "#D4A129", note: "pillows and one chair" }
   - { name: "Olive green", hex: "#6F7442", note: "upholstery and plants" }
   - { name: "Burnt orange", hex: "#C2571F", note: "a small, strong accent" }
   - { name: "Teal", hex: "#2F6F73", note: "the cool counterweight" }
@@ -51,7 +51,7 @@ The name arrived later. It became the standard term after Cara Greenberg's 1984 
 
 ![Blue and brown mid century chair next to a small wooden table](https://images.unsplash.com/photo-1624501538579-294a267664fe "Photo by Courtney Pickens on Unsplash")
 
-## The recognisable elements
+## The recognizable elements
 
 ### The mid century modern color palette
 
@@ -59,7 +59,7 @@ The base is quiet so the wood can glow, and the accents are earthy and saturated
 
 - Warm white, #F3EEE3, for walls
 - Teak, #A5673F, the furniture tone
-- Mustard, #D4A129, for cushions or one chair
+- Mustard, #D4A129, for pillows or one chair
 - Olive green, #6F7442, for upholstery
 - Burnt orange, #C2571F, as a small strong accent
 - Teal, #2F6F73, as the cool counterweight
@@ -72,13 +72,13 @@ Teak, walnut, rosewood and oak, usually oiled instead of varnished. Alongside th
 
 ### Furniture shapes
 
-Furniture is low and raised off the floor on slim tapered or hairpin legs, so you can see the floor run underneath. Look for long sideboards with sliding doors, shell chairs, kidney and boomerang shaped coffee tables, slatted benches and sofas with tight, tufted cushions and thin arms. Storage is often wall mounted or modular.
+Furniture is low and raised off the floor on slim tapered or hairpin legs, so you can see the floor run underneath. Look for long sideboards, also sold as credenzas, with sliding doors, shell chairs, kidney and boomerang shaped coffee tables, slatted benches and sofas with tight, tufted cushions and thin arms. Storage is often wall mounted or modular.
 
 ![White and brown table lamp standing on a wooden sideboard](https://images.unsplash.com/photo-1617201929478-8eedff7508f9 "Photo by Kate Darmody on Unsplash")
 
 ### Lighting
 
-Lighting is sculptural: arc floor lamps, globe pendants, sputnik style chandeliers, cone shades on thin stems, and the soft white forms of Nelson's Bubble Lamps. Use one statement fitting per room and keep the others plain. Warm bulbs flatter teak and walnut, and our guide to [2700K vs 3000K light bulbs](/calm/2700k-vs-3000k-light-bulbs/) explains the difference.
+Lighting is sculptural: arc floor lamps, globe pendants, sputnik style chandeliers, cone shades on thin stems, and the soft white forms of Nelson's Bubble Lamps. Use one statement fixture per room and keep the others plain. Warm bulbs flatter teak and walnut, and our guide to [2700K vs 3000K light bulbs](/calm/2700k-vs-3000k-light-bulbs/) explains the difference.
 
 ### Textiles
 
@@ -92,14 +92,14 @@ Large leafed, architectural plants suit the clean lines. A Swiss cheese plant (M
 
 ## Mid century modern vs the styles people confuse it with
 
-| | Mid century modern | Scandinavian | Japandi | Art Deco |
+| Feature | Mid century modern | Scandinavian | Japandi | Art Deco |
 |---|---|---|---|---|
 | Period | About 1945 to 1969 | 1930s onward, still evolving | Named in the late 2010s | 1920s and 1930s |
 | Woods | Teak, walnut, rosewood | Birch, ash, pine, pale oak | Pale and dark woods together | Exotic veneers, lacquer |
-| Color | Warm neutrals with saturated accents | White, grey, soft pastels | Muted earth tones | Black, gold, jewel tones |
+| Color | Warm neutrals with saturated accents | White, gray, soft pastels | Muted earth tones | Black, gold, jewel tones |
 | Shapes | Organic curves, tapered legs | Simple, light, rounded | Low, horizontal, plain | Geometric, stepped, symmetrical |
 | Ornament | Almost none | Almost none | None | Rich and glamorous |
-| Mood | Optimistic and graphic | Bright and homely | Calm and restrained | Luxurious |
+| Mood | Optimistic and graphic | Bright and homey | Calm and restrained | Luxurious |
 
 For the paler branch of the family, see our guide to [Scandinavian interior design](/styles/scandinavian-interior-design/). For the quieter one, read about [japandi style](/styles/japandi-style/).
 
@@ -107,7 +107,7 @@ For the paler branch of the family, see our guide to [Scandinavian interior desi
 
 ### Living room
 
-Start with one genuine period piece of wood furniture. Sideboards, nest tables and coffee tables from the 1950s and 1960s turn up at estate sales and online marketplaces for far less than licensed designer chairs, and solid construction means they clean up well. Then add a plain, low sofa in a textured neutral, one accent chair in mustard or olive, and an arc or tripod lamp. If the room is tight, our [small living room layout](/rooms/small-living-room-layout/) guide helps, and leggy furniture already works in your favor. White rings on a vintage top usually come out, as our guide to [removing water stains from wood](/care/how-to-remove-water-stains-from-wood/) explains.
+Start with one genuine period piece of wood furniture. Credenzas, nesting tables and coffee tables from the 1950s and 1960s turn up at estate sales and online marketplaces for far less than licensed designer chairs, and solid construction means they clean up well. Then add a plain, low sofa in a textured neutral, one accent chair in mustard or olive, and an arc or tripod lamp. If the room is tight, our [small living room layout](/rooms/small-living-room-layout/) guide helps, and leggy furniture already works in your favor. White rings on a vintage top usually come out, as our guide to [removing water stains from wood](/care/how-to-remove-water-stains-from-wood/) explains.
 
 ### Dining area
 
@@ -131,7 +131,7 @@ A slim wall mounted shelf or a small sideboard, a round mirror and a starburst o
 
 **Using the whole palette at once.** Mustard, orange, teal and olive together tip into costume. Two accents, used with restraint.
 
-**Novelty accessories.** Atomic print cushions, retro signs and bar carts dressed with props push the room from inspired to themed.
+**Novelty accessories.** Atomic print pillows, retro signs and bar carts dressed with props push the room from inspired to themed.
 
 **Orange toned fake wood.** Cheap reproductions often have a flat, orange printed finish. Real veneer or solid wood, even on a modest secondhand piece, looks far better.
 

@@ -1,6 +1,6 @@
 ---
 title: "Small living room layout: how to arrange the furniture"
-seoTitle: "Small Living Room Layout: Furniture Arranging Rules"
+seoTitle: "Small Living Room Layout Ideas: How to Arrange Furniture"
 description: "The best small living room layout floats a compact sofa toward one focal point, keeps 30 to 36 inch walkways and uses a rug big enough for every front leg."
 silo: rooms
 pubDate: 2026-09-18

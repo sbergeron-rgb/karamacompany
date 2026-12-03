@@ -69,7 +69,9 @@ const year = new Date().getFullYear();
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={social} />
 
-    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon.ico" sizes="48x48" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" sizes="any" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <link rel="sitemap" href="/sitemap.xml" />
     <link rel="alternate" type="application/rss+xml" title={SITE.name} href="/rss.xml" />
     <meta name="theme-color" content="#eee3cf" />
@@ -126,5 +128,12 @@ const year = new Date().getFullYear();
         </div>
       </div>
     </footer>
+
+    <script>
+      // Sideways scrollers without links inside must be reachable from the keyboard, but only when they overflow.
+      document.querySelectorAll<HTMLElement>('.ribbon, .prose table').forEach((el) => {
+        if (el.scrollWidth > el.clientWidth) el.tabIndex = 0;
+      });
+    </script>
   </body>
 </html>

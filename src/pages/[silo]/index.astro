@@ -14,8 +14,8 @@ const { silo } = Astro.props;
 const items = (await allArticles()).filter((a) => a.data.silo === silo.key);
 const [lead, ...others] = items;
 const siblings = SILOS.filter((s) => s.key !== silo.key);
-const heroWidths = [420, 640, 900];
-const heroSizes = '(min-width: 900px) 38vw, 90vw';
+const heroWidths = [360, 480, 660, 900];
+const heroSizes = 'min(26rem, 90vw)';
 
 const schema = [
   {
@@ -48,7 +48,7 @@ const schema = [
   silo={silo.key}
   imageId={silo.photo.id}
   schema={schema}
-  preloadImage={{ href: unsplash(silo.photo.id, 640, 4 / 5), srcset: unsplashSet(silo.photo.id, heroWidths, 4 / 5), sizes: heroSizes }}
+  preloadImage={{ href: unsplash(silo.photo.id, 660, 4 / 5), srcset: unsplashSet(silo.photo.id, heroWidths, 4 / 5), sizes: heroSizes }}
 >
   <section class="top wrap">
     <div class="top-text">
@@ -65,7 +65,7 @@ const schema = [
     <section class="wrap">
       <a class="lead" href={urlOf(lead)}>
         <div class="lead-photo slant">
-          <Img id={lead.data.hero.id} alt={lead.data.hero.alt} ratio={16 / 10} widths={[480, 760, 1100]} sizes="(min-width: 900px) 55vw, 92vw" />
+          <Img id={lead.data.hero.id} alt={lead.data.hero.alt} ratio={16 / 10} widths={[480, 760, 1100]} sizes="(min-width: 1344px) 40rem, (min-width: 900px) 48vw, 88vw" />
         </div>
         <div class="lead-text">
           <h2>{lead.data.title}</h2>

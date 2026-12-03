@@ -17,7 +17,7 @@ faq:
   - q: "What size rug goes under a queen bed?"
     a: "An 8 by 10 foot rug is the comfortable standard for a queen, giving you roughly 2 feet of rug on each side and at the foot. A 6 by 9 works in a smaller room. Place it under the lower two thirds of the bed, starting just in front of the nightstands."
   - q: "How many pillows should be on a bed?"
-    a: "For a queen that looks inviting without becoming a chore, use two sleeping pillows, two pillows in shams in front or behind, and one lumbar or accent cushion. A king takes three euro shams across the back. More than that and you will spend every evening moving pillows to the floor."
+    a: "For a queen that looks inviting without becoming a chore, use two sleeping pillows, two pillows in shams in front or behind, and one lumbar or accent pillow. A king takes three euro shams across the back. More than that and you will spend every evening moving pillows to the floor."
   - q: "Is linen or cotton bedding cozier?"
     a: "They feel different. Linen is textured, relaxed and breathes well, and it softens with each wash. Cotton percale is crisp and cool, while cotton sateen is smoother and slightly warmer. For a cozy look, linen or washed cotton wins because the rumpled texture reads as soft before you even touch it."
 ---
@@ -34,7 +34,7 @@ Aim for three layers:
 - Bedside: a lamp or wall light on each side of the bed, around 450 lumens each, which is a 40 watt equivalent
 - Accent: one more low source across the room, such as a small lamp on the dresser or a floor lamp by a chair
 
-Every bulb should be 2700K, the warm white closest to old incandescent light, with a CRI of 90 or more so fabrics and wood look rich instead of grey. Warm dim bulbs, which shift toward amber as you dim them, are ideal at the bedside. Our guide to [2700K vs 3000K light bulbs](/calm/2700k-vs-3000k-light-bulbs/) has the full breakdown by room.
+Every bulb should be 2700K, the warm white closest to old incandescent light, with a CRI of 90 or more so fabrics and wood look rich instead of gray. Warm dim bulbs, which shift toward amber as you dim them, are ideal at the bedside. Our guide to [2700K vs 3000K light bulbs](/calm/2700k-vs-3000k-light-bulbs/) has the full breakdown by room.
 
 For bedside lamps, the bottom of the shade should sit roughly level with your chin when you are sitting up in bed, which usually means a lamp 24 to 27 inches tall on a standard nightstand. That height lights a book without shining in your eyes. Fabric shades in linen or paper give a softer, more diffused glow than glass or metal. If your nightstand is tiny, a plug in wall sconce frees the surface and needs no electrician.
 
@@ -48,7 +48,7 @@ The bed is most of what you see in a bedroom, so this is where texture earns its
 - A duvet with an insert one size up from the cover's label if you like a full, puffy look, or the same size for a flatter one
 - A quilt, coverlet or blanket folded across the lower third of the bed
 - A throw in a chunkier texture, such as wool, waffle cotton or a knit, draped over one corner
-- Two sleeping pillows, two in shams, and one lumbar cushion
+- Two sleeping pillows, two in shams, and one lumbar pillow
 
 On fabric, ignore sky high thread counts. Thread count is the number of threads in a square inch, and good percale sits around 200 to 400, good sateen around 300 to 600. Figures above 800 are usually reached by counting multi ply yarns, and they do not mean softer sheets. Fiber quality matters more: look for long staple cotton, or for linen with a weight of about 150 to 190 grams per square meter, which is substantial without being heavy.
 
@@ -62,7 +62,7 @@ On fabric, ignore sky high thread counts. Thread count is the number of threads 
 
 Linen gets better with age as long as you wash it gently, and we explain exactly how in [how to wash linen sheets](/care/how-to-wash-linen-sheets/). Nothing feels cozy if it is not fresh, so keep to the schedule in [how often to wash bedding](/care/how-often-to-wash-bedding/).
 
-![Rumpled white bed linen with a green plant beside the bed](https://images.unsplash.com/photo-1606796913825-2b02883605e9 "Photo by Susan Wilkinson on Unsplash")
+![Rumpled white bedding with a green plant beside the bed](https://images.unsplash.com/photo-1606796913825-2b02883605e9 "Photo by Susan Wilkinson on Unsplash")
 
 Keep the palette on the bed tight. Two or three related colors in varied textures, for example oatmeal linen, a rust quilt and a cream wool throw, look richer than five colors in one flat fabric. White bedding is the easiest base of all, since it bleaches clean, suits every wall color and lets a single colored throw do the work. If a pet shares the bed, a washable cotton blanket over the top layer saves the duvet cover.
 
@@ -70,7 +70,7 @@ Keep the palette on the bed tight. Two or three related colors in varied texture
 
 ## Choose colors that hold the light
 
-Under warm lamplight, cool whites and pale greys turn dull. Warm, muted colors with some depth do the opposite: they absorb the light and glow. Think clay pink, mushroom, warm taupe, olive, ochre and deep blue green. Farrow and Ball "Setting Plaster" is a well known example of the dusty pink family, and Sherwin-Williams "Evergreen Fog" of the soft grey green one.
+Under warm lamplight, cool whites and pale grays turn dull. Warm, muted colors with some depth do the opposite: they absorb the light and glow. Think clay pink, mushroom, warm taupe, olive, ochre and deep blue green. Farrow and Ball "Setting Plaster" is a well known example of the dusty pink family, and Sherwin-Williams "Evergreen Fog" of the soft gray green one.
 
 Darker colors make a bedroom feel more enclosed, which is exactly what you want in a room used mainly at night. If you are nervous about a full dark room, paint only the wall behind the bed, or take the color up over the ceiling in a small room so the edges blur. A matte or flat finish is cozier than anything with shine.
 
@@ -108,7 +108,7 @@ If you only have an afternoon and a small budget, work down this list:
 - Put a small rug or sheepskin exactly where your feet land
 - Bring in one scented element, such as a candle lit for an hour before bed and blown out before you sleep
 
-Scent is the finishing layer, and the safe ways to use it are covered in [how to make your house smell good](/calm/how-to-make-your-home-smell-good/).
+Scent is the finishing layer, and the safe ways to use it are covered in [how to make your house smell good](/calm/how-to-make-your-house-smell-good/).
 
 ## Cozy in a small bedroom
 

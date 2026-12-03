@@ -41,7 +41,7 @@ This is where the budget should go. Look for a seat depth of 20 to 22 inches (51
 
 Overall width is what decides whether it fits. Compact armchairs run 28 to 32 inches (71 to 81 cm) wide. Oversized chair-and-a-half models run 40 to 50 inches (102 to 127 cm) and need a genuinely spare corner.
 
-For fabric, choose something that feels good on bare arms, such as washed linen, wool or cotton velvet. The guide on [how to clean a velvet sofa](/care/how-to-clean-a-velvet-sofa/) applies equally to a chair.
+For fabric, choose something that feels good on bare arms, such as washed linen, wool or cotton velvet. The guide on [how to clean a velvet couch](/care/how-to-clean-a-velvet-couch/) applies equally to a chair.
 
 Add an ottoman the same height as the seat or an inch or two lower. If you have no floor for one, a pouf that slides under the side table does the job.
 

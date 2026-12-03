@@ -1,9 +1,10 @@
 ---
 title: "Low light houseplants that actually cope with dark rooms"
-seoTitle: "Low Light Houseplants: Best Plants for Dark Rooms"
-description: "The best low light houseplants are snake plant, ZZ plant, pothos, cast iron plant and parlor palm. See what low light really means and which are pet safe."
+seoTitle: "Low Light Houseplants: Best Indoor Plants for Dark Rooms"
+description: "The best low light indoor plants are snake plant, ZZ plant, pothos, cast iron plant and parlor palm. See what low light really means and which are pet safe."
 silo: plants
 pubDate: 2026-09-18
+updatedDate: 2026-12-03
 hero:
   id: "1587717415723-8c89fe42c76c"
   alt: "Leafy green potted plant sitting on a black wooden shelf away from the window"
@@ -20,7 +21,7 @@ faq:
     a: "Yes. Expect a handful of new leaves a year rather than a flush every month. Slow growth is normal and healthy in dim conditions. What is not normal is long bare stems, small pale leaves or a plant leaning hard toward the window. Those signs mean the spot is too dark and the plant should move closer to the glass."
 ---
 
-Low light is the most misunderstood phrase on a plant tag. It does not mean a dark corner, a windowless bathroom or the top of a wardrobe. It means a place where a plant tolerates less light than it would like, and keeps looking decent while it does so. Pick species built for a forest floor, water them less than you think, and they will carry on for years.
+Low light is the most misunderstood phrase on a plant tag. It does not mean a dark corner, a windowless bathroom or the top of a bookcase. It means a place where a plant tolerates less light than it would like, and keeps looking decent while it does so. Pick species built for a forest floor, water them less than you think, and they will carry on for years.
 
 ## What does low light actually mean?
 
@@ -38,9 +39,9 @@ No meter? Use the shadow test. At midday, hold your hand about a foot above the 
 
 ## Can plants live in a room with no natural light?
 
-Not without help. Every plant on this page makes its food from light, and none of them thrive, or even survive long term, in a room with no window. They simply decline slowly enough that it takes months to notice. For an interior bathroom or a [narrow hallway](/rooms/narrow-hallway-ideas/) with no glazing, you have two honest options. Fit a full spectrum LED grow bulb (4000K to 6500K) in an ordinary lamp, set it 12 to 24 inches from the foliage and run it on a timer for 10 to 12 hours a day. Or keep two plants and swap them between the dark spot and a bright room every two weeks. The warm bulbs you choose for atmosphere, covered in our guide to [2700K versus 3000K light bulbs](/calm/2700k-vs-3000k-light-bulbs/), are lovely for people and close to useless for plants.
+Not without help. Every plant on this page makes its food from light, and none of them thrive, or even survive long term, in a room with no window. They simply decline slowly enough that it takes months to notice. For an interior bathroom or a [narrow hallway](/rooms/narrow-hallway-ideas/) with no window, you have two honest options. Put a full spectrum LED grow bulb (4000K to 6500K) in an ordinary lamp, set it 12 to 24 inches from the foliage and run it on a timer for 10 to 12 hours a day. Or keep two plants and swap them between the dark spot and a bright room every two weeks. The warm bulbs you choose for atmosphere, covered in our guide to [2700K versus 3000K light bulbs](/calm/2700k-vs-3000k-light-bulbs/), are lovely for people and close to useless for plants.
 
-## The best low light houseplants at a glance
+## The best low light indoor plants at a glance
 
 | Plant | Botanical name | Light it tolerates | Water when | Cats and dogs |
 | --- | --- | --- | --- | --- |
@@ -53,7 +54,7 @@ Not without help. Every plant on this page makes its food from light, and none o
 | Cast iron plant | Aspidistra elatior | Low to medium | Top half of the pot is dry | Non toxic |
 | Parlor palm | Chamaedorea elegans | Low to medium | Top inch is dry | Non toxic |
 
-Safety notes follow ASPCA listings. If you live with a cat that chews, read the full list of [houseplants safe for cats](/plants/houseplants-safe-for-cats/) before you buy.
+Safety notes follow the [ASPCA plant database](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants), except for the ZZ plant, which is not in it. There we follow the [North Carolina State Extension plant listing](https://plants.ces.ncsu.edu/plants/zamioculcas-zamiifolia/), which flags it as a problem for cats and dogs. If you live with a cat that chews, read the full list of [houseplants safe for cats](/plants/houseplants-safe-for-cats/) before you buy.
 
 ## Plants for dark rooms, one by one
 
