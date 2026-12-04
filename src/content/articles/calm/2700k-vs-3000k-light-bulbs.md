@@ -1,7 +1,7 @@
 ---
 title: "Is 2700K or 3000K better? Soft white vs warm white"
 seoTitle: "2700K vs 3000K: Soft White vs Warm White Bulbs"
-description: "2700K, usually sold as soft white, glows like an old incandescent bulb. 3000K is slightly whiter and crisper. Here is which to use in each room, with lumens."
+description: "2700K, usually sold as soft white, glows like an old incandescent bulb. 3000K is slightly whiter and crisper. See which to use in each room, with lumens."
 silo: calm
 pubDate: 2026-09-18
 updatedDate: 2026-12-03

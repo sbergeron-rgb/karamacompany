@@ -1,23 +1,27 @@
 ---
 import Page from '../layouts/Page.astro';
-import { SITE } from '../lib/site';
 ---
 
 <Page
   title="Privacy policy"
   description="How Karama Company handles your data: no accounts, no advertising cookies, and a short list of the services that see your request when you load a page."
 >
-  <p>The short version: this is a reading site. There are no accounts, no comment forms and no advertising cookies.</p>
+  <p>The short version: this is a reading site. There are no accounts, no comment forms and no advertising cookies. This page was last updated on December 3, 2026.</p>
 
   <h2>What is collected</h2>
   <p>The site is served as static pages by our hosting provider, Vercel. Like any web host, it processes technical request data such as your IP address, browser type and the page requested, in order to deliver the page and keep the service secure.</p>
+
+  <h2>Visitor statistics</h2>
+  <p>We use Ahrefs Web Analytics to see which guides are read. It sets no cookies and stores nothing on your device. For each visit it records the address of the page, the page you came from, the links you follow, your browser and operating system, your language, your screen size, and your country and city.</p>
+  <p>Your IP address is used to find that location and to count you once a day, then it is discarded. The daily count relies on a random code that is replaced every 24 hours, so a visit today cannot be linked to a visit tomorrow. Ahrefs publishes <a href="https://help.ahrefs.com/en/articles/10247870-about-ahrefs-web-analytics">the full list of what the tool collects</a>.</p>
+
+  <h2>Your consent choices</h2>
+  <p>The consent banner is run by <a href="https://www.consorm.ca/">Consorm</a>. The round button in the bottom corner of every page opens your choices, so you can change them whenever you like. The banner loads through Google Tag Manager, which means Google receives the same kind of technical request data as our host.</p>
+  <p>Consorm keeps a record of page loads and of every choice as proof of consent: the date, the choice, a random number that stands for your browser, the browser type, your country and region, and a scrambled version of your IP address.</p>
 
   <h2>Images</h2>
   <p>Photographs load from the Unsplash image network (images.unsplash.com). When your browser fetches a photo, Unsplash receives the same kind of technical request data. Their privacy policy applies to that request.</p>
 
   <h2>Cookies</h2>
-  <p>We do not set cookies. If that changes, for example to measure which guides are read, this page will be updated before it happens and the measurement will be cookieless where possible.</p>
-
-  <h2>Contact</h2>
-  <p>Questions about this policy can go to <a href={`mailto:${SITE.email}`}>{SITE.email}</a>.</p>
+  <p>Your answer to the banner is saved in a cookie named <code>csm_consent</code>, which lasts one year. It is the only cookie this site sets. If we add a tool that uses others, this page will list them and the banner will let you refuse them.</p>
 </Page>

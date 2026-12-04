@@ -1,7 +1,7 @@
 ---
 title: "Plants safe for cats, and the toxic ones to avoid"
 seoTitle: "Plants Safe for Cats, and Toxic House Plants to Avoid"
-description: "Plants safe for cats include spider plant, Boston fern, parlor palm, calathea, peperomia and money tree, all listed non toxic by the ASPCA. Never keep lilies."
+description: "Plants safe for cats include spider plant, Boston fern, parlor palm, calathea, peperomia and money tree, all non toxic per the ASPCA. Never keep lilies."
 silo: plants
 pubDate: 2026-09-18
 updatedDate: 2026-12-03

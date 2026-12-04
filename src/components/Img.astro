@@ -25,12 +25,14 @@ const {
   class: className,
 } = Astro.props;
 
+// Sets the intrinsic size. Browsers pick their file from `srcset`: `src` only serves crawlers
+// and very old browsers, so the second width is plenty there.
 const base = widths[Math.min(2, widths.length - 1)];
 ---
 
 <img
   class={className}
-  src={unsplash(id, base, ratio)}
+  src={unsplash(id, widths[1], ratio)}
   srcset={unsplashSet(id, widths, ratio)}
   sizes={sizes}
   alt={alt}

@@ -1,7 +1,7 @@
 ---
 title: "Monstera plant care: light, water, poles and split leaves"
 seoTitle: "Monstera Plant Care: Light, Water and Split Leaves"
-description: "Monstera plant care means bright indirect light, water when the top 2 to 3 inches of soil are dry, a chunky mix and a moss pole. See how to get split leaves."
+description: "Monstera plant care: bright indirect light, water when the top 2 to 3 inches of soil are dry, a chunky mix and a moss pole. See how to get split leaves."
 silo: plants
 pubDate: 2026-09-18
 hero:

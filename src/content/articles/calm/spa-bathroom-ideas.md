@@ -1,7 +1,7 @@
 ---
 title: "Spa bathroom ideas on a budget, even in a rental"
 seoTitle: "Spa Bathroom Ideas on a Budget (Rental Friendly)"
-description: "Spa bathroom ideas that need no renovation: thick white towels, warm dimmable light, clear counters, humidity loving plants, closed storage and a light scent."
+description: "Spa bathroom ideas that need no renovation: thick white towels, warm dimmable light, clear counters, humidity loving plants and closed storage."
 silo: calm
 pubDate: 2026-09-18
 hero:

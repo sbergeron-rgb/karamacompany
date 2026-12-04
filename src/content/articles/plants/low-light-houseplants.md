@@ -1,7 +1,7 @@
 ---
 title: "Low light houseplants that actually cope with dark rooms"
 seoTitle: "Low Light Houseplants: Best Indoor Plants for Dark Rooms"
-description: "The best low light indoor plants are snake plant, ZZ plant, pothos, cast iron plant and parlor palm. See what low light really means and which are pet safe."
+description: "The best low light indoor plants are snake plant, ZZ plant, pothos, cast iron plant and parlor palm. Learn what low light means and which are pet safe."
 silo: plants
 pubDate: 2026-09-18
 updatedDate: 2026-12-03

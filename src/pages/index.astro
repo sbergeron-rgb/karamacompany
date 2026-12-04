@@ -50,7 +50,7 @@ const schema = [
   schema={schema}
   imageId={collage[2].id}
   preloadImage={{
-    href: unsplash(collage[0].id, 640, collage[0].ratio),
+    href: unsplash(collage[0].id, heroWidths[1], collage[0].ratio),
     srcset: unsplashSet(collage[0].id, heroWidths, collage[0].ratio),
     sizes: heroSizes,
   }}

@@ -1,7 +1,7 @@
 ---
 title: "What colors go with terracotta?"
 seoTitle: "What Colors Go With Terracotta? Palettes by Room"
-description: "Terracotta goes with cream, sand beige, sage and olive green, dusty pink, navy blue and dark brown. Find hex code palettes for each room and paint test tips."
+description: "Terracotta goes with cream, sand beige, sage and olive green, dusty pink, navy blue and dark brown. See hex code palettes for each room and paint tips."
 silo: colors
 pubDate: 2026-09-18
 hero:

@@ -1,7 +1,7 @@
 ---
 title: "How often to water houseplants (and how to tell)"
 seoTitle: "How Often to Water House Plants: A Chart by Plant"
-description: "Most houseplants need water every 1 to 2 weeks, but the right answer is to check the soil. Water when the top 1 to 2 inches are dry. See the chart by plant."
+description: "Most houseplants need water every 1 to 2 weeks, but the right answer is to check the soil. Water when the top 1 to 2 inches are dry. See a chart by plant."
 silo: plants
 pubDate: 2026-09-18
 hero:

@@ -1,7 +1,7 @@
 ---
 title: "Small bedroom ideas that make the room feel bigger"
 seoTitle: "Small Bedroom Ideas: Layouts, Bed Sizes and Storage"
-description: "Small bedroom ideas that work: choose the bed size by room width, keep 24 to 30 inches clear beside it, light from the walls and store things under the bed."
+description: "Small bedroom ideas that work: choose the bed size by room width, keep 24 to 30 inches clear beside it, light from the walls and store under the bed."
 silo: rooms
 pubDate: 2026-09-18
 hero:

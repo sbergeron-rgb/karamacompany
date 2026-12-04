@@ -41,10 +41,10 @@ for p in pages:
         style.append((me, 'heading starts with a number', m))
     title = re.search(r'<title>(.*?)</title>', html).group(1)
     desc = re.search(r'name="description" content="(.*?)"', html).group(1)
-    if len(title) > 65:
-        style.append((me, 'title over 65', len(title)))
-    if len(desc) > 165:
-        style.append((me, 'description over 165', len(desc)))
+    if len(title) > 60:
+        style.append((me, 'title over 60', len(title)))
+    if 'content="noindex' not in html and not 110 <= len(desc) <= 155:
+        style.append((me, 'description not between 110 and 155', len(desc)))
     if html.count('<h1') != 1:
         style.append((me, 'h1 count', html.count('<h1')))
 

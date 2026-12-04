@@ -48,7 +48,7 @@ const year = new Date().getFullYear();
     <link rel="canonical" href={canonical} />
     {noindex ? <meta name="robots" content="noindex, follow" /> : <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />}
 
-    <link rel="preconnect" href="https://images.unsplash.com" crossorigin />
+    <link rel="preconnect" href="https://images.unsplash.com" />
     <link rel="preload" href={displayFont} as="font" type="font/woff2" crossorigin />
     <link rel="preload" href={bodyFont} as="font" type="font/woff2" crossorigin />
     {preloadImage && <link rel="preload" as="image" href={preloadImage.href} imagesrcset={preloadImage.srcset} imagesizes={preloadImage.sizes} fetchpriority="high" />}
@@ -77,8 +77,15 @@ const year = new Date().getFullYear();
     <meta name="theme-color" content="#eee3cf" />
 
     {schema.map((item) => <script type="application/ld+json" set:html={JSON.stringify(item)} />)}
+
+    {/* The privacy page describes what these two tags record: change them together. */}
+    {/* Ahrefs Web Analytics: no cookies. Outside the consent banner until it moves into Consorm. */}
+    <script is:inline async src="https://analytics.ahrefs.com/analytics.js" data-key="d67Em+48D59IYk5TVmWxrQ"></script>
+    {/* Consorm consent banner, delivered by its own Google Tag Manager container. Second half right after <body>. */}
+    <script is:inline>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-573ZFRPS');</script>
   </head>
   <body data-silo={silo}>
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-573ZFRPS" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <a class="skip" href="#main">Skip to content</a>
 
     <header class="site-head">

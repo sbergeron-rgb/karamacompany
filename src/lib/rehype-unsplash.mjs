@@ -6,7 +6,7 @@ const WIDTHS = [480, 760, 1080, 1520];
 const RATIO = 2 / 3;
 
 const src = (base, w) =>
-  `${base}?auto=format&fit=crop&w=${w}&h=${Math.round(w * RATIO)}&q=70`;
+  `${base}?auto=format&fit=crop&w=${w}&h=${Math.round(w * RATIO)}&q=50`;
 
 function toFigure(img) {
   const base = String(img.properties.src).split('?')[0];
@@ -15,7 +15,7 @@ function toFigure(img) {
     type: 'element',
     tagName: 'img',
     properties: {
-      src: src(base, 1080),
+      src: src(base, WIDTHS[1]),
       srcset: WIDTHS.map((w) => `${src(base, w)} ${w}w`).join(', '),
       sizes: '(min-width: 900px) 860px, 100vw',
       alt: img.properties.alt || '',

@@ -1,7 +1,7 @@
 ---
 title: "Studio apartment layout ideas that create real rooms"
 seoTitle: "Studio Apartment Layout Ideas: Zones, Sizes, Dividers"
-description: "Studio apartment layout ideas by floor size: where to put the bed, how to divide zones with rugs and shelving, and the furniture sizes and clearances that fit."
+description: "Studio apartment layout ideas by floor size: where to put the bed, how to divide zones with rugs and shelving, and the furniture sizes that fit."
 silo: rooms
 pubDate: 2026-09-18
 hero:

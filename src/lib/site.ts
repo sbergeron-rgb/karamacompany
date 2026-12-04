@@ -6,7 +6,6 @@ export const SITE = {
   tagline: 'Homes that feel like someone lives there',
   description:
     'Color pairings with hex codes, small room layouts, houseplant care, cleaning methods and design styles explained, from an independent home publication.',
-  email: 'hello@karamacompany.com',
   locale: 'en-US',
 };
 
@@ -36,7 +35,7 @@ export const SILOS: Silo[] = [
     name: 'Colors',
     all: 'All color guides',
     title: 'Color pairings that work',
-    seoTitle: 'Color Pairings and Palettes With Hex Codes',
+    seoTitle: 'Color Pairings, Palettes and Hex Codes',
     blurb: 'What goes with what, and why, with hex codes you can take to the paint counter.',
     description:
       'Color pairings for every room: what goes with sage green, navy, terracotta, gray, beige and more, with ready to use palettes and hex codes.',
@@ -122,10 +121,11 @@ export const readingTime = (a: Article) =>
 export const longDate = (d: Date) =>
   d.toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric', timeZone: 'UTC' });
 
-// Unsplash serves through imgix, so every size is one URL parameter away.
+// Unsplash serves through imgix, so every size is one URL parameter away. Browsers get AVIF,
+// where quality 50 looks the same as 70 at full size and weighs a third less.
 const BASE = 'https://images.unsplash.com/photo-';
 
-export function unsplash(id: string, w: number, ratio?: number, q = 70) {
+export function unsplash(id: string, w: number, ratio?: number, q = 50) {
   const h = ratio ? `&h=${Math.round(w / ratio)}` : '';
   return `${BASE}${id}?auto=format&fit=crop&w=${w}${h}&q=${q}`;
 }

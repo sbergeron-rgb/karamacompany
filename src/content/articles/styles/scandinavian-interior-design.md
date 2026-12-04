@@ -1,7 +1,7 @@
 ---
 title: "Scandinavian interior design: the look, explained"
 seoTitle: "Scandinavian Interior Design: Colors, Elements, Rooms"
-description: "Scandinavian interior design is built on light, pale wood, function and comfort. Learn the origins, the palette with hex codes and how to get the look for less."
+description: "Scandinavian interior design is built on light, pale wood, function and comfort. See its origins, a palette with hex codes and how to get it for less."
 silo: styles
 pubDate: 2026-09-18
 hero:

@@ -83,7 +83,7 @@ if (data.faq.length) {
   published={data.pubDate}
   modified={modified}
   schema={schema}
-  preloadImage={{ href: unsplash(data.hero.id, 1100, heroRatio), srcset: unsplashSet(data.hero.id, heroWidths, heroRatio), sizes: heroSizes }}
+  preloadImage={{ href: unsplash(data.hero.id, heroWidths[1], heroRatio), srcset: unsplashSet(data.hero.id, heroWidths, heroRatio), sizes: heroSizes }}
 >
   <article>
     <header class="wrap head">

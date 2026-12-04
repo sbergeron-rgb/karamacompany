@@ -1,7 +1,7 @@
 ---
 title: "Small entryway ideas, even if you have no entryway"
 seoTitle: "Small Entryway Ideas (Even With No Entryway at All)"
-description: "Small entryway ideas with exact sizes: a console 10 to 14 inches deep, hooks at 60 to 66 inches, a mirror, a low rug, and how to fake a foyer in an open room."
+description: "Small entryway ideas with exact sizes: a console 10 to 14 inches deep, hooks at 60 to 66 inches, a mirror, a low rug, and a fake foyer for an open room."
 silo: rooms
 pubDate: 2026-09-18
 hero:

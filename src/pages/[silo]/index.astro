@@ -48,7 +48,7 @@ const schema = [
   silo={silo.key}
   imageId={silo.photo.id}
   schema={schema}
-  preloadImage={{ href: unsplash(silo.photo.id, 660, 4 / 5), srcset: unsplashSet(silo.photo.id, heroWidths, 4 / 5), sizes: heroSizes }}
+  preloadImage={{ href: unsplash(silo.photo.id, heroWidths[1], 4 / 5), srcset: unsplashSet(silo.photo.id, heroWidths, 4 / 5), sizes: heroSizes }}
 >
   <section class="top wrap">
     <div class="top-text">

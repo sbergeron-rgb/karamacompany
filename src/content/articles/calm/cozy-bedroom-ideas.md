@@ -1,7 +1,7 @@
 ---
 title: "Cozy bedroom ideas that work in any size room"
 seoTitle: "Cozy Bedroom Ideas: Lighting, Layers and Warm Color"
-description: "The coziest bedrooms share a formula: warm 2700K light from low lamps, layered natural bedding, a rug underfoot and a deeper wall color. Here is how to do it."
+description: "The coziest bedrooms share a formula: warm 2700K light from low lamps, layered natural bedding, a rug underfoot and a deeper wall color. Here is how."
 silo: calm
 pubDate: 2026-09-18
 hero:

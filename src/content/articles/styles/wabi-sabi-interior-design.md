@@ -1,7 +1,7 @@
 ---
 title: "Wabi sabi interior design: meaning, elements, how to do it"
 seoTitle: "Wabi Sabi Interior Design: Meaning, Colors and Rooms"
-description: "Wabi sabi interior design finds beauty in imperfect, aged and handmade things. Learn its Japanese origins, the palette with hex codes, and room by room steps."
+description: "Wabi sabi interior design finds beauty in imperfect, aged and handmade things. See its Japanese origins, a palette with hex codes and steps for each room."
 silo: styles
 pubDate: 2026-09-18
 hero:

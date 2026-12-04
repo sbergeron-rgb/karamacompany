@@ -14,7 +14,7 @@ Silos: `colors`, `rooms`, `plants`, `care`, `calm`, `styles`.
 ---
 title: "What colors go with sage green?"        # the H1, under 65 characters, contains the target query naturally
 seoTitle: "What Colors Go With Sage Green? Palettes That Work"   # the <title>, under 60 characters
-description: "Sage green pairs best with warm whites, terracotta, blush and deep charcoal. Here are palettes with hex codes for every room."  # 140 to 160 characters, states the answer
+description: "Sage green pairs best with warm whites, terracotta, blush and deep charcoal. Here are palettes with hex codes for every room."  # 140 to 155 characters, states the answer
 silo: colors
 pubDate: 2026-09-18
 updatedDate: 2026-12-03                   # only after a real change to the content, never to look fresh

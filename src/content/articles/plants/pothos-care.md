@@ -1,7 +1,7 @@
 ---
 title: "Pothos plant care: light, water, propagation and yellow leaves"
 seoTitle: "Pothos Plant Care: Light, Watering, Propagation, Fixes"
-description: "Pothos plant care is simple: bright indirect light, water when the top 2 inches of soil are dry, prune leggy vines. How to fix yellow leaves and root cuttings."
+description: "Pothos plant care is simple: bright indirect light, water when the top 2 inches of soil are dry, prune leggy vines. Fix yellow leaves and root cuttings."
 silo: plants
 pubDate: 2026-09-18
 hero:

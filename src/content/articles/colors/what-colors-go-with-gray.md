@@ -1,7 +1,7 @@
 ---
 title: "What colors go with gray?"
 seoTitle: "What Colors Go With Gray? Palettes for Every Room"
-description: "Gray goes with white, charcoal, mustard yellow, blush pink, navy blue, sage green and warm wood. Match the undertone first, then use these hex code palettes."
+description: "Gray goes with white, charcoal, mustard yellow, blush pink, navy blue, sage green and warm wood. Match the undertone first, then use these hex palettes."
 silo: colors
 pubDate: 2026-09-18
 hero:

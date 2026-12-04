@@ -1,7 +1,7 @@
 ---
 title: "What colors go with mustard yellow?"
 seoTitle: "What Colors Go With Mustard Yellow? Easy Palettes"
-description: "Mustard yellow goes with navy blue, gray, charcoal, warm white, teal, forest green and blush pink. See room by room palettes with hex codes and what to avoid."
+description: "Mustard yellow goes with navy blue, gray, charcoal, warm white, teal, forest green and blush pink. See palettes by room with hex codes and what to avoid."
 silo: colors
 pubDate: 2026-09-18
 hero:

@@ -27,8 +27,17 @@ Add a Markdown file in the right silo folder following `CONTENT-GUIDE.md`, run t
 
 Every push to `main` goes live on https://karamacompany.com through Vercel. Astro is detected automatically, no adapter is needed for a static site.
 
-`vercel.json` holds the trailing slash rule, the cache and security headers, and the redirects. Vercel adds the trailing slash before it looks at the redirects, so every `source` must end with a slash.
+`vercel.json` holds the trailing slash rule, the cache and security headers, and the redirects. The Content Security Policy leaves scripts alone on purpose: tags are managed in Consorm, and a list of allowed domains would silently block the next one. Vercel adds the trailing slash before it looks at the redirects, so every `source` must end with a slash.
 
 When an article changes slug, rename the file, update the links that point to it (the audit lists any that break), update the slug list in `CONTENT-GUIDE.md` and add a permanent redirect from the old URL.
 
 The DNS records live at GoDaddy. The apex is the canonical host and `www` redirects to it. The sitemap for Google Search Console is `https://karamacompany.com/sitemap.xml`.
+
+## Statistics and consent
+
+Two separate tags sit at the end of the `<head>` in `src/layouts/Base.astro`:
+
+- Ahrefs Web Analytics, which sets no cookies.
+- The Consorm consent banner (site 688361933 on app.consorm.com), delivered by its own Google Tag Manager container, `GTM-573ZFRPS`. Texts, colors and any future tag are edited in Consorm, then published with its Deploy button.
+
+The plan is to move the Ahrefs tag into Consorm. When that happens, remove it from `Base.astro` so visits are not counted twice. The privacy page describes what both tools record: update it with every change.

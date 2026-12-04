@@ -1,7 +1,7 @@
 ---
 title: "Snake plant care: water, light, soil and common problems"
 seoTitle: "Snake Plant Care: Watering, Light, Soil and Problems"
-description: "Snake plant care comes down to one rule: water only when the soil is completely dry. Get the light, gritty soil mix, temperatures and fixes for mushy leaves."
+description: "Snake plant care comes down to one rule: water only when the soil is fully dry. Get the light, gritty soil mix, temperatures and fixes for mushy leaves."
 silo: plants
 pubDate: 2026-09-18
 hero:

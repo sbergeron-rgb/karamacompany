@@ -1,7 +1,7 @@
 ---
 title: "How to make your house smell good all the time"
 seoTitle: "How to Make Your House Smell Good (and Keep It Fresh)"
-description: "To make your house smell good, remove odor sources first: drains, trash cans, textiles and stale air. Then layer scent with simmer pots, candles and diffusers."
+description: "To make your house smell good, remove odor sources first: drains, trash cans, fabrics and stale air. Then layer in simmer pots, candles and diffusers."
 silo: calm
 pubDate: 2026-09-18
 hero:
