@@ -56,7 +56,7 @@ Keep charcoal to roughly a tenth of what the eye takes in: a lamp base, a pictur
 
 ### Materials
 
-Oak, ash and walnut do most of the work, joined by bamboo, paper, linen, wool, stoneware and unpolished stone. Walls are matte, either flat paint or limewash. The quickest signal of japandi is a pale wood paired with a dark one. Purely Scandinavian rooms stay blond. Japandi rooms set blond oak against a darker stained or charred piece. Stop at two wood tones, three at the very most, and skip chrome, high gloss lacquer and mirrored furniture. Thin black metal is fine.
+Oak, ash and walnut do most of the work, joined by bamboo, paper, linen, wool, stoneware and unpolished stone. Walls are matte, either flat paint or limewash. The quickest signal of japandi is a pale wood paired with a dark one. Purely Scandinavian rooms stay blond. Japandi rooms set blond oak against a darker stained or charred piece. Stop at two wood tones, three at the very most, and skip chrome, high gloss lacquer and mirrored furniture. Thin black metal is fine, and [what colors go with black](/colors/what-colors-go-with-black/) shows how to use it in small, hard details without making the room heavy.
 
 ### Furniture shapes
 

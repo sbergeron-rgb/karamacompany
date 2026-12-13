@@ -1,9 +1,10 @@
 ---
 title: "How to wash linen sheets so they get softer every time"
 seoTitle: "How to Wash Linen Sheets: Temperature, Soap, Drying"
-description: "Wash linen sheets at 86 to 104°F on a gentle cycle with a half dose of mild liquid detergent, skip fabric softener, and dry on low until just damp."
+description: "Wash linen sheets at 86 to 104°F with a half dose of mild liquid detergent, skip softener, then line dry or tumble on low and stop while just damp."
 silo: care
 pubDate: 2026-09-18
+updatedDate: 2026-12-13
 hero:
   id: "1606855637183-ea2a00b6f15f"
   alt: "Rumpled white and gray linen bedding on an unmade bed in soft daylight"
@@ -12,6 +13,10 @@ quick: "Wash linen sheets on their own in cool to warm water, 86 to 104°F (30 t
 faq:
   - q: "Can you put linen sheets in the dryer?"
     a: "Yes, on low heat. High heat makes flax fibers brittle and causes most of the shrinkage people blame on washing. Tumble on low with a couple of wool dryer balls, pull the sheets out while they are still very slightly damp, shake them out and let them finish on the bed or over a door."
+  - q: "What is a mild detergent for linen?"
+    a: "A liquid detergent labeled gentle, for delicates, or for wool and silk, with no bleach, no optical brighteners and no built in fabric softener. Use about half the dose on the bottle. Avoid powders, which can stay undissolved in the weave, and avoid softener, which coats the fibers and makes linen feel slick."
+  - q: "How do you dry linen sheets?"
+    a: "Line dry in moving air if you can, hanging each sheet folded once over the line. In a dryer, use low heat with two or three wool dryer balls and stop while the sheets are still slightly damp. Overdrying makes flax brittle. Finish on the bed so the weight of the damp cloth pulls out creases."
   - q: "Why should you not use fabric softener on linen?"
     a: "Fabric softener works by coating fibers in a waxy film. On linen that film blocks the absorbency and breathability you paid for, traps body oils and leaves the sheets feeling slick rather than soft. Linen softens by itself with washing. If you want a boost, add half a cup of baking soda to the wash."
   - q: "Do linen sheets shrink?"
@@ -56,6 +61,12 @@ Leave out fabric softener and dryer sheets entirely. They coat the fibers, cut a
 
 ![Close view of gray linen fabric showing the slubby woven texture](https://images.unsplash.com/photo-1518019671582-55004f1bc9ab "Photo by Luca Laurence on Unsplash")
 
+## What counts as a mild detergent for linen
+
+People also search for a gentle detergent for linen, and the label wording is where the confusion starts. What you want is simple: a liquid, labeled gentle or for delicates, or sold for wool and silk, without bleach, optical brighteners or a built in softener. Fragrance free versions are the easiest choice for bedding that touches your face. Used at half dose, one bottle lasts a long time.
+
+If your sheets come from a brand that prints its own washing instructions, such as a direct to consumer linen set, follow the care label, since a dyed or blended linen can have lower limits than the general method here.
+
 ## Treat stains before the wash, not after the dryer
 
 Heat sets stains, so check the sheets before they go anywhere near the dryer. Spot test any stain product on an inside hem first, especially on dyed linen.
@@ -68,6 +79,7 @@ Heat sets stains, so check the sheets before they go anywhere near the dryer. Sp
 | Coffee or tea | Flush with cool water from the back, dab with diluted detergent, wash |
 | Red wine | Blot, flush with cool water, soak in oxygen bleach solution, wash |
 | Sunscreen | Dish soap first. Avoid chlorine bleach, which can turn some sunscreen marks orange |
+| Candle wax | Freeze, scrape, then press between paper towels with a warm iron, as in [how to get candle wax out of fabric](/care/how-to-get-candle-wax-out-of-fabric/) |
 
 If a mark is still there after the wash, repeat the treatment while the fabric is damp. Do not tumble dry until it is gone.
 

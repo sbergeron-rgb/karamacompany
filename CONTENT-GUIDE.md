@@ -26,7 +26,7 @@ quick: "Short direct answer to the query in 40 to 60 words. This is shown in a b
 palette:                                  # colors silo only, 5 to 7 entries, real believable hex codes
   - { name: "Sage green", hex: "#9CAF88", note: "the anchor" }
   - { name: "Warm white", hex: "#F4EFE6", note: "walls and trim" }
-faq:                                      # 3 to 5 real questions people search, answers of 30 to 70 words
+faq:                                      # 4 to 6 real questions people search, answers of 30 to 70 words
   - q: "Does sage green go with gray?"
     a: "Yes. ..."
 ---
@@ -57,13 +57,13 @@ faq:                                      # 3 to 5 real questions people search,
 
 ## All article slugs (for internal links)
 
-colors: what-colors-go-with-sage-green, what-colors-go-with-navy-blue, what-colors-go-with-terracotta, what-colors-go-with-gray, what-colors-go-with-beige, what-colors-go-with-mustard-yellow
+colors: what-colors-go-with-sage-green, what-colors-go-with-navy-blue, what-colors-go-with-terracotta, what-colors-go-with-gray, what-colors-go-with-beige, what-colors-go-with-mustard-yellow, what-colors-go-with-brown, what-colors-go-with-teal, what-colors-go-with-olive-green, what-colors-go-with-burgundy, what-colors-go-with-black, what-colors-go-with-emerald-green, what-colors-go-with-burnt-orange, what-colors-go-with-lavender
 
 rooms: small-living-room-layout, small-bedroom-ideas, narrow-hallway-ideas, studio-apartment-layout, small-entryway-ideas, reading-nook-ideas
 
 plants: low-light-houseplants, pothos-care, snake-plant-care, monstera-care, how-often-to-water-houseplants, houseplants-safe-for-cats
 
-care: how-to-clean-a-velvet-couch, how-to-wash-linen-sheets, how-to-remove-water-stains-from-wood, how-to-clean-a-jute-rug, how-to-clean-brass, how-often-to-wash-bedding
+care: how-to-clean-a-velvet-couch, how-to-wash-linen-sheets, how-to-remove-water-stains-from-wood, how-to-clean-a-jute-rug, how-to-clean-brass, how-often-to-wash-bedding, how-to-clean-a-microfiber-couch, how-to-clean-wood-furniture, how-to-remove-heat-stains-from-wood, how-to-get-candle-wax-out-of-fabric
 
 calm: feng-shui-bedroom-layout, 2700k-vs-3000k-light-bulbs, how-to-make-your-house-smell-good, cozy-bedroom-ideas, spa-bathroom-ideas
 
@@ -109,6 +109,36 @@ Format: `id | what Unsplash says is in the photo | photographer credit`
 1562259949-e8e7689d7828 | paint roller applying blue paint to a white wall | Theme Photos
 1511822148790-e7b58ba14c72 | man and woman painting wall | Quilia
 1693985120993-e9b203ce7631 | person using a paint roller to paint a wall | Andrew Itaga
+1675710846575-753c80bcca0b | cognac brown leather sofa near a window with white paneled walls | Parsa Farjam
+1680702699412-7df12ead8846 | brown leather sofa against a white wall with a plant | Julia Kutsenko
+1615875221248-d4b820203f97 | living room with charcoal walls, burnt orange armchairs and a cowhide rug | Spacejoy
+1784675582465-3f7d3685dcb7 | tan leather armchair against a near black wall | Aliaksei Liohenki
+1590251024078-8a6d9f90b02d | dark green sofa with a pink pillow | Lisa Amann
+1606744888344-493238951221 | muted olive green velvet sofa in a white paneled room | Jason Wang
+1614808252118-540d86793cb6 | olive green mid century sofa with a dark wood frame | Yi Wei
+1768573264507-1d5cbe1f0023 | olive green armchair with a striped pillow | T.
+1726402938635-cd417ab6ed95 | olive green sofa cushions against a green wall | Ash Willson
+1705320678397-9adfed60978d | emerald green tufted sofa against a brown wood paneled wall | Abolfazl Sorkhi
+1755325541565-aca7a68f6e66 | emerald green velvet sofa with a green curtain and an ornate mirror | Den Mirov
+1563204885-5651f7da2b48 | emerald green tufted loveseat in a white room with a patterned rug | Jon Tyson
+1621373660651-081fc7f94fa4 | dark green wall, gray sofa and teal armchairs on a colorful rug | LeeAnn Cline
+1782275455679-8926ea0b88fc | living room with teal blue walls, a striped sofa and wood floors | Clay Banks
+1778731660264-e9a4f3ff1379 | modern living room with a teal velvet sofa and fireplace | Franco Debartolo
+1771316210386-39662a3b28fe | vintage teal sofa with decorative pillows | Margit Knobloch
+1780245994710-57d257faa5b9 | ornate room with red velvet chaise lounge and chairs | Magic Fan
+1705591932694-66058cb81b0b | bedroom with a deep red bedspread and blue gray walls | Colin Watts
+1786805723261-d87cccb7ae32 | red tufted banquette and checkered table in a room with red walls | Monaz Hastam
+1703696397214-38482bee3b28 | deep red armchair in a dim room | Melody Zimmerman
+1632210702485-e1841e30752a | bedroom with a black accent wall and a white bed | Spacejoy
+1782512175859-02bde5592785 | black velvet sofa with wooden legs against a white wall | Oluwafunto Akintoye
+1669387448840-610c588f003d | living room with a black sofa, graphic art and a white vase | Lotus Design N Print
+1714860534425-7ce04e013dec | kitchen with black cabinets and white countertops | iris lavoie
+1600684388091-627109f3cd60 | kitchen with matte black cabinets, wood floor and a plant | Sven Brandsma
+1776482128090-acc70d905e5f | bedroom with a lavender gray wall and a white bed | Franco Debartolo
+1689877164421-497cddb8d212 | lavender flowers in a vase on a white table beside a mustard throw | Yuliia Dementsova
+1602374078449-4ac1a50b7a25 | dusty purple velvet sectional with round pillows | Susan Wilkinson
+1783331889236-cc39450ea573 | plum velvet sofa with an orchid plant | Simply thrilled
+1771250851327-1c3d8a50e157 | rust colored mug on a wooden table beside a plant | engin akyurt
 
 ### rooms
 
@@ -226,6 +256,17 @@ Format: `id | what Unsplash says is in the photo | photographer credit`
 1604335398980-ededcadcc37d | white front load washing machines | Oli Woodman
 1635274605638-d44babc08a4f | stack of folded shirts on a blue table | Dan LeFebvre
 1517677208171-0bc6725a3e60 | person holding knitted textiles | Dan Gold
+1759722665629-29df6ee4f9a5 | light gray fabric sofa on a pale wood floor | Costa Live
+1578500494198-246f612d3b3d | tan fabric sofa with a gray throw and pampas grass | Katsia Jazwinska
+1789656435406-8e3a9a126436 | woman wiping a wooden sideboard with a cloth beside a houseplant | Barney Goodman
+1544691560-fc2053d97726 | brown wooden chest of drawers | Julian Hochgesang
+1603112089080-3ef8f7bb9dcf | wooden dresser and chair beside a window | Clay Banks
+1727207334719-9b40e061e8a2 | light wooden cabinet in warm sunlight | Quinn Simonson
+1712171984530-e25a4aaa46dd | person wiping a wooden table with water marks | Paulina Herpel
+1781460877110-6988cbaf0eb0 | steaming mug on a sunlit wooden table | Barney Goodman
+1608085021987-0f44643e11ca | black mug on a brown wooden table | Kelly Sikkema
+1608263153703-caa6b0fd7bc7 | two lit candles in jars on a white table | Jocelyn Morales
+1632927127818-fc6877f7dd06 | candle and dried flowers on a bright shelf | Svitlana
 
 ### calm
 

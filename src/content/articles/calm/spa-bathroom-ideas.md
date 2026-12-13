@@ -22,7 +22,7 @@ faq:
     a: "Work with everything that comes off again: a new shower curtain hung higher, removable adhesive hooks, a freestanding shelf over the toilet, new bulbs, a large mirror leaned or hung with removable strips, and a swap of the showerhead. Keep every original part in a labeled bag so you can put it back when you move out."
 ---
 
-What makes a spa feel like a spa is not marble. It is the absence of visual noise, warm flattering light, generous textiles, something green and a faint clean scent. Every one of those can be added to an ordinary bathroom, including one you rent, without touching the tile.
+What makes a spa feel like a spa is not marble. It is the absence of visual noise, warm flattering light, generous textiles, something green and a faint clean scent. Every one of those can be added to an ordinary bathroom, including one you rent, without touching the tile. If you do have a tile or a vanity color to work with, [what colors go with teal](/colors/what-colors-go-with-teal/), [emerald green](/colors/what-colors-go-with-emerald-green/) and [black](/colors/what-colors-go-with-black/) each show which partners keep it calm.
 
 ## Clear the surfaces first
 

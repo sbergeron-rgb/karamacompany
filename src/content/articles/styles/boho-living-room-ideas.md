@@ -78,7 +78,7 @@ Textiles are the heart of the style. Useful names to know when you shop:
 - **Block print:** hand stamped Indian cotton, ideal for pillow covers and curtains
 - **Mud cloth:** hand dyed cotton from Mali with bold graphic marks
 
-Layer a smaller patterned rug at an angle over a large jute one to get the rug on rug look for less money. Jute is tough but dislikes water, so read [how to clean a jute rug](/care/how-to-clean-a-jute-rug/) first. If you go for a jewel toned velvet couch, our guide to [cleaning a velvet couch](/care/how-to-clean-a-velvet-couch/) will keep the pile looking fresh.
+Layer a smaller patterned rug at an angle over a large jute one to get the rug on rug look for less money. Jute is tough but dislikes water, so read [how to clean a jute rug](/care/how-to-clean-a-jute-rug/) first. If you go for a jewel toned velvet couch, our guide to [cleaning a velvet couch](/care/how-to-clean-a-velvet-couch/) will keep the pile looking fresh, and the palettes in [what colors go with emerald green](/colors/what-colors-go-with-emerald-green/) and [what colors go with teal](/colors/what-colors-go-with-teal/) show what to put beside it.
 
 ### Plants
 

@@ -74,7 +74,7 @@ Under warm lamplight, cool whites and pale grays turn dull. Warm, muted colors w
 
 Darker colors make a bedroom feel more enclosed, which is exactly what you want in a room used mainly at night. If you are nervous about a full dark room, paint only the wall behind the bed, or take the color up over the ceiling in a small room so the edges blur. A matte or flat finish is cozier than anything with shine.
 
-If paint is not an option, get the depth from fabric: a headboard, curtains and a quilt in the darker tone against a pale wall. For palettes that work, see [what colors go with terracotta](/colors/what-colors-go-with-terracotta/) and [what colors go with sage green](/colors/what-colors-go-with-sage-green/).
+If paint is not an option, get the depth from fabric: a headboard, curtains and a quilt in the darker tone against a pale wall. For palettes that work, see [what colors go with terracotta](/colors/what-colors-go-with-terracotta/), [what colors go with sage green](/colors/what-colors-go-with-sage-green/), [what colors go with burgundy](/colors/what-colors-go-with-burgundy/) for a dark, wine toned room and [what colors go with lavender](/colors/what-colors-go-with-lavender/) for a softer one.
 
 ## Get the rug placement right
 

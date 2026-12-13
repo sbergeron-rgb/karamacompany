@@ -1,9 +1,10 @@
 ---
 title: "What colors go with navy blue?"
-seoTitle: "What Colors Go With Navy Blue? Room Palettes"
-description: "Navy blue goes with warm white, camel, blush pink, mustard, sage green, terracotta and pale gray. See hex code palettes for every room and what to avoid."
+seoTitle: "What Colors Go With Navy Blue? Palettes and Hex Codes"
+description: "Navy blue goes with white, light blue, camel, blush, mustard, sage, burnt orange and gray. See hex code palettes for every room and what to avoid."
 silo: colors
 pubDate: 2026-09-18
+updatedDate: 2026-12-13
 hero:
   id: "1734455945410-d5c232138dba"
   alt: "Living room with a deep blue couch, a patterned rug and pale walls"
@@ -24,6 +25,12 @@ faq:
     a: "Dark walls absorb light, so a navy room feels more enclosed, though not always smaller. In a room with good daylight, navy blurs the corners and can make walls seem to recede. In a dim room it feels heavy. Painting the trim the same navy and keeping the floor pale helps a lot."
   - q: "What color couch goes with navy blue walls?"
     a: "Camel or tan leather is the strongest choice because warm orange brown is the natural opposite of blue. Oatmeal linen, warm gray wool and blush velvet also work. Avoid a navy sofa against navy walls unless the textures are very different, or the furniture disappears into the background."
+  - q: "What colors go with navy blue and white?"
+    a: "Navy and white is a classic base, and almost any third color fits it. Camel, mustard and brass add warmth. Blush and coral soften it, and red gives a nautical look. Use more white than navy in a small room, and swap pure white for warm white if the navy is paired with wood and brass."
+  - q: "Does light blue go with navy blue?"
+    a: "Yes. Navy and light blue are tonal, like deep and shallow water, so they look calm together. Choose a light blue with a little gray in it, add white or cream between them, and include one warm material, such as wood or camel leather, or the room can read cold."
+  - q: "What is the complementary color of navy blue?"
+    a: "Orange. Blue sits opposite orange on the color wheel, so rust, burnt orange, camel and mustard all make navy look richer. Use them in small amounts, such as pillows, a leather chair or brass hardware. A muted orange looks more refined than a bright one beside navy."
   - q: "What metal finish looks best with navy?"
     a: "Brass, in an aged or brushed finish. Its yellow warmth is close to the direct complement of blue, so it glows against navy cabinets and walls. Polished nickel suits a crisper coastal look. Chrome tends to feel cold, and matte black hardware is hard to see against a dark blue door."
 ---
@@ -65,6 +72,18 @@ Decide first whether navy is your 60 or your 10. As the dominant color, on all f
 | Pale gray | #C9CDD0 | Cool, quiet | Stone countertops, bathroom tile, north light walls |
 
 Several of these have their own full guides. If you lean toward the earthy route, read [what colors go with terracotta](/colors/what-colors-go-with-terracotta/). For the brighter option, see [how to use mustard yellow](/colors/what-colors-go-with-mustard-yellow/), and for the quiet one, [colors that pair with sage green](/colors/what-colors-go-with-sage-green/).
+
+## Navy and white, navy and light blue, and colors close to navy
+
+A few navy searches come up again and again, so here is the short version of each.
+
+**Navy and white.** This is the safest pairing, and it works in any room. Keep the proportion in favor of white in small spaces, and choose a warm white, around #F5F1E8, when wood and brass are present, and a crisper white when the room is coastal.
+
+**Navy and light blue.** The two are neighbors, so the effect is calm and tonal. Pick a light blue with a little gray (such as #A9BCD0) and add cream or white between them to separate the depths.
+
+**Colors similar to navy.** If you want a scheme built entirely from deep, cool colors, look at midnight blue (#191970), ink blue (#1B2A4A), deep teal (#0F4C4C) and charcoal (#36393F). They are close in depth and need a light partner to keep them apart.
+
+**Colors that complement navy.** Orange tones, from camel and mustard to rust and [burnt orange](/colors/what-colors-go-with-burnt-orange/), are the natural opposites. For deeper schemes, [burgundy](/colors/what-colors-go-with-burgundy/) and [emerald green](/colors/what-colors-go-with-emerald-green/) both look tailored beside navy, and [brown](/colors/what-colors-go-with-brown/) works as a warm wood and leather base. [Teal](/colors/what-colors-go-with-teal/) is the closest cousin if you want a greener blue.
 
 ## Navy blue palettes by room
 

@@ -96,6 +96,8 @@ Repair any open seams before washing so the filling stays put. Use a gentle cycl
 
 Waterproof protectors have a thin membrane that high heat will crack or melt. Wash them warm or cool on a normal cycle and tumble dry on low or hang them. Never iron one, and avoid bleach, which degrades the backing. Quilted cotton protectors can be treated like sheets.
 
+Wax from a bedside candle is a laundry problem of its own, and freezing it before any heat touches it is the key step, as explained in [how to get candle wax out of fabric](/care/how-to-get-candle-wax-out-of-fabric/). Throws and washable sofa covers follow the same rhythm as bedding, but a couch itself needs its own method, which for a polyester fabric is covered in [how to clean a microfiber couch](/care/how-to-clean-a-microfiber-couch/).
+
 ## What never to do with bedding
 
 - Never overload the machine. Bedding that cannot move does not get clean.

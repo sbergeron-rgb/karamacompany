@@ -91,7 +91,7 @@ The desk problem is especially common in one room living. If your bed shares a r
 
 ## Colors, lighting and clutter
 
-Feng shui bedrooms lean toward quiet, skin toned and earthy colors: warm whites, sand, clay, soft terracotta, muted greens. Very saturated reds and bright whites are traditionally considered too active for a room meant for rest. If you want a green that stays calm, see [what colors go with sage green](/colors/what-colors-go-with-sage-green/).
+Feng shui bedrooms lean toward quiet, skin toned and earthy colors: warm whites, sand, clay, soft terracotta, muted greens. Very saturated reds and bright whites are traditionally considered too active for a room meant for rest. If you want a green that stays calm, see [what colors go with sage green](/colors/what-colors-go-with-sage-green/), and for a quiet cool purple, [what colors go with lavender](/colors/what-colors-go-with-lavender/).
 
 Lighting should be low and warm. Skip the single bright ceiling fixture in the evening and rely on bedside lamps with 2700K bulbs. Our guide to [2700K vs 3000K light bulbs](/calm/2700k-vs-3000k-light-bulbs/) explains which warm white suits a bedroom and how bright each lamp needs to be.
 

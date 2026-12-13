@@ -1,9 +1,10 @@
 ---
 title: "What colors go with sage green?"
 seoTitle: "What Colors Go With Sage Green? Palettes That Work"
-description: "Sage green goes with warm white, oatmeal beige, terracotta, blush, mustard, charcoal and navy. Get room by room palettes with hex codes and paint tips."
+description: "Sage green goes with warm white, oatmeal, terracotta, blush, mustard, charcoal and navy. See sage color combinations with hex codes, room by room."
 silo: colors
 pubDate: 2026-09-18
+updatedDate: 2026-12-13
 hero:
   id: "1615800002234-05c4d488696c"
   alt: "Muted green throw pillow resting on a white sofa in soft daylight"
@@ -24,6 +25,12 @@ faq:
     a: "Choose a soft warm white with a hint of yellow or red in it, something close to #F4EFE6. It keeps sage looking fresh and green. Bright optical whites with a blue cast make sage read gray and slightly dingy, especially on trim that sits right against the wall color."
   - q: "What wood tones look good with sage green?"
     a: "Light and mid woods with a yellow or honey undertone are the easiest match: oak, ash, birch, rattan and bamboo. Walnut works as the dark element in the room. Very red woods such as cherry or mahogany can clash, because strong red beside muted green makes both look harsher."
+  - q: "What colors compliment sage green?"
+    a: "Muted pinks and reds sit opposite green on the color wheel, so blush, terracotta and dusty rose make sage look fresher. For a calmer match, use cream, oatmeal and warm white. Soft lavender, mustard and charcoal also work. Keep the partners muted, because strong colors overpower sage's softness."
+  - q: "What colors go with light sage green?"
+    a: "Warm white, cream, soft beige, blush pink and natural wood. Light sage has less contrast with pale colors, so add a deeper element such as charcoal, navy or walnut to give the room a range. A light sage wall with white linen and oak furniture is a calm, easy base."
+  - q: "What colors are similar to sage green?"
+    a: "Olive, eucalyptus, moss, pistachio, seafoam and gray green all sit nearby. Olive is darker and yellower, eucalyptus is grayer and cooler, and moss is deeper. Layering two or three of them in different depths gives a calm, tonal room, as long as they share a warm or cool lean."
   - q: "Is sage green warm or cool?"
     a: "Most sage greens are slightly warm, because they carry a little yellow along with the gray. Some versions lean cool and look almost silvery. Check by holding the sample against a pure gray card: if it looks olive next to the gray it is warm, and if it looks minty or blue it is cool."
 ---
@@ -65,6 +72,16 @@ A reliable split is 60 percent dominant color, 30 percent secondary and 10 perce
 | Navy | #1F2A44 | Classic, tailored | Kitchen island, a velvet chair, striped textiles |
 
 If a pairing here appeals to you, the dedicated guides go further: see [what goes with terracotta](/colors/what-colors-go-with-terracotta/), [how to build a room around beige](/colors/what-colors-go-with-beige/) and [the best partners for navy blue](/colors/what-colors-go-with-navy-blue/).
+
+## Sage color combinations: complementary, similar and bold
+
+Sage is flexible, and the best combination depends on the mood you want.
+
+**Complementary.** The opposite of green is a muted red or pink, so blush (#E3BFB1), terracotta (#C8694A) and dusty rose give sage a gentle lift. It is the same logic behind the [terracotta palette](/colors/what-colors-go-with-terracotta/).
+
+**Tonal, or similar colors.** Layer sage with its neighbors: olive (#6E6F3E), moss and a gray green such as #8A9A88. The [olive green guide](/colors/what-colors-go-with-olive-green/) explains how to deepen a sage scheme without losing the calm, and [emerald green](/colors/what-colors-go-with-emerald-green/) is the bold step beyond it.
+
+**Soft contrast.** Pale lavender (#B7A8CC) is a quiet partner that works especially well in bedrooms, as covered in [what goes with lavender](/colors/what-colors-go-with-lavender/). Warm brown and walnut, covered in [what goes with brown](/colors/what-colors-go-with-brown/), give sage a natural, grounded base.
 
 ## Sage green palettes by room
 

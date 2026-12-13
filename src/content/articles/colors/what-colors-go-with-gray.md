@@ -1,9 +1,10 @@
 ---
 title: "What colors go with gray?"
-seoTitle: "What Colors Go With Gray? Palettes for Every Room"
-description: "Gray goes with white, charcoal, mustard yellow, blush pink, navy blue, sage green and warm wood. Match the undertone first, then use these hex palettes."
+seoTitle: "What Colors Go Well With Gray? Palettes and Hex Codes"
+description: "Gray goes with white, charcoal, mustard, blush pink, navy, sage green and warm wood. Match the undertone first, then pick a hex code palette by room."
 silo: colors
 pubDate: 2026-09-18
+updatedDate: 2026-12-13
 hero:
   id: "1789353527986-8ed7c7e75dc8"
   alt: "Empty room with soft gray walls, white trim and a light wood floor"
@@ -24,6 +25,10 @@ faq:
     a: "The all gray room, with gray walls, gray floor and gray sofa, has dated. Gray itself has not. It has shifted warmer, toward greige and stone shades, and is now used as a background for wood, color and texture rather than as the whole scheme. A gray sofa or gray walls are still a sound base."
   - q: "What accent color goes best with a gray sofa?"
     a: "Mustard yellow is the classic answer because it adds the warmth gray lacks. Blush pink gives a softer result, navy looks tailored, and rust or terracotta suits warm grays. Pick one accent, repeat it three times around the room in pillows, art and a throw, and keep everything else neutral."
+  - q: "What colors go good with light gray?"
+    a: "White, navy, blush pink, sage green, mustard and soft black all suit light gray. Because pale gray has little contrast with other light colors, add something deeper, such as charcoal, navy or warm wood, so the room has a range. Light gray also gives a clean backdrop for one bold color, such as terracotta or emerald."
+  - q: "What is the complementary color of gray?"
+    a: "Gray has no complement, because a true gray has no hue. In practice every gray leans slightly toward a color, and the opposite of that lean acts as its complement. A blue gray looks best with warm orange tones such as rust, and a warm gray looks best with a touch of blue or green. Check the undertone against white paper first."
   - q: "Does gray go with beige?"
     a: "Yes, when the gray is warm. Warm gray and beige share a yellow or red base, so they blend into a layered neutral scheme, and greige is literally a mix of the two. Cool blue gray beside yellow beige is the combination to avoid, because each makes the other look dirty."
 ---
@@ -68,6 +73,19 @@ Gray is a natural 60. Use it on walls or on the largest furniture, then give 30 
 | Warm oak | #C19A6B | Relaxed, Nordic | Floors, tables, shelving |
 
 Each of these partners has its own guide, including [what goes with mustard yellow](/colors/what-colors-go-with-mustard-yellow/), [what goes with navy blue](/colors/what-colors-go-with-navy-blue/) and [what goes with sage green](/colors/what-colors-go-with-sage-green/).
+
+## What goes with light gray, mid gray and charcoal
+
+The depth of your gray changes the best partner, so match the guidance to the shade you actually have. This is also the quickest answer for anyone searching what matches with grey, colors that go with gray, or which colors go well with gray in general.
+
+| Your gray | Hex | What goes with it | Careful with |
+| --- | --- | --- | --- |
+| Light gray | #C9CDD0 | White, navy, blush, sage, mustard, soft black | Pale blue and lilac, which wash out |
+| Mid gray | #8E9196 | Soft white, mustard, terracotta, oak, charcoal | Another mid tone, which makes the room flat |
+| Charcoal | #36393B | Warm white, blush, brass, camel, cream | Navy and black with nothing light between them |
+| Warm gray or greige | #B9ADA0 | Cream, sage, terracotta, brass, walnut | Cool blue and icy white |
+
+Gray is a neutral, so it does not have a true complementary color. If you want a color to make gray look alive, look for the opposite of its undertone. A blue gray likes warm orange tones such as rust and terracotta. A warm gray likes a hint of blue or green, such as dusty blue or sage. For more depth, [black](/colors/what-colors-go-with-black/) and [burgundy](/colors/what-colors-go-with-burgundy/) are strong partners for charcoal, while [lavender](/colors/what-colors-go-with-lavender/) suits a pale cool gray in a bedroom.
 
 ## Gray palettes by room
 

@@ -1,9 +1,10 @@
 ---
 title: "What colors go with terracotta?"
-seoTitle: "What Colors Go With Terracotta? Palettes by Room"
-description: "Terracotta goes with cream, sand beige, sage and olive green, dusty pink, navy blue and dark brown. See hex code palettes for each room and paint tips."
+seoTitle: "What Colors Go With Terracotta? Palettes and Hex Codes"
+description: "Terracotta goes with cream, blush pink, sage and olive green, navy and dark brown. See color schemes for walls, tiles and rooms, with hex codes."
 silo: colors
 pubDate: 2026-09-18
+updatedDate: 2026-12-13
 hero:
   id: "1762755647813-017e128a4ba0"
   alt: "Monstera plant in a clay pot standing against a burnt orange wall"
@@ -24,6 +25,12 @@ faq:
     a: "They are close relatives. Terracotta is browner and more muted, named after fired clay, and it often carries a little pink. Burnt orange is more saturated and sits closer to true orange. Terracotta is easier to use on large surfaces, while burnt orange usually works better as an accent."
   - q: "What white paint goes with terracotta walls?"
     a: "A cream or a soft off white with a yellow or pink base, close to #F3EBDD. Warm whites make the edge between wall and trim look gentle. Brilliant white creates a hard line and turns terracotta slightly garish, particularly in south facing rooms where the light is already warm."
+  - q: "Does blush pink go with terracotta?"
+    a: "Yes, and it is one of the easiest pairings. Blush and terracotta share a warm, earthy base and differ mainly in lightness, so they look tonal and soft together. Add cream for air and a deeper accent such as olive or dark brown so the scheme has a clear dark point and does not feel too sweet."
+  - q: "What colors go with terracotta tiles?"
+    a: "Warm white, cream, pale sand, sage green, olive and navy. Because the tile is fixed, choose partners to calm it: plaster or cream walls, natural linen and wood, and a cool note such as dusty blue or sage. Avoid cool gray and stark white, which make terracotta tile look orange and dated."
+  - q: "What color walls go with terracotta furniture or tile?"
+    a: "Cream, soft sand and warm white are the safest, and pale sage is the fresh alternative. Keep the finish matte, and avoid a color very close to the terracotta itself, which makes the pieces vanish. If you want a bolder wall, deep olive or dusty blue looks rich beside clay tones."
   - q: "Does terracotta work in a north facing room?"
     a: "Yes, and it is one of the better choices. North light is cool and bluish, which dulls most colors, but terracotta has enough warmth to survive it and still feel welcoming. Expect it to look browner and deeper than on the chip, so pick a slightly lighter, pinker version."
 ---
@@ -65,6 +72,18 @@ A little terracotta goes a long way. In most homes it is happiest as the 30 or t
 | Dark brown | #3E3230 | Rustic, rich | Beams, walnut furniture, leather |
 
 For the other side of each pairing, read [what colors go with sage green](/colors/what-colors-go-with-sage-green/), [what colors go with beige](/colors/what-colors-go-with-beige/) and [what colors go with navy blue](/colors/what-colors-go-with-navy-blue/).
+
+## Terracotta with blush, terracotta tiles and terracotta walls
+
+Three situations account for most terracotta questions, and each has its own logic.
+
+**Blush terracotta.** Terracotta (#C8694A) and blush pink (#E8C4B8) belong to the same warm family, so they look tonal rather than contrasting. The pale one softens the strong one. Use blush on walls, bedding or a large rug and terracotta in pots, a velvet pillow or a chair. Then add cream and a deep olive or brown so the scheme does not turn sugary.
+
+**Terracotta tiles.** If the floor or backsplash is already terracotta, you cannot change it, so choose everything else to calm and complement it. Warm white or plaster walls, a cream or sage sofa, natural linen, wood and one cool note such as dusty blue (#7D95A8) work best. Cool gray and bright white are the two things that make old terracotta tile look orange.
+
+**Terracotta walls.** Paint rewards a simple scheme. Keep the trim warm cream, the furniture wood and natural fabric, and add sage, olive or navy in accessories. Use a matte finish so the walls look like plaster, not plastic. A deeper cousin of the same color is covered in [what goes with burnt orange](/colors/what-colors-go-with-burnt-orange/), which is useful if your terracotta looks more orange than clay.
+
+If you want a broader earthy palette, [olive green](/colors/what-colors-go-with-olive-green/) and [brown](/colors/what-colors-go-with-brown/) are the two partners that make terracotta feel most at home.
 
 ## Terracotta palettes by room
 

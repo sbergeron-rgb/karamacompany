@@ -1,9 +1,10 @@
 ---
 title: "What colors go with beige?"
 seoTitle: "What Colors Go With Beige? Palettes With Hex Codes"
-description: "Beige goes with warm white, chocolate brown, terracotta, sage green, dusty blue, navy and soft black. Get room palettes with hex codes and what to avoid."
+description: "Beige goes with warm white, chocolate brown, terracotta, sage, dusty blue, navy and soft black. Get hex code palettes by room and what to avoid."
 silo: colors
 pubDate: 2026-09-18
+updatedDate: 2026-12-13
 hero:
   id: "1560448204-e02f11c3d0e2"
   alt: "Beige couch and matching armchair in a bright living room with pale walls"
@@ -24,6 +25,12 @@ faq:
     a: "Cream is an off white with a yellow tint, much lighter than beige. Beige is a pale sandy brown with visible depth, around #D9C9B0. Greige is beige mixed with gray, which makes it cooler and more muted. All three layer well together because they share a warm base."
   - q: "What color sofa goes with beige walls?"
     a: "Go clearly lighter or clearly darker than the walls. A warm white or ivory sofa looks airy, while chocolate brown, olive, navy or cognac leather gives the room a focal point. A sofa in the same beige as the walls disappears, unless the fabric is heavily textured, such as boucle or a chunky weave."
+  - q: "What is the complementary color of beige?"
+    a: "Blue. Beige is a pale, desaturated orange brown, and blue sits opposite orange on the color wheel. That is why dusty blue (#7D95A8), slate and navy look so good against beige. Use the complement in a quilt, a rug or an armchair, and keep the walls beige so the pairing feels calm rather than loud."
+  - q: "Does blue go with beige?"
+    a: "Yes, it is one of the best pairings. Navy gives crisp contrast, dusty blue and slate feel softer, and pale sky blue suits a coastal look. Choose a blue with a little gray in it if your beige leans yellow, since a clean, bright blue can make a yellow beige look dingy."
+  - q: "What colors are similar to beige?"
+    a: "Cream, ivory, sand, oatmeal, tan, camel, taupe and greige all sit in the same family. Lighter ones, such as cream, read airy and darker ones, such as camel and taupe, add depth. They layer together easily because they share a warm base, which is why an all neutral room built from them looks calm."
   - q: "Does beige go with gray?"
     a: "Beige goes with warm gray and charcoal. Warm grays share its yellow or red base, so they blend into a layered neutral scheme. Cool blue grays are the problem: they make beige look yellow and stale, and the beige makes them look cold. If in doubt, compare both samples against white paper."
 ---
@@ -53,6 +60,25 @@ Here is where most beige rooms fail. Beige, cream and pale wood all sit at the l
 Beige is a natural 60: walls, a large rug or the main sofa. For the 30, choose either a lighter neutral such as warm white (#F4EFE6) along with wood, or a deeper one such as brown or olive. The 10 is your accent, in terracotta, blue or black. In an all neutral scheme, think of the split as 60 percent beige, 30 percent white and wood, and 10 percent dark.
 
 ![Cream sofa and low coffee tables in a modern living room with soft neutral walls](https://images.unsplash.com/photo-1768144092684-c1a5dd6c7aad "Photo by POOJAN THANEKAR on Unsplash")
+
+## Beige color combinations: complementary, similar and contrasting
+
+Searches for beige color combinations, colors that match beige and complementary colors for beige all come down to three strategies. Each one gives a different room.
+
+**Complementary.** Beige is a pale orange brown, so its opposite is blue. Dusty blue (#7D95A8), slate and navy (#1F2A44) are the strongest partners, and they work in small doses, such as one armchair or a striped quilt, while beige stays on the walls.
+
+**Similar, or tonal.** Stay inside the family and vary the depth. A calm room needs at least three steps from light to dark.
+
+| Beige family color | Hex | Role |
+| --- | --- | --- |
+| Cream | #F3EAD8 | Lightest layer: trim, curtains, bedding |
+| Oatmeal | #D9CFBF | Soft layer: a sofa, a throw |
+| Beige | #D9C9B0 | The base: walls, a rug |
+| Camel | #B98B5A | Mid layer: leather, wood, a blanket |
+| Taupe | #A89A8C | Cool shift: curtains, a lampshade |
+| Chocolate brown | #4A3728 | Deepest layer: a table, a frame |
+
+**Contrasting.** Beige with black, charcoal or deep green gives a more graphic look. [Black](/colors/what-colors-go-with-black/) works in thin lines, [brown](/colors/what-colors-go-with-brown/) in furniture, and [olive green](/colors/what-colors-go-with-olive-green/) as a natural, earthy accent.
 
 ## Beige color pairings at a glance
 

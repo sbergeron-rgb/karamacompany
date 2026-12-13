@@ -1,10 +1,10 @@
 ---
 title: "Plants safe for cats, and the toxic ones to avoid"
-seoTitle: "Plants Safe for Cats, and Toxic House Plants to Avoid"
-description: "Plants safe for cats include spider plant, Boston fern, parlor palm, calathea, peperomia and money tree, all non toxic per the ASPCA. Never keep lilies."
+seoTitle: "Cat Safe Houseplants (ASPCA List) and Toxic Plants"
+description: "Cat safe houseplants from the ASPCA list: spider plant, Boston fern, parlor palm, calathea, peperomia, money tree. Plus the toxic plants to avoid."
 silo: plants
 pubDate: 2026-09-18
-updatedDate: 2026-12-03
+updatedDate: 2026-12-13
 hero:
   id: "1680827265948-e76939286b22"
   alt: "Cat sitting calmly on a table beside a leafy potted houseplant"
@@ -19,6 +19,12 @@ faq:
     a: "No. Pothos, along with monstera, philodendron, dieffenbachia and peace lily, contains insoluble calcium oxalate crystals. Chewing causes mouth pain, drooling and vomiting. These plants are rarely fatal but are listed as toxic by the ASPCA and should be kept completely out of reach or out of the house."
   - q: "What should I do if my cat eats a toxic plant?"
     a: "Remove any plant material from the mouth, identify the plant, and call your vet or the ASPCA Animal Poison Control Center at (888) 426-4435 right away. A consultation fee may apply. Do not induce vomiting unless a professional tells you to. With lilies, treat any contact as an emergency even if your cat seems fine."
+  - q: "Is the Chinese money plant (Pilea peperomioides) safe for cats?"
+    a: "It does not appear in the ASPCA database under that name, so it is unconfirmed there, although it is widely described as pet friendly. The ASPCA does list the friendship plant (Pilea involucrata, including Moon Valley) as non toxic to cats. If you want certainty, choose a pilea or peperomia that is named on the ASPCA list."
+  - q: "Are money trees safe for cats?"
+    a: "Yes. The ASPCA lists money tree (Pachira aquatica) as non toxic to cats, dogs and horses. Cats are not truly allergic to it, but eating a lot of any plant can cause vomiting. Do not confuse it with jade plant (Crassula ovata), sometimes sold as a money plant, which is toxic to cats."
+  - q: "What if my plant is not on the ASPCA list?"
+    a: "Treat it as unconfirmed, not safe. Monkey tail cactus, China doll and fortune plant are examples: they are not listed under those names, and common names cover several different plants. Find the botanical name, check the ASPCA database or a university extension page, and keep the plant out of reach until you know."
   - q: "Are succulents safe for cats?"
     a: "Some are. Haworthia, echeveria, Christmas cactus and ponytail palm are listed as non toxic by the ASPCA. Aloe vera, jade plant, kalanchoe and pencil cactus are toxic. Because many succulents look alike, check the botanical name on the label against the ASPCA database before buying."
 ---
@@ -98,6 +104,24 @@ Lilies come first because they are in a category of their own. True lilies (Lili
 | Jade plant | Crassula ovata | Unknown | Vomiting, depression, loss of coordination |
 
 Our care guides for [pothos](/plants/pothos-care/), [monstera](/plants/monstera-care/) and [snake plant](/plants/snake-plant-care/) each include placement advice for homes with pets. A closed door is the only reliable barrier, though. Cats jump 5 feet or more, so a high shelf is a delay, not a solution. Lilies and sago palm should simply leave the house.
+
+## Checking a specific plant against the ASPCA list
+
+The ASPCA database is searchable by common and botanical name, and it is the main source used here. Names are where most confusion starts, so the table below answers the plants people ask about most. Each status is taken from the individual ASPCA entry, and a plant that is not listed is marked as unconfirmed, not as safe.
+
+| Plant | ASPCA status for cats | Notes |
+| --- | --- | --- |
+| Friendship plant, Pilea involucrata (includes Moon Valley) | [Non toxic](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/friendship-plant) | A good compact choice for a shelf |
+| Chinese money plant, Pilea peperomioides | Not listed by that name | Unconfirmed. Choose a listed pilea if you want certainty |
+| Money tree, Pachira aquatica | [Non toxic](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/money-tree) | Not the same plant as jade plant |
+| Prayer plant, Maranta | [Non toxic](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/prayer-plant) | Listed under the older name Calathea insignis |
+| Watermelon peperomia, Peperomia argyreia | [Non toxic](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/watermelon-peperomia) | One of several peperomias on the list |
+| Raindrop peperomia, Peperomia polybotrya | Not listed by that name | Unconfirmed. Other peperomias are listed as non toxic |
+| Yucca, Yucca species | [Toxic](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants/yucca) | Vomiting is the main sign in cats and dogs |
+| Monkey tail cactus | Not in the database | Unconfirmed. The spines are a hazard in any case |
+| China doll, fortune plant | Not listed under these names | Common names for several different plants |
+
+If your plant sits in the unconfirmed rows, the safest move is to swap it for a listed relative: friendship plant for Chinese money plant, a listed peperomia for raindrop peperomia. Cats also nibble plants that are not toxic, so the habits in the section on keeping your cat from chewing still apply.
 
 ## What to do if your cat eats a plant
 

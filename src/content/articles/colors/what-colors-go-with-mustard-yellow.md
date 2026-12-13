@@ -1,9 +1,10 @@
 ---
 title: "What colors go with mustard yellow?"
 seoTitle: "What Colors Go With Mustard Yellow? Easy Palettes"
-description: "Mustard yellow goes with navy blue, gray, charcoal, warm white, teal, forest green and blush pink. See palettes by room with hex codes and what to avoid."
+description: "Mustard yellow goes with navy, gray, charcoal, warm white, teal, forest green and blush. See color combinations by room, with hex codes and what to avoid."
 silo: colors
 pubDate: 2026-09-18
+updatedDate: 2026-12-13
 hero:
   id: "1597218868981-1b68e15f0065"
   alt: "Wooden bench with framed prints and potted plants against a mustard yellow wall"
@@ -24,6 +25,8 @@ faq:
     a: "They overlap. Ochre is named after a natural earth pigment and tends to be browner and more muted, closer to clay. Mustard is a little brighter and greener, like the condiment. In a room they behave the same way, and both pair with navy, gray, green and warm white."
   - q: "Can I paint a whole room mustard yellow?"
     a: "You can, and it suits hallways, dining rooms and north facing rooms that need warmth. Choose a muted, browner mustard, use a flat finish, and keep the ceiling, trim and floor pale. In a small or very sunny room, one wall or the lower half of the walls is usually enough."
+  - q: "What is the best color combination for mustard yellow?"
+    a: "Mustard and navy is the best known, because blue sits opposite yellow and makes it glow. Mustard with gray, teal or forest green is nearly as reliable. For a softer mood, use warm white and blush. For an earthy, autumn look, add olive, rust and chocolate brown. Keep mustard to about 10 percent."
   - q: "What wood goes with mustard yellow?"
     a: "Walnut and teak are the best matches, which is why mustard is so closely tied to mid century furniture. Their dark, slightly red brown tones make mustard look rich. Pale oak and ash work in lighter Scandinavian schemes. Orange toned pine is the weakest partner, because it is too similar in color."
 ---
@@ -65,6 +68,20 @@ Mustard is a born 10 percent color. A room that is 60 percent gray or warm white
 | Blush pink | #E3BFB1 | Soft, playful | Bedding, art, a rug |
 
 The other half of each pairing has its own guide: [what colors go with navy blue](/colors/what-colors-go-with-navy-blue/), [what colors go with gray](/colors/what-colors-go-with-gray/) and, for a softer green partner, [what colors go with sage green](/colors/what-colors-go-with-sage-green/).
+
+## Mustard yellow color combinations by mood
+
+If you are searching for a color combination rather than a single partner, pick the mood first.
+
+| Mood | Combination | Hex codes | Works in |
+| --- | --- | --- | --- |
+| Classic and crisp | Mustard, navy, warm white | #C99A2E, #1F2A44, #F4EFE6 | Living rooms, hallways |
+| Modern and calm | Mustard, mid gray, charcoal | #C99A2E, #8E9196, #36393B | Living rooms, offices |
+| Retro and rich | Mustard, teal, walnut | #C99A2E, #2F6F73, #6B4A32 | Dens, dining rooms |
+| Soft and warm | Mustard, blush, cream | #C99A2E, #E3BFB1, #F3EAD8 | Bedrooms, kitchens |
+| Earthy and autumnal | Mustard, olive, rust | #C99A2E, #6E6F3E, #A8461F | Living rooms, entryways |
+
+The retro version is explained in more depth in [what goes with teal](/colors/what-colors-go-with-teal/), and the earthy version in [what goes with olive green](/colors/what-colors-go-with-olive-green/). A softer purple opposite, such as pale lavender, is covered in [what goes with lavender](/colors/what-colors-go-with-lavender/).
 
 ## Mustard yellow palettes by room
 

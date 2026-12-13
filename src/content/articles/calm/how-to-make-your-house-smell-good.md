@@ -97,7 +97,7 @@ Trim the wick to a quarter inch before every burn to prevent soot and smoking. L
 
 ![Person lighting a candle on a table](https://images.unsplash.com/photo-1634391922288-1a8e9661ee18 "Photo by Svitlana on Unsplash")
 
-In a bedroom, light the candle an hour before you turn in and blow it out before you get into bed. It pairs well with the low, warm lighting in our [cozy bedroom ideas](/calm/cozy-bedroom-ideas/).
+If wax does drip onto a throw, a tablecloth or the sofa, it comes out with ice, a dull scraper and a low iron, as described in [how to get candle wax out of fabric](/care/how-to-get-candle-wax-out-of-fabric/). In a bedroom, light the candle an hour before you turn in and blow it out before you get into bed. It pairs well with the low, warm lighting in our [cozy bedroom ideas](/calm/cozy-bedroom-ideas/).
 
 ### Diffusers, incense and room sprays
 
