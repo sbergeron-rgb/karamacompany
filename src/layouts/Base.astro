@@ -34,6 +34,8 @@ const {
 } = Astro.props;
 
 const canonical = abs(Astro.url.pathname);
+// Every indexable page has a Markdown twin built by an endpoint in src/pages (see _markdown.ts).
+const markdownTwin = abs(Astro.url.pathname === '/' ? '/index.md' : Astro.url.pathname.replace(/\/+$/, '') + '.md');
 const social = unsplash(imageId, 1200, 1200 / 630, 75);
 const year = new Date().getFullYear();
 ---
@@ -47,6 +49,7 @@ const year = new Date().getFullYear();
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
     {noindex ? <meta name="robots" content="noindex, follow" /> : <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />}
+    {!noindex && <link rel="alternate" type="text/markdown" href={markdownTwin} />}
 
     <link rel="preconnect" href="https://images.unsplash.com" />
     <link rel="preload" href={displayFont} as="font" type="font/woff2" crossorigin />
