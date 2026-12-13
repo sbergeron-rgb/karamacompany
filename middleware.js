@@ -59,7 +59,6 @@ export default function middleware(request) {
 
   return rewrite(new URL(page.twin, url), {
     headers: {
-      'Content-Type': 'text/markdown; charset=utf-8',
       Vary: 'Accept, User-Agent',
       Link: `<${SITE}${page.html}>; rel="canonical"`,
     },

@@ -98,7 +98,7 @@ check('POST', () => assert.ok(passes(call('/colors/', md, 'POST'))));
 // 6. headers on the rewrite
 const res = call('/colors/what-colors-go-with-beige/', md);
 check('headers', () => {
-  assert.equal(res.headers.get('content-type'), 'text/markdown; charset=utf-8');
+  assert.equal(res.headers.get('content-type'), null); // set by the static layer and vercel.json, not here
   assert.equal(res.headers.get('vary'), 'Accept, User-Agent');
   assert.equal(res.headers.get('link'), '<https://karamacompany.com/colors/what-colors-go-with-beige/>; rel="canonical"');
 });
